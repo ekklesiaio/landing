@@ -35,7 +35,7 @@ This folder already has files (docs, brand, messages, public/brand, icons), and 
 - [x] **Step 6: Polish** (branch `step-6-polish`, PR #10): OG images, sitemap/robots, analytics, the approved privacy policy, the 30-day retention cron, Lighthouse pass. Playwright smoke tests are a follow-up.
 
 ## Decisions and gotchas so far
-- **Next 16.4:** the middleware file is `src/proxy.ts` (renamed from `middleware.ts` in Next 16; DESIGN.md §2 predates this). `cacheComponents` and `partialPrefetching` are on (create-next-app defaults).
+- **Next 16.5:** the middleware file is `src/proxy.ts` (renamed from `middleware.ts` in Next 16; DESIGN.md §2 predates this). `cacheComponents` and `partialPrefetching` are on (create-next-app defaults).
 - **next-intl:** the locale comes from `next/root-params` in `src/i18n/request.ts`, so no `setRequestLocale` calls are needed and `/en`, `/es` stay static. `next/root-params` doesn't work in route handlers, so `opengraph-image.tsx` (step 6) must read the locale from its `params`.
 - **Client messages:** the layout's `NextIntlClientProvider` passes `messages={null}`. Give a client component only what it needs: either pass strings as props from a server parent, or wrap it in a provider with just its namespace (e.g. `form`).
 - **SEO:** hreflang comes only from `generateMetadata` (`alternates`). next-intl's `Link` header is off (`alternateLinks: false`).
