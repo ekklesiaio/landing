@@ -16,7 +16,6 @@ export default function AppleIcon() {
 
   return new ImageResponse(
     <div style={{ display: "flex", width: "100%", height: "100%", background: NAVY_900 }}>
-      {/* eslint-disable-next-line @next/next/no-img-element -- rendered by next/og, not the browser */}
       <img src={src} width={size.width} height={size.height} alt="" />
     </div>,
     size,
