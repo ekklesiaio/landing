@@ -101,7 +101,7 @@ src/
 │   └── email/                  # React Email template + sender
 └── proxy.ts                    # locale negotiation (Next 16's middleware)
 messages/                       # en.json / es.json: all user-facing copy
-brand/theme.css                 # Tailwind v4 design tokens (generated from staff-app/tokens)
+brand/theme.css                 # Tailwind v4 design tokens (generated from web/tokens)
 drizzle/                        # SQL migrations
 docs/                           # build spec, approved design references, privacy policy
 ```
@@ -120,8 +120,8 @@ You don't need Cloudflare or Upstash accounts for local development: Turnstile h
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Luis-Palacios/ekklesiaio-landing.git
-cd ekklesiaio-landing
+git clone https://github.com/ekklesiaio/landing.git
+cd landing
 npm install
 ```
 
