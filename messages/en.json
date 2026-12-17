@@ -8,12 +8,12 @@
     "primaryLabel": "Primary"
   },
   "hero": {
-    "badge": "Coming soon",
-    "tagline": "Small-group reporting for churches",
+    "badge": "In use at pilot churches",
+    "tagline": "Care and small-group reporting for churches",
     "titleA": "See what’s happening ",
     "titleEm": "beyond Sunday.",
-    "p1": "Your small groups are where much of your church’s ministry happens—but keeping track of dozens of groups shouldn’t require chasing down messages, spreadsheets, and reports.",
-    "p2": "EkklesiaIO makes small-group reporting simple for leaders and actionable for church leadership.",
+    "p1": "Your small groups are where much of your church’s care happens. But keeping track of dozens of groups and the people in them shouldn’t depend on chasing down messages, spreadsheets, and reports.",
+    "p2": "EkklesiaIO makes reporting simple for leaders and helps leadership see in time who needs care.",
     "howLink": "See how it works",
     "noSpam": "No spam. One email when we launch."
   },
@@ -68,9 +68,20 @@
       "Leaders forget.",
       "Pastors have to chase people down.",
       "Information gets buried in messages and spreadsheets.",
-      "And even when reports arrive, reviewing them all takes time."
+      "And even when reports arrive, reviewing them all takes time.",
+      "And sometimes someone who needed care goes unnoticed."
     ],
     "closing": "EkklesiaIO brings the process together."
+  },
+  "story": {
+    "eyebrow": "Why EkklesiaIO exists",
+    "title": "Born in the church, for the church.",
+    "p1": "For more than ten years I’ve served as a small-group leader and elder at Iglesia Petra in Managua. We love our people, but information was scattered across WhatsApp, Excel sheets, and Google Docs reports, each in a different format. As leaders, we sometimes let follow-up slip with people who needed us.",
+    "p2": "In Acts 6, as the church grew, some widows were being overlooked. The apostles didn’t respond by loving less: they organized so no one was left out. A growing church needs to grow in love, and in logistics too.",
+    "p3": "EkklesiaIO grew out of that lesson: a system that reminds us, guides us, and helps us see the people we care for. Today we use it at Iglesia Petra with Pastor Hamilton and our leaders.",
+    "signature": "Luis Palacios, founder of EkklesiaIO",
+    "stewardship": "Our members and the people just starting to come are both entrusted to us by God. We are stewards of both.",
+    "nameNote": "Ekklesia: the church gathered."
   },
   "how": {
     "eyebrow": "How it works",
@@ -115,10 +126,10 @@
     "f6b": "See what’s happening across your small groups and get a clearer picture of the life of your church."
   },
   "ai": {
-    "eyebrow": "AI-assisted insights",
+    "eyebrow": "Coming soon: AI-assisted insights",
     "titleA": "Every report heard, ",
     "titleEm": "even when there are dozens.",
-    "intro": "EkklesiaIO uses AI to help pastors and administrators make sense of every small-group report—so the people behind them get the attention they need.",
+    "intro": "EkklesiaIO will use AI to help pastors and administrators make sense of every small-group report—so the people behind them get the attention they need.",
     "i1t": "Report summaries",
     "i1b": "Get the key points of each report—and of the whole week across your groups—in a few sentences.",
     "i2t": "Tone at a glance",
@@ -129,11 +140,11 @@
     "i4b": "Turn what leaders share into suggested prayer requests, ready for your team to review, edit, and share.",
     "trustAria": "How EkklesiaIO uses AI",
     "t1s": "Always optional.",
-    "t1b": "Use the AI suggestions you find helpful and ignore the rest—or turn them off entirely. EkklesiaIO works just as well without them.",
+    "t1b": "Use the AI suggestions you find helpful and ignore the rest—or turn them off entirely. EkklesiaIO will work just as well without them.",
     "t2s": "Your leaders decide.",
-    "t2b": "AI only suggests. Nothing is shared or acted on until a person has reviewed it.",
+    "t2b": "AI will only suggest. Nothing will be shared or acted on until a person has reviewed it.",
     "t3s": "Your data stays private.",
-    "t3b": "Your church’s reports are never used to train AI models."
+    "t3b": "Your church’s reports will never be used to train AI models."
   },
   "card": {
     "aria": "Illustration of EkklesiaIO’s weekly AI insights",
@@ -160,14 +171,14 @@
     "p1": "EkklesiaIO is built to reduce the administrative work around small-group ministry—not add more of it.",
     "p2": "When leaders spend less time chasing reports, they can spend more time caring for people, building community, and making disciples.",
     "missionLabel": "Mission",
-    "mission": "To help churches care for people and make disciples by giving leaders better visibility into the life of their church.",
+    "mission": "To help churches care for the members and guests God entrusts to them and make disciples, by giving leaders better visibility into the life of their church.",
     "visionLabel": "Vision",
     "vision": "A future where every church can easily understand, support, and care for the people in its community."
   },
   "cta": {
     "titleA": "Know your groups. Care for your people. ",
     "titleEm": "Make disciples.",
-    "body": "Bring your small-group reporting, notifications, and follow-up into one simple platform."
+    "body": "Bring your small-group reports, reminders, and follow-up with people into one simple platform."
   },
   "footer": {
     "privacy": "Privacy policy",
@@ -180,8 +191,8 @@
     }
   },
   "meta": {
-    "title": "EkklesiaIO — Small-group reporting for churches",
-    "description": "See what’s happening beyond Sunday. EkklesiaIO makes small-group reporting simple for leaders and actionable for church leadership. Join the waitlist.",
+    "title": "EkklesiaIO — Care and small-group reporting for churches",
+    "description": "See what’s happening beyond Sunday. EkklesiaIO makes reporting simple for leaders and helps leadership see in time who needs care. Join the waitlist.",
     "ogAlt": "EkklesiaIO — See what’s happening beyond Sunday."
   },
   "confirm": {

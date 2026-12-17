@@ -8,29 +8,29 @@
     "primaryLabel": "Principal"
   },
   "hero": {
-    "badge": "Muy pronto",
-    "tagline": "Reportes de grupos pequeños para iglesias",
-    "titleA": "Vea lo que sucede ",
+    "badge": "En uso en iglesias piloto",
+    "tagline": "Cuidado de personas y grupos pequeños para iglesias",
+    "titleA": "Ve lo que sucede ",
     "titleEm": "más allá del domingo.",
-    "p1": "Sus grupos pequeños son donde sucede gran parte del ministerio de su iglesia, pero dar seguimiento a decenas de grupos no debería requerir perseguir mensajes, hojas de cálculo y reportes.",
-    "p2": "EkklesiaIO hace que los reportes de grupos pequeños sean sencillos para los líderes y útiles para el liderazgo de la iglesia.",
-    "howLink": "Vea cómo funciona",
+    "p1": "Tus grupos pequeños son donde sucede gran parte del cuidado de tu iglesia. Pero dar seguimiento a decenas de grupos y a las personas en ellos no debería depender de perseguir mensajes, hojas de cálculo y reportes.",
+    "p2": "EkklesiaIO hace que reportar sea sencillo para los líderes y ayuda al liderazgo a ver a tiempo a quién necesita cuidar.",
+    "howLink": "Mira cómo funciona",
     "noSpam": "Sin spam. Un solo correo cuando lancemos."
   },
   "form": {
-    "heroLabel": "Entérese primero cuando lancemos",
-    "ctaLabel": "Reciba un aviso cuando EkklesiaIO esté disponible",
-    "placeholder": "nombre@suiglesia.org",
+    "heroLabel": "Entérate primero cuando lancemos",
+    "ctaLabel": "Recibe un aviso cuando EkklesiaIO esté disponible",
+    "placeholder": "nombre@tuiglesia.org",
     "heroButton": "Unirme a la lista de espera",
-    "ctaButton": "Avísenme",
+    "ctaButton": "Avísame",
     "loading": "Enviando…",
     "ctaLoading": "Enviando…",
-    "invalid": "Ingrese un correo válido, por ejemplo nombre@suiglesia.org.",
-    "successTitle": "Ya está en la lista.",
-    "successBody": "Revise su bandeja de entrada para confirmar su correo. Le avisaremos en cuanto EkklesiaIO esté listo.",
-    "serverError": "Algo salió mal de nuestro lado. Inténtelo de nuevo en un momento.",
+    "invalid": "Ingresa un correo válido, por ejemplo nombre@tuiglesia.org.",
+    "successTitle": "Ya estás en la lista.",
+    "successBody": "Revisa tu bandeja de entrada para confirmar tu correo. Te avisaremos en cuanto EkklesiaIO esté listo.",
+    "serverError": "Algo salió mal de nuestro lado. Inténtalo de nuevo en un momento.",
     "retry": "Intentar de nuevo",
-    "honeypotLabel": "Deje este campo vacío"
+    "honeypotLabel": "Deja este campo vacío"
   },
   "groups": {
     "g1": "Jóvenes del martes",
@@ -52,9 +52,9 @@
   },
   "problem": {
     "eyebrow": "El problema",
-    "title": "Usted tiene los grupos. ¿Pero sabe lo que está pasando en ellos?",
-    "intro": "Puede que tenga 20, 50 o 100 grupos pequeños reuniéndose en su iglesia.",
-    "aLabel": "En sus grupos",
+    "title": "Tienes los grupos. ¿Pero sabes lo que está pasando en ellos?",
+    "intro": "Puede que tengas 20, 50 o 100 grupos pequeños reuniéndose en tu iglesia.",
+    "aLabel": "En tus grupos",
     "aItems": [
       "Los líderes están teniendo conversaciones.",
       "Las personas están pidiendo oración.",
@@ -68,9 +68,20 @@
       "Los líderes se olvidan.",
       "Los pastores tienen que andar persiguiendo a la gente.",
       "La información se pierde entre mensajes y hojas de cálculo.",
-      "E incluso cuando llegan los reportes, revisarlos todos toma tiempo."
+      "E incluso cuando llegan los reportes, revisarlos todos toma tiempo.",
+      "Y a veces alguien que necesitaba cuidado pasa desapercibido."
     ],
     "closing": "EkklesiaIO reúne todo el proceso."
+  },
+  "story": {
+    "eyebrow": "Por qué existe EkklesiaIO",
+    "title": "Nació en la iglesia, para la iglesia.",
+    "p1": "Por más de diez años he servido como líder de grupo pequeño y anciano en Iglesia Petra, en Managua. Amamos a nuestra gente, pero la información se dispersaba entre WhatsApp, hojas de Excel y reportes en Google Docs, cada uno con un formato distinto. Como líderes, a veces se nos pasaba darle seguimiento a personas que nos necesitaban.",
+    "p2": "En Hechos 6, cuando la iglesia creció, algunas viudas estaban siendo desatendidas. Los apóstoles no respondieron amando menos: se organizaron para que nadie quedara fuera. Una iglesia que crece necesita crecer en amor, y también en logística.",
+    "p3": "De esa lección nace EkklesiaIO: un sistema que nos recuerde, nos guíe y nos ayude a ver a las personas que cuidamos. Hoy lo usamos en Iglesia Petra junto al pastor Hamilton y nuestros líderes.",
+    "signature": "Luis Palacios, fundador de EkklesiaIO",
+    "stewardship": "Los miembros y quienes empiezan a llegar nos son confiados por Dios. Somos mayordomos de ambos.",
+    "nameNote": "Ekklesia: la iglesia reunida."
   },
   "how": {
     "eyebrow": "Cómo funciona",
@@ -93,8 +104,8 @@
       },
       {
         "n": "04",
-        "title": "Dé seguimiento",
-        "body": "Lleve el control de lo que requiere atención para que ninguna conversación importante se pierda."
+        "title": "Da seguimiento",
+        "body": "Lleva el control de lo que requiere atención para que ninguna conversación importante se pierda."
       }
     ]
   },
@@ -102,38 +113,38 @@
     "eyebrow": "Funciones",
     "title": "Funciones principales",
     "f1t": "Gestión de grupos pequeños",
-    "f1b": "Administre sus grupos y miembros desde un solo lugar. Agregue, elimine y organice grupos a medida que su iglesia cambia.",
+    "f1b": "Administra tus grupos y miembros desde un solo lugar. Agrega, elimina y organiza grupos a medida que tu iglesia cambia.",
     "f2t": "Reportes sencillos",
-    "f2b": "Facilite que los líderes de grupos pequeños envíen sus reportes sin añadir otra carga administrativa.",
+    "f2b": "Facilita que los líderes de grupos pequeños envíen sus reportes sin añadir otra carga administrativa.",
     "f3t": "Recordatorios automáticos",
-    "f3b": "Ayude a los líderes a recordar enviar sus reportes sin que los pastores tengan que perseguirlos.",
+    "f3b": "Ayuda a los líderes a recordar enviar sus reportes sin que los pastores tengan que perseguirlos.",
     "f4t": "Notificaciones",
-    "f4b": "Mantenga informadas a las personas indicadas cuando reportes, peticiones u otras novedades importantes requieran atención.",
+    "f4b": "Mantén informadas a las personas indicadas cuando reportes, peticiones u otras novedades importantes requieran atención.",
     "f5t": "Seguimiento",
-    "f5b": "Convierta la información de sus grupos en acciones de seguimiento para que ninguna necesidad se pierda.",
+    "f5b": "Convierte la información de tus grupos en acciones de seguimiento para que ninguna necesidad se pierda.",
     "f6t": "Visibilidad de la iglesia",
-    "f6b": "Vea lo que sucede en sus grupos pequeños y obtenga una imagen más clara de la vida de su iglesia."
+    "f6b": "Ve lo que sucede en tus grupos pequeños y obtén una imagen más clara de la vida de tu iglesia."
   },
   "ai": {
-    "eyebrow": "Información asistida por IA",
+    "eyebrow": "Próximamente: información asistida por IA",
     "titleA": "Cada reporte escuchado, ",
     "titleEm": "aunque sean decenas.",
-    "intro": "EkklesiaIO usa IA para ayudar a pastores y administradores a entender cada reporte de grupo pequeño, para que las personas detrás de ellos reciban la atención que necesitan.",
+    "intro": "EkklesiaIO usará IA para ayudar a pastores y administradores a entender cada reporte de grupo pequeño, para que las personas detrás de ellos reciban la atención que necesitan.",
     "i1t": "Resúmenes de reportes",
-    "i1b": "Obtenga los puntos clave de cada reporte, y de toda la semana en sus grupos, en pocas frases.",
+    "i1b": "Obtén los puntos clave de cada reporte, y de toda la semana en tus grupos, en pocas frases.",
     "i2t": "El tono de un vistazo",
-    "i2b": "Vea si los reportes de un grupo suenan animados, estables o con necesidad de cuidado, y note cuándo eso cambia.",
-    "i3t": "“Preste atención a…”",
-    "i3b": "Destaque los reportes, peticiones y cambios que podrían requerir la atención de un pastor, para que nada importante quede enterrado.",
+    "i2b": "Ve si los reportes de un grupo suenan animados, estables o con necesidad de cuidado, y nota cuándo eso cambia.",
+    "i3t": "“Presta atención a…”",
+    "i3b": "Destaca los reportes, peticiones y cambios que podrían requerir la atención de un pastor, para que nada importante quede enterrado.",
     "i4t": "Sugerencias de peticiones de oración",
-    "i4b": "Convierta lo que comparten los líderes en peticiones de oración sugeridas, listas para que su equipo las revise, edite y comparta.",
+    "i4b": "Convierte lo que comparten los líderes en peticiones de oración sugeridas, listas para que tu equipo las revise, edite y comparta.",
     "trustAria": "Cómo usa EkklesiaIO la IA",
     "t1s": "Siempre opcional.",
-    "t1b": "Use las sugerencias de IA que le sean útiles e ignore el resto, o desactívelas por completo. EkklesiaIO funciona igual de bien sin ellas.",
-    "t2s": "Sus líderes deciden.",
-    "t2b": "La IA solo sugiere. Nada se comparte ni se pone en acción sin que una persona lo haya revisado.",
-    "t3s": "Sus datos son privados.",
-    "t3b": "Los reportes de su iglesia nunca se usan para entrenar modelos de IA."
+    "t1b": "Usa las sugerencias de IA que te sean útiles e ignora el resto, o desactívalas por completo. EkklesiaIO funcionará igual de bien sin ellas.",
+    "t2s": "Tus líderes deciden.",
+    "t2b": "La IA solo sugerirá. Nada se compartirá ni se pondrá en acción sin que una persona lo haya revisado.",
+    "t3s": "Tus datos son privados.",
+    "t3b": "Los reportes de tu iglesia nunca se usarán para entrenar modelos de IA."
   },
   "card": {
     "aria": "Ilustración de la información semanal con IA de EkklesiaIO",
@@ -145,7 +156,7 @@
     "toneGood": "Animado",
     "toneSteady": "Estable",
     "toneCare": "Necesita cuidado",
-    "attentionLabel": "Preste atención a",
+    "attentionLabel": "Presta atención a",
     "attention": "Familias del Río: la asistencia ha bajado tres semanas seguidas.",
     "prayerLabel": "Petición de oración sugerida",
     "prayer": "“Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.”",
@@ -160,14 +171,14 @@
     "p1": "EkklesiaIO está diseñado para reducir el trabajo administrativo del ministerio de grupos pequeños, no para añadir más.",
     "p2": "Cuando los líderes dedican menos tiempo a perseguir reportes, pueden dedicar más tiempo a cuidar de las personas, edificar comunidad y hacer discípulos.",
     "missionLabel": "Misión",
-    "mission": "Ayudar a las iglesias a cuidar de las personas y hacer discípulos, dando a sus líderes una mejor visibilidad de la vida de su iglesia.",
+    "mission": "Ayudar a las iglesias a cuidar a los miembros e invitados que Dios les confía y a hacer discípulos, dando a sus líderes una mejor visibilidad de la vida de su iglesia.",
     "visionLabel": "Visión",
     "vision": "Un futuro donde cada iglesia pueda conocer, apoyar y cuidar fácilmente a las personas de su comunidad."
   },
   "cta": {
-    "titleA": "Conozca sus grupos. Cuide a su gente. ",
-    "titleEm": "Haga discípulos.",
-    "body": "Reúna los reportes de sus grupos pequeños, las notificaciones y el seguimiento en una sola plataforma sencilla."
+    "titleA": "Conoce tus grupos. Cuida a tu gente. ",
+    "titleEm": "Haz discípulos.",
+    "body": "Reúne los reportes de tus grupos pequeños, los recordatorios y el seguimiento de las personas en una sola plataforma sencilla."
   },
   "footer": {
     "privacy": "Política de privacidad",
@@ -180,36 +191,36 @@
     }
   },
   "meta": {
-    "title": "EkklesiaIO — Reportes de grupos pequeños para iglesias",
-    "description": "Vea lo que sucede más allá del domingo. EkklesiaIO hace que los reportes de grupos pequeños sean sencillos para los líderes y útiles para el liderazgo de la iglesia. Únase a la lista de espera.",
-    "ogAlt": "EkklesiaIO — Vea lo que sucede más allá del domingo."
+    "title": "EkklesiaIO — Cuidado de personas y grupos pequeños para iglesias",
+    "description": "Ve lo que sucede más allá del domingo. EkklesiaIO hace que reportar sea sencillo para los líderes y ayuda al liderazgo a ver a tiempo a quién necesita cuidar. Únete a la lista de espera.",
+    "ogAlt": "EkklesiaIO — Ve lo que sucede más allá del domingo."
   },
   "confirm": {
     "title": "Correo confirmado.",
-    "body": "¡Gracias! Le escribiremos en cuanto EkklesiaIO esté listo.",
+    "body": "¡Gracias! Te escribiremos en cuanto EkklesiaIO esté listo.",
     "invalidTitle": "Este enlace expiró o no es válido.",
-    "invalidBody": "Vuelva a unirse a la lista de espera y le enviaremos un nuevo correo de confirmación.",
+    "invalidBody": "Vuelve a unirte a la lista de espera y te enviaremos un nuevo correo de confirmación.",
     "back": "Volver a EkklesiaIO",
     "loading": "Confirmando…"
   },
   "unsubscribe": {
-    "promptTitle": "¿Cancelar su suscripción a los correos de EkklesiaIO?",
-    "promptBody": "Dejaremos de enviarle correos sobre EkklesiaIO, incluido el aviso de lanzamiento.",
+    "promptTitle": "¿Cancelar tu suscripción a los correos de EkklesiaIO?",
+    "promptBody": "Dejaremos de enviarte correos sobre EkklesiaIO, incluido el aviso de lanzamiento.",
     "button": "Cancelar suscripción",
     "loading": "Cancelando suscripción…",
     "invalidTitle": "Este enlace para cancelar la suscripción no es válido.",
-    "invalidBody": "Asegúrese de abrir el enlace completo de nuestro correo.",
-    "title": "Le hemos quitado de la lista.",
-    "body": "No recibirá más correos nuestros sobre EkklesiaIO.",
+    "invalidBody": "Asegúrate de abrir el enlace completo de nuestro correo.",
+    "title": "Te hemos quitado de la lista.",
+    "body": "No recibirás más correos nuestros sobre EkklesiaIO.",
     "back": "Volver a EkklesiaIO"
   },
   "email": {
-    "subject": "Confirme su lugar en la lista de espera de EkklesiaIO",
-    "preview": "Un clic para confirmar su correo.",
-    "heading": "Confirme su correo",
-    "body": "Gracias por su interés en EkklesiaIO. Confirme su dirección de correo para avisarle cuando lancemos.",
+    "subject": "Confirma tu lugar en la lista de espera de EkklesiaIO",
+    "preview": "Un clic para confirmar tu correo.",
+    "heading": "Confirma tu correo",
+    "body": "Gracias por tu interés en EkklesiaIO. Confirma tu dirección de correo para avisarte cuando lancemos.",
     "button": "Confirmar mi correo",
-    "ignore": "Si usted no se registró, puede ignorar este correo.",
+    "ignore": "Si no te registraste, puedes ignorar este correo.",
     "unsubscribe": "Cancelar suscripción"
   },
   "privacy": {

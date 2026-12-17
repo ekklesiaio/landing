@@ -7,6 +7,7 @@ import { HowItWorks } from "@/components/sections/how-it-works";
 import { Philosophy } from "@/components/sections/philosophy";
 import { Problem } from "@/components/sections/problem";
 import { SiteFooter } from "@/components/sections/site-footer";
+import { Story } from "@/components/sections/story";
 import { SiteHeader } from "@/components/site-header";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
@@ -27,6 +28,7 @@ export default function Home() {
       <main id="top">
         <Hero />
         <Problem />
+        <Story />
         <HowItWorks />
         <Features />
         <AiInsights />
