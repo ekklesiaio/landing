@@ -19,9 +19,9 @@ Links:
 
 ### Who we are
 
-ekklesiaio is operated by Luis Palacios, based in Managua, Nicaragua ("we", "us"). This policy explains what information we collect on **ekklesiaio.com** while ekklesiaio is in pre-launch, and what we do with it.
+EkklesiaIO is operated by Luis Palacios, based in Managua, Nicaragua ("we", "us"). This policy explains what information we collect on **ekklesiaio.com** while EkklesiaIO is in pre-launch, and what we do with it.
 
-Right now the site does one thing with personal information: it keeps a waitlist of people who want to hear when ekklesiaio launches. The ekklesiaio product itself will have its own privacy policy when it opens.
+Right now the site does one thing with personal information: it keeps a waitlist of people who want to hear when EkklesiaIO launches. The EkklesiaIO product itself will have its own privacy policy when it opens.
 
 ### Information we collect
 
@@ -40,7 +40,7 @@ We collect only what the waitlist needs. We don't ask for your name, your church
 
 ### How we use it
 
-We use your email only to send you a confirmation email and, once you confirm, updates about ekklesiaio's launch. We send these because you asked for them, and you can stop them at any time.
+We use your email only to send you a confirmation email and, once you confirm, updates about EkklesiaIO's launch. We send these because you asked for them, and you can stop them at any time.
 
 - **We never sell or rent your information**, and we don't share it with advertisers.
 - **We don't use your information to train AI models.**
@@ -70,7 +70,7 @@ Our waitlist and our service providers' systems are located in the **United Stat
 
 | Information | How long |
 | --- | --- |
-| Confirmed sign-ups | Until ekklesiaio launches and we've told you, or until you unsubscribe or ask us to delete it |
+| Confirmed sign-ups | Until EkklesiaIO launches and we've told you, or until you unsubscribe or ask us to delete it |
 | Sign-ups never confirmed | Deleted after 30 days |
 | After you unsubscribe | We keep only what's needed to make sure we never email you again (your email, language and the relevant dates). Ask us and we'll delete those too. |
 | IP addresses for rate limiting | About 10 minutes |
@@ -97,7 +97,7 @@ Our visit statistics (Vercel Analytics) don't use cookies and don't identify you
 
 ### Children
 
-ekklesiaio is built for church staff and leaders. The waitlist is not meant for anyone under 16, and we don't knowingly collect their information. If you think a child has signed up, contact us and we'll delete it.
+EkklesiaIO is built for church staff and leaders. The waitlist is not meant for anyone under 16, and we don't knowingly collect their information. If you think a child has signed up, contact us and we'll delete it.
 
 ### Changes to this policy
 
@@ -117,9 +117,9 @@ Questions or requests about your privacy: **hello@ekklesiaio.com**.
 
 ### Quiénes somos
 
-ekklesiaio es operado por Luis Palacios, con sede en Managua, Nicaragua ("nosotros"). Esta política explica qué información recopilamos en **ekklesiaio.com** mientras ekklesiaio está en etapa de prelanzamiento y qué hacemos con ella.
+EkklesiaIO es operado por Luis Palacios, con sede en Managua, Nicaragua ("nosotros"). Esta política explica qué información recopilamos en **ekklesiaio.com** mientras EkklesiaIO está en etapa de prelanzamiento y qué hacemos con ella.
 
-Por ahora, el sitio hace una sola cosa con información personal: mantiene una lista de espera de personas que quieren saber cuándo se lanza ekklesiaio. El producto ekklesiaio tendrá su propia política de privacidad cuando abra.
+Por ahora, el sitio hace una sola cosa con información personal: mantiene una lista de espera de personas que quieren saber cuándo se lanza EkklesiaIO. El producto EkklesiaIO tendrá su propia política de privacidad cuando abra.
 
 ### Información que recopilamos
 
@@ -138,7 +138,7 @@ Solo recopilamos lo que la lista de espera necesita. No le pedimos su nombre, su
 
 ### Cómo la usamos
 
-Usamos su correo solo para enviarle un correo de confirmación y, una vez que confirme, novedades sobre el lanzamiento de ekklesiaio. Se los enviamos porque usted los pidió, y puede dejar de recibirlos en cualquier momento.
+Usamos su correo solo para enviarle un correo de confirmación y, una vez que confirme, novedades sobre el lanzamiento de EkklesiaIO. Se los enviamos porque usted los pidió, y puede dejar de recibirlos en cualquier momento.
 
 - **Nunca vendemos ni alquilamos su información**, y no la compartimos con anunciantes.
 - **No usamos su información para entrenar modelos de IA.**
@@ -168,7 +168,7 @@ Nuestra lista de espera y los sistemas de nuestros proveedores se encuentran en 
 
 | Información | Cuánto tiempo |
 | --- | --- |
-| Registros confirmados | Hasta que ekklesiaio se lance y le hayamos avisado, o hasta que cancele su suscripción o nos pida eliminarlos |
+| Registros confirmados | Hasta que EkklesiaIO se lance y le hayamos avisado, o hasta que cancele su suscripción o nos pida eliminarlos |
 | Registros nunca confirmados | Se eliminan a los 30 días |
 | Después de cancelar su suscripción | Solo conservamos lo necesario para asegurarnos de no volver a escribirle (su correo, su idioma y las fechas correspondientes). Si nos lo pide, también los eliminamos. |
 | Direcciones IP para limitar intentos | Unos 10 minutos |
@@ -195,7 +195,7 @@ Nuestras estadísticas de visitas (Vercel Analytics) no usan cookies ni le ident
 
 ### Menores de edad
 
-ekklesiaio está pensado para el personal y los líderes de iglesias. La lista de espera no está dirigida a menores de 16 años, y no recopilamos su información a sabiendas. Si cree que un menor se registró, contáctenos y la eliminaremos.
+EkklesiaIO está pensado para el personal y los líderes de iglesias. La lista de espera no está dirigida a menores de 16 años, y no recopilamos su información a sabiendas. Si cree que un menor se registró, contáctenos y la eliminaremos.
 
 ### Cambios a esta política
 

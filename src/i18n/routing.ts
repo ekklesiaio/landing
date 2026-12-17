@@ -2,7 +2,7 @@ import { defineRouting } from "next-intl/routing";
 
 export const routing = defineRouting({
   locales: ["en", "es"],
-  defaultLocale: "en",
+  defaultLocale: "es",
   localePrefix: "always",
   // Persist an explicit language choice across visits (default is a session cookie).
   localeCookie: { maxAge: 60 * 60 * 24 * 365 },

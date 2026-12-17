@@ -58,7 +58,7 @@ describe("confirmAction", () => {
   it("a tampered locale falls back to the default", async () => {
     vi.mocked(confirmSubscription).mockResolvedValue(true);
 
-    expect(await redirectOf(form({ locale: "fr" }))).toBe("/en/confirm/success");
+    expect(await redirectOf(form({ locale: "fr" }))).toBe("/es/confirm/success");
   });
 
   it("a failure goes back to the confirm page with the token and an error flag", async () => {

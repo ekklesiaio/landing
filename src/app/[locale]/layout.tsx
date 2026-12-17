@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     // Images come from opengraph-image.tsx (Next also emits them as twitter:image).
     openGraph: {
       type: "website",
-      siteName: "ekklesiaio",
+      siteName: "EkklesiaIO",
       title: t("title"),
       description: t("description"),
     },
@@ -41,7 +41,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "ekklesiaio",
+    name: "EkklesiaIO",
     url: siteUrl.href,
     logo: new URL("/brand/icon.svg", siteUrl).href,
     sameAs: Object.values(socialProfiles),

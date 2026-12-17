@@ -24,7 +24,7 @@ Use the current stable versions at scaffold time, and check each library's curre
 |---|---|---|
 | Framework | **Next.js (App Router) + TypeScript (strict)** | `src/` dir. Server Components by default. |
 | Styling | **Tailwind CSS v4** | `@import "../brand/theme.css"` in `globals.css`. No CSS-in-JS. |
-| i18n | **next-intl** | Locale-prefixed routing, `en` (default) and `es`. See §6. |
+| i18n | **next-intl** | Locale-prefixed routing, `es` (default) and `en`. See §6. |
 | Validation | **zod** | Shared schema for the form and the server action. |
 | Database | **Postgres on Neon** via the Vercel Marketplace, using **Drizzle ORM** + `@neondatabase/serverless` | One table (§5.3). Migrations generated with drizzle-kit and applied at build time (§5.5). |
 | Email | **Resend** (domain already verified on Luis's DNS) + **React Email** templates | Transactional double opt-in now; the same contacts can be synced to Resend for the launch broadcast later. |
@@ -204,13 +204,13 @@ The privacy policy (`docs/privacy-policy.md`) promises that sign-ups never confi
 ## 6. Internationalization
 
 ### 6.1 Routing
-- next-intl with `locales: ['en','es']`, `defaultLocale: 'en'`, `localePrefix: 'always'`, so URLs are `/en`, `/es`, `/es/confirm`, etc.
+- next-intl with `locales: ['en','es']`, `defaultLocale: 'es'`, `localePrefix: 'always'`, so URLs are `/en`, `/es`, `/es/confirm`, etc.
 - `/` → middleware redirects to the best locale.
 
 ### 6.2 Detection order (handled by next-intl middleware)
 1. The `NEXT_LOCALE` cookie (set when the user picks a language)
-2. The `Accept-Language` header → any `es-*` maps to `es`, anything else to `en`
-3. `en` as the fallback
+2. The `Accept-Language` header → the best match of `es` or `en` (any `es-*` maps to `es`, any `en-*` to `en`)
+3. `es` as the fallback (most of our churches are Spanish-speaking)
 
 ### 6.3 Language switcher
 - A segmented control: a globe icon followed by **EN | ES** buttons. The active one is a navy fill with white text; the other is transparent with `ink` text. Its container has a 1px `line-strong` border, a 10px radius and a white fill (see the design).

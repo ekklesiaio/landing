@@ -19,7 +19,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-6 py-3">
         <a
           href={`${home}#top`}
-          aria-label="ekklesiaio"
+          aria-label="EkklesiaIO"
           className="flex items-center rounded-control outline-none focus-visible:shadow-focus"
         >
           {/* The wordmark doesn't fit beside the switcher and CTA on phones. */}
