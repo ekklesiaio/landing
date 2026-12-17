@@ -65,9 +65,13 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ loc
               <MarkPaths color={NAVY_900} crossColor={NAVY_900} />
             </g>
           </svg>
+          {/* The flex row centers the text's line box, which puts the capitals 5px above the
+              circle's center (Newsreader: 0.735em ascent, 0.715em capitals); top moves them back. */}
           <div
             style={{
               display: "flex",
+              position: "relative",
+              top: 5,
               fontFamily: "Newsreader",
               fontWeight: 600,
               fontSize: 44,
