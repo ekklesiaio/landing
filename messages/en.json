@@ -13,13 +13,13 @@
     "titleA": "See what’s happening ",
     "titleEm": "beyond Sunday.",
     "p1": "Your small groups are where much of your church’s ministry happens—but keeping track of dozens of groups shouldn’t require chasing down messages, spreadsheets, and reports.",
-    "p2": "ekklesiaio makes small-group reporting simple for leaders and actionable for church leadership.",
+    "p2": "EkklesiaIO makes small-group reporting simple for leaders and actionable for church leadership.",
     "howLink": "See how it works",
     "noSpam": "No spam. One email when we launch."
   },
   "form": {
     "heroLabel": "Be the first to know when we launch",
-    "ctaLabel": "Get notified when ekklesiaio launches",
+    "ctaLabel": "Get notified when EkklesiaIO launches",
     "placeholder": "you@yourchurch.org",
     "heroButton": "Join the waitlist",
     "ctaButton": "Notify me",
@@ -27,7 +27,7 @@
     "ctaLoading": "Sending…",
     "invalid": "Enter a valid email address, like you@yourchurch.org.",
     "successTitle": "You’re on the list.",
-    "successBody": "Check your inbox to confirm your email—we’ll let you know as soon as ekklesiaio is ready.",
+    "successBody": "Check your inbox to confirm your email—we’ll let you know as soon as EkklesiaIO is ready.",
     "serverError": "Something went wrong on our end. Please try again in a moment.",
     "retry": "Try again",
     "honeypotLabel": "Leave this field empty"
@@ -38,7 +38,7 @@
     "g3": "Men’s Thursday Study"
   },
   "mock": {
-    "aria": "Illustration of the ekklesiaio reports view",
+    "aria": "Illustration of the EkklesiaIO reports view",
     "title": "Group reports",
     "week": "This week",
     "progress": "18 of 24 groups have reported",
@@ -70,7 +70,7 @@
       "Information gets buried in messages and spreadsheets.",
       "And even when reports arrive, reviewing them all takes time."
     ],
-    "closing": "ekklesiaio brings the process together."
+    "closing": "EkklesiaIO brings the process together."
   },
   "how": {
     "eyebrow": "How it works",
@@ -118,7 +118,7 @@
     "eyebrow": "AI-assisted insights",
     "titleA": "Every report heard, ",
     "titleEm": "even when there are dozens.",
-    "intro": "ekklesiaio uses AI to help pastors and administrators make sense of every small-group report—so the people behind them get the attention they need.",
+    "intro": "EkklesiaIO uses AI to help pastors and administrators make sense of every small-group report—so the people behind them get the attention they need.",
     "i1t": "Report summaries",
     "i1b": "Get the key points of each report—and of the whole week across your groups—in a few sentences.",
     "i2t": "Tone at a glance",
@@ -127,16 +127,16 @@
     "i3b": "Surface the reports, requests, and changes that may need a pastor’s attention, so nothing important gets buried.",
     "i4t": "Prayer request suggestions",
     "i4b": "Turn what leaders share into suggested prayer requests, ready for your team to review, edit, and share.",
-    "trustAria": "How ekklesiaio uses AI",
+    "trustAria": "How EkklesiaIO uses AI",
     "t1s": "Always optional.",
-    "t1b": "Use the AI suggestions you find helpful and ignore the rest—or turn them off entirely. ekklesiaio works just as well without them.",
+    "t1b": "Use the AI suggestions you find helpful and ignore the rest—or turn them off entirely. EkklesiaIO works just as well without them.",
     "t2s": "Your leaders decide.",
     "t2b": "AI only suggests. Nothing is shared or acted on until a person has reviewed it.",
     "t3s": "Your data stays private.",
     "t3b": "Your church’s reports are never used to train AI models."
   },
   "card": {
-    "aria": "Illustration of ekklesiaio’s weekly AI insights",
+    "aria": "Illustration of EkklesiaIO’s weekly AI insights",
     "title": "Weekly insights",
     "from": "From 18 reports",
     "summaryLabel": "Summary",
@@ -157,7 +157,7 @@
     "eyebrow": "Our philosophy",
     "titleA": "Technology should support ministry, ",
     "titleEm": "not replace it.",
-    "p1": "ekklesiaio is built to reduce the administrative work around small-group ministry—not add more of it.",
+    "p1": "EkklesiaIO is built to reduce the administrative work around small-group ministry—not add more of it.",
     "p2": "When leaders spend less time chasing reports, they can spend more time caring for people, building community, and making disciples.",
     "missionLabel": "Mission",
     "mission": "To help churches care for people and make disciples by giving leaders better visibility into the life of their church.",
@@ -174,40 +174,40 @@
     "contact": "Contact",
     "navLabel": "Footer",
     "social": {
-      "facebook": "ekklesiaio on Facebook",
-      "x": "ekklesiaio on X",
-      "linkedin": "ekklesiaio on LinkedIn"
+      "facebook": "EkklesiaIO on Facebook",
+      "x": "EkklesiaIO on X",
+      "linkedin": "EkklesiaIO on LinkedIn"
     }
   },
   "meta": {
-    "title": "ekklesiaio — Small-group reporting for churches",
-    "description": "See what’s happening beyond Sunday. ekklesiaio makes small-group reporting simple for leaders and actionable for church leadership. Join the waitlist.",
-    "ogAlt": "ekklesiaio — See what’s happening beyond Sunday."
+    "title": "EkklesiaIO — Small-group reporting for churches",
+    "description": "See what’s happening beyond Sunday. EkklesiaIO makes small-group reporting simple for leaders and actionable for church leadership. Join the waitlist.",
+    "ogAlt": "EkklesiaIO — See what’s happening beyond Sunday."
   },
   "confirm": {
     "title": "You’re confirmed.",
-    "body": "Thank you! We’ll email you as soon as ekklesiaio is ready.",
+    "body": "Thank you! We’ll email you as soon as EkklesiaIO is ready.",
     "invalidTitle": "This link has expired or isn’t valid.",
     "invalidBody": "Join the waitlist again and we’ll send you a new confirmation email.",
-    "back": "Back to ekklesiaio",
+    "back": "Back to EkklesiaIO",
     "loading": "Confirming…"
   },
   "unsubscribe": {
-    "promptTitle": "Unsubscribe from ekklesiaio emails?",
-    "promptBody": "We’ll stop sending you emails about ekklesiaio, including the launch announcement.",
+    "promptTitle": "Unsubscribe from EkklesiaIO emails?",
+    "promptBody": "We’ll stop sending you emails about EkklesiaIO, including the launch announcement.",
     "button": "Unsubscribe",
     "loading": "Unsubscribing…",
     "invalidTitle": "This unsubscribe link isn’t valid.",
     "invalidBody": "Make sure you opened the full link from our email.",
     "title": "You’ve been removed from the list.",
-    "body": "You won’t receive any more emails from us about ekklesiaio.",
-    "back": "Back to ekklesiaio"
+    "body": "You won’t receive any more emails from us about EkklesiaIO.",
+    "back": "Back to EkklesiaIO"
   },
   "email": {
-    "subject": "Confirm your spot on the ekklesiaio waitlist",
+    "subject": "Confirm your spot on the EkklesiaIO waitlist",
     "preview": "One click to confirm your email.",
     "heading": "Confirm your email",
-    "body": "Thanks for your interest in ekklesiaio. Please confirm your email address so we can let you know when we launch.",
+    "body": "Thanks for your interest in EkklesiaIO. Please confirm your email address so we can let you know when we launch.",
     "button": "Confirm my email",
     "ignore": "If you didn’t sign up, you can safely ignore this email.",
     "unsubscribe": "Unsubscribe"
@@ -218,8 +218,8 @@
     "who": {
       "heading": "Who we are",
       "body": [
-        "ekklesiaio is operated by Luis Palacios, based in Managua, Nicaragua (“we”, “us”). This policy explains what information we collect on <b>ekklesiaio.com</b> while ekklesiaio is in pre-launch, and what we do with it.",
-        "Right now the site does one thing with personal information: it keeps a waitlist of people who want to hear when ekklesiaio launches. The ekklesiaio product itself will have its own privacy policy when it opens."
+        "EkklesiaIO is operated by Luis Palacios, based in Managua, Nicaragua (“we”, “us”). This policy explains what information we collect on <b>ekklesiaio.com</b> while EkklesiaIO is in pre-launch, and what we do with it.",
+        "Right now the site does one thing with personal information: it keeps a waitlist of people who want to hear when EkklesiaIO launches. The EkklesiaIO product itself will have its own privacy policy when it opens."
       ]
     },
     "collect": {
@@ -271,7 +271,7 @@
     },
     "use": {
       "heading": "How we use it",
-      "intro": "We use your email only to send you a confirmation email and, once you confirm, updates about ekklesiaio’s launch. We send these because you asked for them, and you can stop them at any time.",
+      "intro": "We use your email only to send you a confirmation email and, once you confirm, updates about EkklesiaIO’s launch. We send these because you asked for them, and you can stop them at any time.",
       "items": [
         "<b>We never sell or rent your information</b>, and we don’t share it with advertisers.",
         "<b>We don’t use your information to train AI models.</b>",
@@ -323,7 +323,7 @@
       "rows": [
         [
           "Confirmed sign-ups",
-          "Until ekklesiaio launches and we’ve told you, or until you unsubscribe or ask us to delete it"
+          "Until EkklesiaIO launches and we’ve told you, or until you unsubscribe or ask us to delete it"
         ],
         ["Sign-ups never confirmed", "Deleted after 30 days"],
         [
@@ -358,7 +358,7 @@
     },
     "children": {
       "heading": "Children",
-      "body": "ekklesiaio is built for church staff and leaders. The waitlist is not meant for anyone under 16, and we don’t knowingly collect their information. If you think a child has signed up, contact us and we’ll delete it."
+      "body": "EkklesiaIO is built for church staff and leaders. The waitlist is not meant for anyone under 16, and we don’t knowingly collect their information. If you think a child has signed up, contact us and we’ll delete it."
     },
     "changes": {
       "heading": "Changes to this policy",

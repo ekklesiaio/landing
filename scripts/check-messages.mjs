@@ -8,8 +8,20 @@ const keys = (obj, prefix = "") =>
     v && typeof v === "object" ? keys(v, `${prefix}${k}.`) : [`${prefix}${k}`],
   );
 
+const leaves = (obj, prefix = "") =>
+  Object.entries(obj).flatMap(([k, v]) =>
+    v && typeof v === "object" ? leaves(v, `${prefix}${k}.`) : [[`${prefix}${k}`, v]],
+  );
+
 const en = new Set(keys(load("en")));
 const es = new Set(keys(load("es")));
+
+// Untranslated placeholders (CLAUDE.md: "[ES TODO] English text"). A warning, not a failure,
+// so a copy change can ship with a placeholder; but it shouldn't go unnoticed.
+const todo = leaves(load("es")).filter(([, v]) => typeof v === "string" && v.includes("[ES TODO]"));
+if (todo.length) {
+  console.warn(`Untranslated in es.json ([ES TODO]):\n  ${todo.map(([k]) => k).join("\n  ")}`);
+}
 const onlyEn = [...en].filter((k) => !es.has(k));
 const onlyEs = [...es].filter((k) => !en.has(k));
 

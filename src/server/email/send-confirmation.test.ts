@@ -21,7 +21,7 @@ beforeEach(() => {
   vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://ekklesiaio.com");
   vi.stubEnv("RESEND_API_KEY", "re_test");
   vi.stubEnv("EMAIL_FROM", "hello@ekklesiaio.com");
-  vi.stubEnv("EMAIL_FROM_NAME", "ekklesiaio");
+  vi.stubEnv("EMAIL_FROM_NAME", "EkklesiaIO");
 });
 
 afterEach(() => {
@@ -34,9 +34,9 @@ describe("sendConfirmationEmail", () => {
 
     const [payload, options] = send.mock.calls[0]!;
     expect(payload).toMatchObject({
-      from: "ekklesiaio <hello@ekklesiaio.com>",
+      from: "EkklesiaIO <hello@ekklesiaio.com>",
       to: "a@b.org",
-      subject: "Confirme su lugar en la lista de espera de ekklesiaio",
+      subject: "Confirme su lugar en la lista de espera de EkklesiaIO",
       headers: {
         "List-Unsubscribe": "<https://ekklesiaio.com/api/unsubscribe?locale=es&token=unsub-token>",
         "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
@@ -51,7 +51,7 @@ describe("sendConfirmationEmail", () => {
     );
     expect(payload.html).toContain("Confirmar mi correo");
     expect(payload.html).toContain("Un clic para confirmar su correo.");
-    expect(payload.text).toContain("Gracias por su interés en ekklesiaio.");
+    expect(payload.text).toContain("Gracias por su interés en EkklesiaIO.");
     expect(payload.text).toContain("https://ekklesiaio.com/es/confirm?token=confirm-token");
   });
 
@@ -83,8 +83,8 @@ describe("sendConfirmationEmail", () => {
 
 describe("formatFrom", () => {
   it("joins the name and address", () => {
-    expect(formatFrom("hello@ekklesiaio.com", "ekklesiaio")).toBe(
-      "ekklesiaio <hello@ekklesiaio.com>",
+    expect(formatFrom("hello@ekklesiaio.com", "EkklesiaIO")).toBe(
+      "EkklesiaIO <hello@ekklesiaio.com>",
     );
   });
 
@@ -100,7 +100,7 @@ describe("formatFrom", () => {
   });
 
   it("is undefined without an address, even with a name", () => {
-    expect(formatFrom(undefined, "ekklesiaio")).toBeUndefined();
-    expect(formatFrom(" ", "ekklesiaio")).toBeUndefined();
+    expect(formatFrom(undefined, "EkklesiaIO")).toBeUndefined();
+    expect(formatFrom(" ", "EkklesiaIO")).toBeUndefined();
   });
 });

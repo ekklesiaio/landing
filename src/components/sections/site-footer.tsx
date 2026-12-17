@@ -39,7 +39,7 @@ export async function SiteFooter() {
             <span className="text-white">ekklesia</span>
             <span className="text-gold-500">io</span>
           </span>
-          <span>© {year} ekklesiaio</span>
+          <span>© {year} EkklesiaIO</span>
         </span>
         <nav
           aria-label={t("navLabel")}
