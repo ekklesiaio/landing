@@ -12,8 +12,8 @@ Written 2026-10-09 at the end of the landing-page session. Read this first.
 ## Design sources
 - **Design canvas** (Claude Design): https://claude.ai/artifact/Ap3dfFe1QwaRd1DSjKLc6s — pages "Landing page" (desktop, phones EN/ES, waitlist states, share card) and "Social media".
 - **Brand tokens:** `brand/theme.css` (Tailwind v4 `@theme`). Navy `#0B2341`, gold `#F2B544`; gold never carries text on light backgrounds (use `gold-800`/`gold-900`); body `ink #33445A`, secondary `muted #56667A`, paper `#FBFAF7`.
-- **Type:** Newsreader (display/headings, italic 400 for emphasis), Figtree (UI/body), Inter (logo wordmark only).
-- **Logos:** `public/brand/` (horizontal light/dark, `icon.svg` navy app icon, `icon-gold.svg`). Mark is centered with `translate(6 20.575) scale(1.1)` in a 100-unit viewBox. Wordmark is live Inter text (outline it someday).
+- **Type:** Newsreader (display/headings, italic 400 for emphasis), Figtree (UI/body); the "EkklesiaIO" wordmark is Newsreader SemiBold, with "IO" in gold-800 on light and gold-500 on navy.
+- **Logos:** `public/brand/` (horizontal light/dark, `icon.svg` navy app icon, `icon-gold.svg`). Mark is centered with `translate(6 20.575) scale(1.1)` in a 100-unit viewBox. Wordmark is live Newsreader SemiBold text (outline it someday).
 - Voice: warm, plain, pastoral; Spanish uses formal *usted*; "grupos pequeños".
 
 ## Next task: restyle the staff app

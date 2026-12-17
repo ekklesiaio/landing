@@ -35,9 +35,9 @@ export async function SiteFooter() {
     <footer className="bg-navy-950 px-6 py-7 text-on-dark">
       <div className={`${container} flex flex-wrap items-center justify-between gap-4 text-sm`}>
         <span className="flex items-center gap-2.5">
-          <span className="font-logo text-lg font-[650] tracking-[-0.03em]">
-            <span className="text-white">ekklesia</span>
-            <span className="text-gold-500">io</span>
+          <span className="font-display text-lg font-semibold tracking-[-0.01em]">
+            <span className="text-white">Ekklesia</span>
+            <span className="text-gold-500">IO</span>
           </span>
           <span>© {year} EkklesiaIO</span>
         </span>

@@ -1,13 +1,19 @@
 import type { SVGProps } from "react";
 
-// Inline so the wordmark <text> uses the page's loaded Inter (docs/DESIGN.md §3.4).
-// The main color is currentColor; the cross and "io" are always gold.
+// Inline so the wordmark <text> uses the page's loaded Newsreader (docs/DESIGN.md §3.4).
+// The main color is currentColor; the cross is always gold. "IO" is deep gold on light
+// backgrounds (gold never carries text on a light ground) and bright gold on navy.
 
 type Variant = "light" | "dark";
 
 const variantColor: Record<Variant, string> = {
   light: "text-navy-900",
   dark: "text-white",
+};
+
+const accentFill: Record<Variant, string> = {
+  light: "fill-gold-800",
+  dark: "fill-gold-500",
 };
 
 /**
@@ -79,9 +85,9 @@ export function Logo({
       <g transform="translate(10 10) scale(1.25)">
         <MarkPaths />
       </g>
-      <text x="105" y="77" fontSize="54" letterSpacing="-2" className="font-logo font-[650]">
-        <tspan fill="currentColor">ekklesia</tspan>
-        <tspan className="fill-gold-500">io</tspan>
+      <text x="105" y="77" fontSize="58" letterSpacing="-1" className="font-display font-semibold">
+        <tspan fill="currentColor">Ekklesia</tspan>
+        <tspan className={accentFill[variant]}>IO</tspan>
       </text>
     </svg>
   );

@@ -89,9 +89,9 @@ Everything is in `brand/theme.css`, generated from the shared tokens in `web/tok
 - Page background is `paper`. White sections and cards are `surface`. Tinted sections are `navy-50`.
 
 ### 3.2 Fonts (`next/font/google`)
-- **Newsreader** (variable, with optical size): normal and italic, weights 400 and 500 → `--font-newsreader`. Used for all headings, the step numerals, the problem-list items and the mission/vision quotes. *Italic 400* is the emphasis style (`<em>` in headings).
+- **Newsreader** (variable, with optical size): normal and italic, weights 400 and 500, plus 600 for the wordmark only → `--font-newsreader`. Used for all headings, the step numerals, the problem-list items and the mission/vision quotes. *Italic 400* is the emphasis style (`<em>` in headings).
 - **Figtree**: 400, 500, 600, 700 → `--font-figtree`. Body and UI.
-- **Inter**: 600 and 700 → `--font-inter`. **Only** for the wordmark text in the logo SVG (see §3.4). Load it with `display: "swap"` and a subset of `latin` only.
+- **Wordmark:** "EkklesiaIO" in Newsreader SemiBold (600), 58px with letter-spacing -1 inside the logo SVG (see §3.4). Inter is no longer used.
 
 ### 3.3 Layout rules
 - Content container: `max-w-[1200px] mx-auto px-6`.
@@ -105,11 +105,11 @@ Everything is in `brand/theme.css`, generated from the shared tokens in `web/tok
 ### 3.4 Logo
 `public/brand/`:
 - `logo-horizontal.svg`: mark + wordmark for light backgrounds (cropped viewBox `30 12 370 70`).
-- `logo-horizontal-on-dark.svg`: the same lockup for navy backgrounds (white mark and "ekklesia" text).
+- `logo-horizontal-on-dark.svg`: the same lockup for navy backgrounds (white mark and "Ekklesia" text, bright gold "IO").
 - `icon.svg`: the navy rounded-square app icon. Use it for the **favicon** (`app/icon.svg`) and `apple-icon`.
 - `icon-gold.svg`: the gold circle. Use it for social avatars.
 
-The wordmark is **live `<text>` in Inter**, not outlined paths. Render the logo **inline** (as a React component) so it uses the page's loaded Inter via `var(--font-inter)`. Don't use `<img src="logo.svg">`, because an `<img>` can't use web fonts and falls back to Arial. *TODO (Luis): export an outlined version of the wordmark from a vector editor; then `<img>`/`next/image` becomes fine everywhere.*
+The wordmark is **live `<text>` in Newsreader SemiBold**, not outlined paths: "Ekklesia" in navy (white on navy) and "IO" in `gold-800` on light backgrounds or `gold-500` on navy, because gold never carries text on a light ground. Render the logo **inline** (as a React component) so it uses the page's loaded Newsreader via `font-display`. Don't use `<img src="logo.svg">`, because an `<img>` can't use web fonts and falls back to Georgia. *TODO (Luis): export an outlined version of the wordmark from a vector editor; then `<img>`/`next/image` becomes fine everywhere.*
 
 ## 4. Page anatomy (top → bottom)
 
@@ -123,7 +123,7 @@ Every string below comes from `messages/*.json` (key in brackets). Visual detail
 6. **AI-assisted insights** (`#ai-insights`, navy-50 section): eyebrow, H2 with an italic tail, intro, 4 items (2×2), then a **trust list** of 3 items (optional / leaders decide / privacy) with gold-800 icons. Right column: `InsightsCard` illustration.
 7. **Philosophy**: H2 with an italic tail + two paragraphs; then the Mission and Vision panels (Newsreader quote text).
 8. **Closing CTA** (navy): white logo mark, H2 with a gold italic tail, body, **WaitlistForm** (variant dark, source `cta`, button `form.ctaButton`).
-9. **Footer** (navy-950): wordmark (HTML text in Inter), © year, links [`footer.privacy` → `/[locale]/privacy`, `footer.contact` → `mailto:` the `CONTACT_EMAIL` env var], then icon-only links to the Facebook, X and LinkedIn profiles (URLs in `src/lib/social.ts`; `aria-label` from `footer.social.*`; 20px glyph in a 44×44 hit area; new tab, `rel="me noopener noreferrer"`).
+9. **Footer** (navy-950): wordmark (HTML text in Newsreader SemiBold, "Ekklesia" white + "IO" gold), © year, links [`footer.privacy` → `/[locale]/privacy`, `footer.contact` → `mailto:` the `CONTACT_EMAIL` env var], then icon-only links to the Facebook, X and LinkedIn profiles (URLs in `src/lib/social.ts`; `aria-label` from `footer.social.*`; 20px glyph in a 44×44 hit area; new tab, `rel="me noopener noreferrer"`).
 
 The two illustrations are **static decorative mockups** with sample data (`role="img"` + `aria-label`). Their text is translated (keys `mock.*`, `card.*`, `groups.*`). Don't make them interactive.
 
@@ -226,7 +226,7 @@ The privacy policy (`docs/privacy-policy.md`) promises that sign-ups never confi
 `app/[locale]/opengraph-image.tsx` uses `ImageResponse` (1200×630) to rebuild `docs/design/social-card.dc.html` per locale:
 
 - **Background:** navy.
-- **Top row:** the gold circle icon and the "ekklesia" + gold "io" wordmark on the left, a gold-outlined "Coming soon" pill on the right.
+- **Top row:** the gold circle icon and the "Ekklesia" + gold "IO" wordmark (Newsreader SemiBold) on the left, a gold-outlined "Coming soon" pill on the right.
 - **Headline:** Newsreader 88px, with the italic tail in gold.
 - **Subline:** `on-dark` 28px.
 - **Decoration:** a large faint (8% white) logo mark in the bottom-right corner.

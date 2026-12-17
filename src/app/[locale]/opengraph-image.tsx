@@ -65,18 +65,17 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ loc
               <MarkPaths color={NAVY_900} crossColor={NAVY_900} />
             </g>
           </svg>
-          {/* The design asks for weight 650; the static font file is 600. */}
           <div
             style={{
               display: "flex",
-              fontFamily: "Inter",
+              fontFamily: "Newsreader",
               fontWeight: 600,
-              fontSize: 40,
-              letterSpacing: "-0.04em",
+              fontSize: 44,
+              letterSpacing: "-0.01em",
             }}
           >
-            <span>ekklesia</span>
-            <span style={{ color: GOLD_500 }}>io</span>
+            <span>Ekklesia</span>
+            <span style={{ color: GOLD_500 }}>IO</span>
           </div>
         </div>
         <div
@@ -148,9 +147,9 @@ function loadFonts(): Fonts {
   const font = (file: string) => readFileSync(join(process.cwd(), "assets/fonts", file));
   return [
     { name: "Newsreader", data: font("Newsreader72-Medium.ttf"), weight: 500, style: "normal" },
+    { name: "Newsreader", data: font("Newsreader72-SemiBold.ttf"), weight: 600, style: "normal" },
     { name: "Newsreader", data: font("Newsreader72-Italic.ttf"), weight: 400, style: "italic" },
     { name: "Figtree", data: font("Figtree-Regular.ttf"), weight: 400, style: "normal" },
     { name: "Figtree", data: font("Figtree-SemiBold.ttf"), weight: 600, style: "normal" },
-    { name: "Inter", data: font("Inter-SemiBold.ttf"), weight: 600, style: "normal" },
   ];
 }

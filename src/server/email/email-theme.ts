@@ -5,6 +5,7 @@
 export const emailColors = {
   navy900: "#0B2341",
   gold500: "#F2B544",
+  gold800: "#8A5B00",
   ink: "#33445A",
   muted: "#56667A",
   line: "#E2E5EA",
@@ -15,5 +16,6 @@ export const emailColors = {
 export const emailFonts = {
   display: 'Newsreader, Georgia, "Times New Roman", serif',
   sans: "Figtree, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif",
-  logo: "Inter, Arial, Helvetica, sans-serif",
+  // The wordmark: Newsreader where the client has it, Georgia otherwise.
+  logo: 'Newsreader, Georgia, "Times New Roman", serif',
 } as const;
