@@ -10,9 +10,9 @@
  * names (muted, surface, field, danger, ...) as aliases of brand tokens.
  *
  * Usage in src/app/globals.css: @import "../../brand/theme.css";
- * Fonts load with next/font (src/app/fonts.ts) as --font-newsreader, --font-figtree
- * and --font-inter. Email and share-image code can't read CSS variables and copy hex
- * values from here (src/server/email/email-theme.ts, opengraph-image.tsx).
+ * Fonts load with next/font (src/app/fonts.ts) as --font-newsreader and --font-figtree.
+ * Email and share-image code can't read CSS variables and copy hex values from here
+ * (src/server/email/email-theme.ts, opengraph-image.tsx).
  */
 
 @theme {
@@ -58,7 +58,7 @@
 
   --font-display: var(--font-newsreader), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
-  --font-logo: var(--font-inter), Arial, Helvetica, sans-serif; /* wordmark only */
+  --font-logo: var(--font-newsreader), Georgia, "Times New Roman", serif; /* wordmark only: "EkklesiaIO" in Newsreader SemiBold (600) */
 
   --text-display-xl: clamp(2.75rem, 6.2vw, 5rem); /* hero h1: 44 → 80px */
   --text-display-xl--line-height: 1.02;
