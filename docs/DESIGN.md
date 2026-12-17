@@ -104,7 +104,7 @@ Everything is in `brand/theme.css`, generated from the shared tokens in `web/tok
 
 ### 3.4 Logo
 `public/brand/`:
-- `logo-horizontal.svg`: mark + wordmark for light backgrounds (cropped viewBox `30 12 370 70`).
+- `logo-horizontal.svg`: mark + wordmark for light backgrounds (cropped viewBox `46 28 354 54`). The mark is drawn at scale 1 with its bottom on the text baseline, its roof at the cap height and the cross tip at the ascenders.
 - `logo-horizontal-on-dark.svg`: the same lockup for navy backgrounds (white mark and "Ekklesia" text, bright gold "IO").
 - `icon.svg`: the navy rounded-square app icon. Use it for the **favicon** (`app/icon.svg`) and `apple-icon`.
 - `icon-gold.svg`: the gold circle. Use it for social avatars.

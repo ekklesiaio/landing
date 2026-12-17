@@ -74,15 +74,17 @@ export function Logo({
 }: { variant?: Variant } & SVGProps<SVGSVGElement>) {
   return (
     <svg
-      viewBox="30 12 370 70"
-      width="180"
-      height="34"
+      viewBox="46 28 354 54"
+      width="172"
+      height="26"
       aria-hidden="true"
       focusable="false"
       className={`${variantColor[variant]} ${className}`}
       {...props}
     >
-      <g transform="translate(10 10) scale(1.25)">
+      {/* Scale 1: the mark's bottom sits on the text baseline (y 77), its roof on the cap
+          height and the cross tip at the ascenders, so mark and letters read as one line. */}
+      <g transform="translate(31.25 27.75)">
         <MarkPaths />
       </g>
       <text x="105" y="77" fontSize="58" letterSpacing="-1" className="font-display font-semibold">
