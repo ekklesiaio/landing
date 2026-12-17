@@ -43,14 +43,14 @@ export function ConfirmEmail({ locale, copy, confirmUrl, unsubscribeUrl }: Props
             style={{
               margin: "0 0 24px",
               fontFamily: f.logo,
-              fontSize: 22,
-              fontWeight: 650,
-              letterSpacing: "-0.03em",
+              fontSize: 24,
+              fontWeight: 600,
+              letterSpacing: "-0.01em",
               lineHeight: "28px",
             }}
           >
-            <span style={{ color: c.navy900 }}>ekklesia</span>
-            <span style={{ color: c.gold500 }}>io</span>
+            <span style={{ color: c.navy900 }}>Ekklesia</span>
+            <span style={{ color: c.gold800 }}>IO</span>
           </Text>
 
           <Section

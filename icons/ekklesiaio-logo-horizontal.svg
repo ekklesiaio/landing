@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" role="img" aria-labelledby="title desc">
-<title id="title">ekklesiaio logo</title>
+<title id="title">EkklesiaIO logo</title>
 <desc id="desc">Modern Christian SaaS logo representing a church, cross, and discipleship community.</desc>
-<g transform="translate(10 10) scale(1.25)">
+<g transform="translate(31.25 27.75)">
 
 <g>
   <!-- church roof / open arms -->
@@ -22,7 +22,5 @@
 </g>
 
 </g>
-<text x="105" y="77" font-family="Inter, Arial, Helvetica, sans-serif" font-size="54" font-weight="650" letter-spacing="-2">
-<tspan fill="#0B2341">ekklesia</tspan><tspan fill="#F2B544">io</tspan>
-</text>
+<text x="105" y="77" font-family="Newsreader, Georgia, &apos;Times New Roman&apos;, serif" font-size="58" font-weight="600" letter-spacing="-1"><tspan fill="#0B2341">Ekklesia</tspan><tspan fill="#8A5B00">IO</tspan></text>
 </svg>
