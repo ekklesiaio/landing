@@ -12,22 +12,26 @@ web
 
 ## Users
 
-- **Primary: church leadership in Latin America, Spanish first.** Senior pastors, elders and
-  small-group coordinators of Spanish-speaking churches with an active small-group ministry
-  (Petra-like churches: dozens of groups meeting in homes during the week). They decide whether
-  the church joins the waitlist. They read on a phone as often as on a laptop. English-speaking
-  churches are a second audience, served by a full English version, not a translation afterthought.
-- **Also central: small-group leaders.** Regular people, almost always volunteers who receive no
-  pay, carrying their own burdens and doing their best. They rarely decide, but the product is as
-  much their assistant as the elders' tool, and a pastor will only adopt something their leaders
-  welcome, so the page speaks to them directly.
+The page leads with small-group leaders and speaks to pastors and elders second; pastors and
+elders are the ones who decide (Luis, 2026-12-18). Both are in Spanish-speaking churches in Latin
+America with an active small-group ministry (Petra-like churches: dozens of groups meeting in homes
+during the week), and read on a phone as often as on a laptop. English-speaking churches are a
+second audience, served by a full English version, not a translation afterthought.
+
+- **First on the page: small-group leaders.** Regular people, almost always volunteers who
+  receive no pay, carrying their own burdens and doing their best. The report is their assistant
+  before it is the elders' tool, and a pastor will only adopt something their leaders welcome, so
+  the page tells the leader's side first.
+- **The ones who decide: pastors, elders and small-group coordinators.** They decide whether the
+  church joins the waitlist. The page shows them what reaches church leadership after showing what
+  it gives their leaders.
 - **Later: assimilation teams.** Volunteers who welcome first-time guests (Guests product, not
   built yet).
 
 ## Product Purpose
 
-The site explains ekklesiaio to churches before launch and collects a confirmed email waitlist
-(double opt-in, EN/ES). ekklesiaio itself helps a church see what is happening beyond Sunday and
+The site explains EkklesiaIO to churches before launch and collects a confirmed email waitlist
+(double opt-in, EN/ES). EkklesiaIO itself helps a church see what is happening beyond Sunday and
 act on it, at two levels. **For each group leader it is an assistant:** filing the weekly report
 shows them who has stopped coming and the prayer requests they shared before, which prompts a
 call to ask how things are going, and they log that care while reporting. **For church
@@ -56,7 +60,7 @@ leaders understand that and join.
   reports, each in a different format; pastors chase reports and people slip through.
 - The leader's report (seen in the app, 2026-12-17) is a four-step flow that works on a phone:
   the meeting (date, met or no meeting, where they met, prefilled with the group's usual address
-  in local style, e.g. "del parque de Bolonia 3 c. al lago"), then attendance either "one person
+  in local style, e.g. "del parque 3 c. al lago"), then attendance either "one person
   at a time" (the meeting, church on Sunday, and a note if something needs care) or as a quick
   list, then what the group shared: prayer requests, praise, and "for the elders to follow up".
   A report records attendance at the group *and* at church on Sunday.
@@ -82,7 +86,8 @@ leaders understand that and join.
   per church; several churches per ministry with switching. Installable PWA, phone and desktop.
 - **Next for leaders (planned, not built):** a skippable "update what's pending before going
   ahead" step at the start of the report: pending prayer requests, pending care, people who
-  haven't been coming. Present it as coming, never as available.
+  haven't been coming. Planned to ship before the new home page (Luis, 2026-12-18); until it is in
+  production, present it as coming, never as available.
 - **Next: the Guests product** (sold separately, same sign-in): registering first-time guests at a
   welcome table, Sunday attendance, attendance reports for the assimilation team, a follow-up log,
   membership-process events, and an online membership application. Present it as coming, never as
@@ -90,7 +95,7 @@ leaders understand that and join.
 - **Planned AI features (not built):** prayer-request suggestions, report summaries, suggested
   actions and people to contact based on the church's data (for example flagging someone as
   "could use care / a contact"), and an MCP connector so churches can connect their own agents to
-  ekklesiaio. Present AI as planned, optional and reviewed by people; not the core of the pitch.
+  EkklesiaIO. Present AI as planned, optional and reviewed by people; not the core of the pitch.
 - **Terminology:** small group / grupo pequeño (never *célula*); For you / Para ti; People to check
   on / Personas para contactar; Report status; Prayer & follow-up; care; leader, co-leader, elder,
   deacon; guest (not a member yet). Spanish uses *tú*.
@@ -117,20 +122,25 @@ leaders understand that and join.
   9:36–38). There is a lot of work and a lot of need, and few people willing to step in. Jesus
   saw the crowds "harassed and helpless, like sheep without a shepherd" and had compassion. The
   page speaks from that compassion: for the people in the groups, and for the few leaders
-  carrying them. ekklesiaio exists to help those few laborers, not to demand more of them.
+  carrying them. EkklesiaIO exists to help those few laborers, not to demand more of them.
   Scripture is quoted from a published translation (Spanish: a standard Latin American one such
-  as RVR1960), short and with its reference.
+  as RVR1960), short and with its reference. Name the English translation too, and show each
+  translation's copyright notice wherever the page quotes it.
 - The privacy policy (`docs/privacy-policy.md`) is approved by Luis; any change needs his approval.
 
 ## Evidence on Hand
 
 Approved for public use (Luis, 2026-12-17):
 - **Church names:** Ministerio Cristiano Petra, Petra Managua (live in production) and Petra
-  Carretera Sur (set up as a second church).
+  Carretera Sur (set up as a second church). Pastor Hamilton agreed to naming Carretera Sur on the
+  page before its own onboarding (Luis, 2026-12-18).
 - **A quote from Pastor Hamilton** in his own words, with his permission. Not written yet; never
   draft one for him.
 - **Screenshots of the staff app** with made-up names and data. The local dev database is seed
-  data, not Petra's real data (Luis, 2026-12-17), so screenshots can be taken from it.
+  data, not Petra's real data (Luis, 2026-12-17), so screenshots can be taken from it. Names,
+  groups and places on every product screen are invented, so none matches a real Petra group,
+  person or home, and each screen carries a small *Datos de ejemplo* / *Example data* caption
+  (Luis, 2026-12-18). Never frame a screen as a real church's report.
 - **Real photos** of Luis, Petra leaders or a group meeting, with permission. None are in the repo
   yet.
 - **The founder story:** `messages/*.json` `story.*`.
@@ -145,6 +155,14 @@ Approved for public use (Luis, 2026-12-17):
   Before publishing: confirm Francisco's permission to show it with his name (and a photo, if
   any). A light clean-up for the page ("Luis" without the @ mention, accents) needs his OK too;
   the English page shows a translation marked as such.
+
+**People and places on a public page.** Naming pastors, leaders and where groups meet is more
+sensitive in Nicaragua than elsewhere, so:
+- Each person named or pictured gives written permission, knowing the page is public and found by
+  search engines. Keep the permissions privately, not in this repo.
+- No children in photos; no house exteriors, street signs or anything that shows where a group
+  meets.
+- Example addresses and group names are invented, never a real meeting place.
 
 Not on hand, never invent: any quote or testimonial not actually given, usage numbers, other
 churches, press, prices, launch dates.

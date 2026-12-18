@@ -4,22 +4,27 @@ Landing side of the cross-repo spec `../docs/specs/landing-redesign.md` (in the 
 workspace repo). The spec holds the decisions and the page, section by section; this file holds
 the progress log, the critique that started it, and how to pick the work up.
 
-- **Branch:** `feature/landing-redesign` (this repo). One reviewable commit per stage.
+- **Where the work lands:** this plan merges to `main` as docs from `feature/landing-redesign`.
+  The build then happens on a hidden preview page, `/[locale]/preview` (`noindex`, left out of the
+  sitemap), in small PRs to `main`, each with its own Vercel preview. The last PR moves the new
+  page to `/[locale]` and deletes the old sections. Old and new message keys live side by side
+  until then (Luis, 2026-12-18).
 - **Product truth:** `PRODUCT.md` (this repo) and `../web/PRODUCT.md`.
 - **Chosen structure, first screen:** `docs/design/landing-redesign-hero-sketch.html`, a rough
   sketch in the current brand. It sets the composition only (the four report steps beside a real
-  report screen, the form inside step 4), not final copy or spacing.
+  report screen, the form inside step 4), not final copy or spacing. Its group and address are
+  example data, captioned as such.
 
 ## Progress
 
 | Stage | Status | Commit |
 | --- | --- | --- |
-| 0. Critique, PRODUCT.md, plan | ✅ done (Dec 17, 2026) | see `git log` |
-| 1. Copy, Spanish first, then English; Luis approves before layout | ⏳ next | |
-| 2. Screenshots from the staff app (seed data), both languages | | |
-| 3. Hero and header | | |
-| 4. Sections 1–4 and the closing form, one commit each | | |
-| 5. Finish: widths, a11y, Lighthouse, DESIGN.md, CLAUDE.md, critique rerun | | |
+| 0. Critique, PRODUCT.md, plan; merge the plan; "under revision" line in web's BRAND.md | ✅ plan done (Dec 17, 2026; reviewed Dec 18) | see `git log` |
+| 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | ⏳ next | |
+| 2. Hidden `/[locale]/preview` page, hero and header | | |
+| 3. Sections 1–4 and the closing form, one PR each | | |
+| 4. Screenshots from the staff app (seed data, example captions), both languages, once the "update what's pending" step is in production | | |
+| 5. Finish and swap: acceptance checks in the spec, DESIGN.md, CLAUDE.md, move to `/[locale]` | | |
 | (web) Brand guide Marketing section | | |
 
 ## How to resume (next session)
@@ -40,10 +45,11 @@ the progress log, the critique that started it, and how to pick the work up.
 
 - Francisco Morraz's permission to publish his message with his name (and photo, if any), and
   his OK on any clean-up and the English translation. The text is in `PRODUCT.md`.
-- Pastor Hamilton's quote, in his own words.
+- Pastor Hamilton's quote, in his own words. (He has agreed to naming Petra Carretera Sur.)
 - Other leaders' testimonials, with names, photos and written permission.
 - Photos: Luis, and a Petra group meeting.
 - The exact Petra line in the hero.
+- Written permission from each person named or pictured (see `PRODUCT.md`, People and places).
 
 ## Critique, Dec 17, 2026 (before the redesign)
 
@@ -107,3 +113,15 @@ touches those files.
   **the report as the page**.
 - Voice: honest about weakness, with mercy; Matthew 9:36–38 (the harvest is plentiful, the
   laborers few). The product helps leaders first, then elders.
+
+## Decisions taken in the review (Dec 18, 2026)
+
+- **Leaders first, pastors decide.** The page leads with small-group leaders; pastors and elders
+  are the ones who decide (`PRODUCT.md`, Users).
+- **Example data, labelled.** Names, groups and places on product screens are invented and carry
+  a *Datos de ejemplo* / *Example data* caption; never framed as Petra's report.
+- **Hidden preview page.** The build lands in small PRs to `main` at `/[locale]/preview`; the last
+  PR swaps it in.
+- **Screenshots after the pending step.** The "update what's pending" report step ships before
+  the new page, so screenshots are taken once it is in production and the hero shows it.
+- **Petra Carretera Sur can be named.** Pastor Hamilton agreed.
