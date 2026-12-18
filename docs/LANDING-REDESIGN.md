@@ -11,8 +11,9 @@ the progress log, the critique that started it, and how to pick the work up.
   until then (Luis, 2026-12-18).
 - **Product truth:** `PRODUCT.md` (this repo) and `../web/PRODUCT.md`.
 - **Chosen structure, first screen:** `docs/design/landing-redesign-hero-sketch.html`, a rough
-  sketch in the current brand. It sets the composition only (the four report steps beside a real
-  report screen, the form inside step 4), not final copy or spacing. Its group and address are
+  sketch in the current brand. It sets the composition only (three report steps beside a real
+  report screen, the form as its own block below them, three header links, one italic in the
+  H1), not final copy or spacing. Its group and address are
   example data, captioned as such.
 
 ## Progress
@@ -125,3 +126,7 @@ touches those files.
 - **Screenshots after the pending step.** The "update what's pending" report step ships before
   the new page, so screenshots are taken once it is in production and the hero shows it.
 - **Petra Carretera Sur can be named.** Pastor Hamilton agreed.
+- **Hero form as its own block** below report steps 1 to 3, not as a fourth step; sections get
+  their own titles, not the step names.
+- **One italic, in the H1 only** (*del domingo.*, weight 400); every other heading plain.
+- **Three header links:** Nuestra historia · Para líderes · Para pastores.
