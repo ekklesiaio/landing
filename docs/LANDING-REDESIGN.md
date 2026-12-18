@@ -21,8 +21,8 @@ the progress log, the critique that started it, and how to pick the work up.
 | Stage | Status | Commit |
 | --- | --- | --- |
 | 0. Critique, PRODUCT.md, plan; merge the spec; "under revision" line in web's BRAND.md | ✅ plan done (Dec 17, 2026; reviewed Dec 18) | see `git log` |
-| 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | 🔍 in review (Dec 18, 2026): PR into this branch | |
-| 2. Hero and header (check the header fits at 768px) | 🔍 in review (Dec 18, 2026): branch `feature/landing-hero`, on top of stage 1. The header didn't fit at 768px (it wrapped to 108px in both languages), so the links show from 1024px and `scroll-padding-top` is one value (88px). Phone is a placeholder sized like the screenshot. Header links `#leaders` and `#pastors` land once stage 3 adds those sections; `#story` is on the old story section for now | |
+| 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | ✅ merged into this branch (Dec 18, 2026; PR #25) | `c77961c`, `90645dc` |
+| 2. Hero and header (check the header fits at 768px) | ✅ merged into this branch (Dec 18, 2026; PR #26). The header didn't fit at 768px (it wrapped to 108px in both languages), so the links show from 1024px and `scroll-padding-top` is one value (88px). Phone is a placeholder sized like the screenshot. The hero form's label is `hero.formLine` (one prompt). Header links `#leaders` and `#pastors` land once stage 3 adds those sections | `9972811`…`8c2736e` |
 | 3. Sections 1–4 and the closing form, one PR each | 🚧 section 1 (Nuestra historia) in review (Dec 18, 2026): branch `feature/landing-story`, on top of stage 2. The letter replaces the old Problem and Story sections on the page (their files and keys go in stage 5); photo slot in `origin.tsx`, empty until a photo with permission arrives | |
 | 4. Screenshots from the staff app (seed data, example captions), both languages, once the "update what's pending" step is in production | | |
 | 5. Finish: acceptance checks in the spec, DESIGN.md, CLAUDE.md; merge the branch to `main` | | |
