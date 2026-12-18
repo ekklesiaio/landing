@@ -62,9 +62,9 @@ export function Hero() {
           ))}
         </ol>
 
-        <div id="waitlist" className="flex max-w-[560px] flex-col gap-2 [grid-area:form]">
-          <p className="m-0 text-[17px] font-semibold text-pretty text-navy-900">{t("formLine")}</p>
-          <WaitlistForm variant="light" source="hero" />
+        {/* The block's one prompt is the form's own label, so the input is named by it. */}
+        <div id="waitlist" className="max-w-[560px] [grid-area:form]">
+          <WaitlistForm variant="light" source="hero" label={t("formLine")} />
         </div>
 
         {/* Placeholder sized like the stage 4 screenshot (Nuevo reporte). */}

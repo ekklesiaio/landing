@@ -5,6 +5,7 @@ import { WaitlistFormClient } from "./waitlist-form-client";
 type Props = {
   variant: "light" | "dark";
   source: WaitlistSource;
+  label?: string;
 };
 
 // Server wrapper: hands the client form only the `form` messages it needs.

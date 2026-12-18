@@ -21,6 +21,9 @@ import { TurnstileWidget, type TurnstileHandle } from "./turnstile-widget";
 type Props = {
   variant: "light" | "dark";
   source: WaitlistSource;
+  /** Replaces the default label (`form.heroLabel` / `form.ctaLabel`), set larger as the
+   *  block's only prompt. The hero passes `hero.formLine`. */
+  label?: string;
 };
 
 const styles = {
@@ -56,7 +59,7 @@ const initialState: WaitlistState = { status: "idle" };
 // (the server then answers with the error state).
 const TOKEN_WAIT_MS = 5000;
 
-export function WaitlistFormClient({ variant, source }: Props) {
+export function WaitlistFormClient({ variant, source, label }: Props) {
   const t = useTranslations("form");
   const locale = useLocale();
   const [state, formAction, actionPending] = useActionState(joinWaitlist, initialState);
@@ -155,8 +158,11 @@ export function WaitlistFormClient({ variant, source }: Props) {
       noValidate
       className="flex flex-col gap-2"
     >
-      <label htmlFor={inputId} className={`text-sm font-semibold ${s.label}`}>
-        {t(isHero ? "heroLabel" : "ctaLabel")}
+      <label
+        htmlFor={inputId}
+        className={`${label ? "text-[17px] text-pretty" : "text-sm"} font-semibold ${s.label}`}
+      >
+        {label ?? t(isHero ? "heroLabel" : "ctaLabel")}
       </label>
       <div className="flex flex-wrap gap-2.5">
         <input
