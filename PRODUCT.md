@@ -62,15 +62,19 @@ leaders understand that and join.
   the meeting (date, met or no meeting, where they met, prefilled with the group's usual address
   in local style, e.g. "del parque 3 c. al lago"), then attendance either "one person
   at a time" (the meeting, church on Sunday, and a note if something needs care) or as a quick
-  list, then what the group shared: prayer requests, praise, and "for the elders to follow up".
+  list, then what the group shared: prayer requests, praise, and "for the elders to follow up",
+  then *Revisar* (review and submit).
   A report records attendance at the group *and* at church on Sunday.
-- While filing, the leader is shown people who have not been coming and their group's earlier
-  prayer requests so they can update them; this prompts calls to see how someone is doing, and
+- While filing (built today), the form lists the group's open prayer requests so the leader can
+  update them, and asks about a guest who has missed 3 or more meetings ("¿Sigue viniendo?").
+  Luis also saw people who have not been coming shown as they file (2026-12-17); stage 1
+  confirms in the app exactly what shows today. This prompts calls to see how someone is doing, and
   leaders add care log entries as they report (for example on noticing someone didn't come).
   Asking for prayer-request updates at report time proved especially helpful at Petra.
 - In the product: leaders report after their weekly meeting, nudged by email and push reminders.
-  Every update by an elder or a leader on a report, a conversation or a care log notifies the
-  other side by push and email, so follow-up keeps moving between them. Elders check *For you*
+  Submitting a report, sharing a care log entry with the elders, or posting in a report or
+  care-log conversation notifies the other side (in-app, push and email), so follow-up keeps
+  moving between them. Editing a submitted report or a care entry notifies nobody. Elders check *For you*
   daily and *Report status* weekly.
 - Visitors reach the site through social profiles, word of mouth between churches and the shared
   link; the waitlist form appears in the hero and at the end of the page.
@@ -86,7 +90,8 @@ leaders understand that and join.
   per church; several churches per ministry with switching. Installable PWA, phone and desktop.
 - **Next for leaders (planned, not built):** a skippable "update what's pending before going
   ahead" step at the start of the report: pending prayer requests, pending care, people who
-  haven't been coming. Planned to ship before the new home page (Luis, 2026-12-18); until it is in
+  haven't been coming. It gathers what the form shows along the way today into one place at the
+  start, and adds pending care. Planned to ship before the new home page (Luis, 2026-12-18); until it is in
   production, present it as coming, never as available.
 - **Next: the Guests product** (sold separately, same sign-in): registering first-time guests at a
   welcome table, Sunday attendance, attendance reports for the assimilation team, a follow-up log,
@@ -97,8 +102,10 @@ leaders understand that and join.
   "could use care / a contact"), and an MCP connector so churches can connect their own agents to
   EkklesiaIO. Present AI as planned, optional and reviewed by people; not the core of the pitch.
 - **Terminology:** small group / grupo pequeño (never *célula*); For you / Para ti; People to check
-  on / Personas para contactar; Report status; Prayer & follow-up; care; leader, co-leader, elder,
-  deacon; guest (not a member yet). Spanish uses *tú*.
+  on / Personas para contactar; Report status / Estado de reportes; Prayer & follow-up / Oración y
+  seguimiento; care / cuidado (care log / registro de cuidado); Leader activity / Actividad de
+  líderes; My activity / Mi actividad; leader / líder, co-leader / colíder, elder / anciano,
+  deacon / diácono; guest / invitado (not a member yet). Spanish uses *tú*.
 - **Site constraints:** Next.js 16 on Vercel, next-intl with `/es` (default) and `/en`; all copy in
   `messages/en.json` and `messages/es.json` with identical keys; Turnstile, rate limit and double
   opt-in on the waitlist (`CLAUDE.md`, `docs/DESIGN.md`).
@@ -151,7 +158,7 @@ Approved for public use (Luis, 2026-12-17):
 - **Testimonials from small-group leaders** with real names and photos, with each person's
   permission. Never draft one.
 - **First leader testimonial on hand** (a message Francisco Morraz, a small-group leader at Petra
-  Managua, sent Luis; quote it word for word, in Spanish):
+  Managua, sent Luis; his original message, in Spanish):
   > Gracias @Luis PALACIOS me ha ayudado mucho el seguimiento que han estado dando los ancianos,
   > las conversaciones son mas fluidas y a tiempo.
 

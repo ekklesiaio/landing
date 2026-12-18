@@ -22,7 +22,7 @@ Pre-launch, bilingual (EN/ES) landing page with an email waitlist for ekklesiaio
 
 ## Workflow
 - The DESIGN.md §11 build steps are all done (PRs #1–#10). Vercel builds apply migrations. Playwright smoke tests are a follow-up.
-- **In progress: the home page redesign**, built at the hidden `/[locale]/preview` page in small PRs to `main`. Start from `../docs/specs/landing-redesign.md`, `PRODUCT.md` and `docs/LANDING-REDESIGN.md` (progress log, critique findings, how to resume). Until it ships, DESIGN.md and the notes below describe the current page.
+- **In progress: the home page redesign**, built on `feature/landing-redesign` in small PRs into that branch (each with its Vercel preview); the branch merges to `main` once, when the redesign is done. Start from `../docs/specs/landing-redesign.md`, `PRODUCT.md` and `docs/LANDING-REDESIGN.md` (progress log, critique findings, how to resume). Until it ships, DESIGN.md and the notes below describe the current page.
 - Branch names: `feature/`, `fix/` or `chore/` + lowercase kebab-case; only `main` is exempt.
 - Don't deploy or push without asking. Luis manages the Vercel project.
 

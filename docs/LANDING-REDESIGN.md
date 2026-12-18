@@ -4,11 +4,11 @@ Landing side of the cross-repo spec `../docs/specs/landing-redesign.md` (in the 
 workspace repo). The spec holds the decisions and the page, section by section; this file holds
 the progress log, the critique that started it, and how to pick the work up.
 
-- **Where the work lands:** this plan merges to `main` as docs from `feature/landing-redesign`.
-  The build then happens on a hidden preview page, `/[locale]/preview` (`noindex`, left out of the
-  sitemap), in small PRs to `main`, each with its own Vercel preview. The last PR moves the new
-  page to `/[locale]` and deletes the old sections. Old and new message keys live side by side
-  until then (Luis, 2026-12-18).
+- **Where the work lands:** `feature/landing-redesign` stays open until the redesign is done
+  (Luis, 2026-12-18). Each stage is a small PR into that branch, with its own Vercel preview; the
+  branch (PR #24) merges to `main` once, at the end. The live page on `main` doesn't change until
+  then, so the plan files here (`PRODUCT.md`, this file) live on the branch too. Small fixes that
+  can't wait (F14–F16) go to `main` separately and are merged into the branch.
 - **Product truth:** `PRODUCT.md` (this repo) and `../web/PRODUCT.md`.
 - **Chosen structure, first screen:** `docs/design/landing-redesign-hero-sketch.html`, a rough
   sketch in the current brand. It sets the composition only (three report steps beside a real
@@ -20,12 +20,12 @@ the progress log, the critique that started it, and how to pick the work up.
 
 | Stage | Status | Commit |
 | --- | --- | --- |
-| 0. Critique, PRODUCT.md, plan; merge the plan; "under revision" line in web's BRAND.md | ✅ plan done (Dec 17, 2026; reviewed Dec 18) | see `git log` |
+| 0. Critique, PRODUCT.md, plan; merge the spec; "under revision" line in web's BRAND.md | ✅ plan done (Dec 17, 2026; reviewed Dec 18) | see `git log` |
 | 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | ⏳ next | |
-| 2. Hidden `/[locale]/preview` page, hero and header | | |
+| 2. Hero and header (check the header fits at 768px) | | |
 | 3. Sections 1–4 and the closing form, one PR each | | |
 | 4. Screenshots from the staff app (seed data, example captions), both languages, once the "update what's pending" step is in production | | |
-| 5. Finish and swap: acceptance checks in the spec, DESIGN.md, CLAUDE.md, move to `/[locale]` | | |
+| 5. Finish: acceptance checks in the spec, DESIGN.md, CLAUDE.md; merge the branch to `main` | | |
 | (web) Brand guide Marketing section | | |
 
 ## How to resume (next session)
@@ -93,7 +93,7 @@ Findings, and where the plan answers each (P = priority, H = heuristic):
 | F10 | P2 | 8 | en.json | "chase" ×4, "simple" ×5, "visibility" ×4 | Copy rewrite (stage 1) |
 | F11 | P2 | 2 | en.json / es.json | Em-dash asides, triads, antitheses | Copy rewrite (stage 1) |
 | F12 | P3 | 4 | hero.badge | Pill badge, "pilot churches" unnamed | Plain line naming Iglesia Bíblica Petra Managua |
-| F13 | P2 | — | hero.tsx:16,54 | At 1024px the card wraps, empty right half | Hero rebuild (stage 3) |
+| F13 | P2 | — | hero.tsx:16,54 | At 1024px the card wraps, empty right half | Hero rebuild (stage 2) |
 | F14 | P3 | 1 | form success | Only "check your inbox" | Say what happens next |
 | F15 | P3 | 4 | form.* | "Join the waitlist" vs "Notify me"; ES drift | One phrase per locale |
 | F16 | P3 | 9 | form.invalid | Same message for empty and malformed | Split the two cases |
@@ -104,7 +104,9 @@ Findings, and where the plan answers each (P = priority, H = heuristic):
 | F21 | P3 | 8 | item descriptions | One-word last lines | `text-pretty` |
 
 F14–F16, F20 and F21 are small and independent of the redesign; fix them in the stage that
-touches those files.
+touches those files. On the branch they reach the live page only when it merges; F16's split
+message key and its `waitlist-form-client.tsx` change go in the same PR. The placeholder uses
+`placeholder:text-muted`, the alias in `brand/theme.css` the rest of that file uses.
 
 ## Decisions taken while planning (Dec 17, 2026)
 
@@ -121,15 +123,18 @@ touches those files.
   are the ones who decide (`PRODUCT.md`, Users).
 - **Example data, labelled.** Names, groups and places on product screens are invented and carry
   a *Datos de ejemplo* / *Example data* caption; never framed as Petra's report.
-- **Hidden preview page.** The build lands in small PRs to `main` at `/[locale]/preview`; the last
-  PR swaps it in.
+- **Small PRs into the branch.** Each stage is its own PR into `feature/landing-redesign`; the
+  branch merges to `main` once at the end. (This replaces the hidden preview page decided earlier
+  the same day.)
 - **Screenshots after the pending step.** The "update what's pending" report step ships before
   the new page, so screenshots are taken once it is in production and the hero shows it.
 - **Petra Carretera Sur can be named.** Pastor Hamilton agreed.
 - **Hero form as its own block** below report steps 1 to 3, not as a fourth step; sections get
   their own titles, not the step names.
 - **One italic, in the H1 only** (*del domingo.*, weight 400); every other heading plain.
-- **Three header links:** Nuestra historia · Para líderes · Para pastores.
+- **Three header links:** Nuestra historia · Para líderes · Para pastores. With the logo, the
+  EN/ES switcher and the button they are tight at 768px; stage 2 checks the fit, and if it fails
+  the links show from 1024px and `scroll-padding-top` is rechecked.
 - **The Petra line in the hero:** *Nació en la Iglesia Bíblica Petra Managua, donde se usa cada
   semana.* / *Born at Iglesia Bíblica Petra Managua, where it's used every week.* The church's
   full name on first mention (hero and founder story), then *Petra* (`PRODUCT.md`).
