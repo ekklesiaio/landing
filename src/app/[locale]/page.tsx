@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { AiInsights } from "@/components/sections/ai-insights";
 import { ClosingCta } from "@/components/sections/closing-cta";
-import { Features } from "@/components/sections/features";
 import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
+import { Leaders } from "@/components/sections/leaders";
 import { Origin } from "@/components/sections/origin";
 import { Philosophy } from "@/components/sections/philosophy";
 import { SiteFooter } from "@/components/sections/site-footer";
@@ -27,8 +27,8 @@ export default function Home() {
       <main id="top">
         <Hero />
         <Origin />
+        <Leaders />
         <HowItWorks />
-        <Features />
         <AiInsights />
         <Philosophy />
         <ClosingCta />
