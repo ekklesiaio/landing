@@ -50,7 +50,7 @@ leaders understand that and join.
   them of people and prayer requests at the moment they report (Luis, 2026-12-17). No giving, events or
   check-in management; not a general church management system.
 - **Born in a real church.** Built by Luis Palacios, a small-group leader and elder for more than
-  ten years at Iglesia Petra in Managua, and in use there today. Not a generic SaaS adapted to
+  ten years at Iglesia Bíblica Petra Managua, and in use there today. Not a generic SaaS adapted to
   churches.
 - **Made for Latin American churches first,** Spanish and English both complete.
 
@@ -134,6 +134,9 @@ Approved for public use (Luis, 2026-12-17):
 - **Church names:** Ministerio Cristiano Petra, Petra Managua (live in production) and Petra
   Carretera Sur (set up as a second church). Pastor Hamilton agreed to naming Carretera Sur on the
   page before its own onboarding (Luis, 2026-12-18).
+- **How to name the church:** its full name, *Iglesia Bíblica Petra Managua* (as its own site,
+  iglesiapetra.org, gives it), the first time it appears on a page: the hero line and the founder
+  story. After that, *Petra* is enough. In English the name stays in Spanish (Luis, 2026-12-18).
 - **A quote from Pastor Hamilton** in his own words, with his permission. Not written yet; never
   draft one for him.
 - **Screenshots of the staff app** with made-up names and data. The local dev database is seed

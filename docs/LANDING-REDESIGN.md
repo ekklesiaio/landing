@@ -49,7 +49,6 @@ the progress log, the critique that started it, and how to pick the work up.
 - Pastor Hamilton's quote, in his own words. (He has agreed to naming Petra Carretera Sur.)
 - Other leaders' testimonials, with names, photos and written permission.
 - Photos: Luis, and a Petra group meeting.
-- The exact Petra line in the hero.
 - Written permission from each person named or pictured (see `PRODUCT.md`, People and places).
 
 ## Critique, Dec 17, 2026 (before the redesign)
@@ -92,7 +91,7 @@ Findings, and where the plan answers each (P = priority, H = heuristic):
 | F9 | P2 | 8 | philosophy.tsx | Mission/Vision cards, "X, not Y" H2 | Removed |
 | F10 | P2 | 8 | en.json | "chase" ×4, "simple" ×5, "visibility" ×4 | Copy rewrite (stage 1) |
 | F11 | P2 | 2 | en.json / es.json | Em-dash asides, triads, antitheses | Copy rewrite (stage 1) |
-| F12 | P3 | 4 | hero.badge | Pill badge, "pilot churches" unnamed | Plain line naming Petra Managua |
+| F12 | P3 | 4 | hero.badge | Pill badge, "pilot churches" unnamed | Plain line naming Iglesia Bíblica Petra Managua |
 | F13 | P2 | — | hero.tsx:16,54 | At 1024px the card wraps, empty right half | Hero rebuild (stage 3) |
 | F14 | P3 | 1 | form success | Only "check your inbox" | Say what happens next |
 | F15 | P3 | 4 | form.* | "Join the waitlist" vs "Notify me"; ES drift | One phrase per locale |
@@ -130,3 +129,6 @@ touches those files.
   their own titles, not the step names.
 - **One italic, in the H1 only** (*del domingo.*, weight 400); every other heading plain.
 - **Three header links:** Nuestra historia · Para líderes · Para pastores.
+- **The Petra line in the hero:** *Nació en la Iglesia Bíblica Petra Managua, donde se usa cada
+  semana.* / *Born at Iglesia Bíblica Petra Managua, where it's used every week.* The church's
+  full name on first mention (hero and founder story), then *Petra* (`PRODUCT.md`).
