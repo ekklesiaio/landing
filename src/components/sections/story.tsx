@@ -7,7 +7,7 @@ export function Story() {
   const t = useTranslations("story");
 
   return (
-    <section aria-labelledby="story-title" className={sectionPadding}>
+    <section id="story" aria-labelledby="story-title" className={sectionPadding}>
       <div className={`${container} flex flex-col gap-[clamp(40px,5vw,64px)]`}>
         <div className="flex flex-wrap items-start gap-[clamp(24px,5vw,72px)]">
           <div className="flex min-w-0 flex-[1_1_380px] flex-col gap-4">

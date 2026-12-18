@@ -2,14 +2,16 @@ import { useLocale, useTranslations } from "next-intl";
 import { LanguageSwitcher } from "./language-switcher";
 import { Logo, LogoMark } from "./logo";
 
+// In page order (spec decision 15). The targets are the redesigned sections 1–3.
 const navLinks = [
-  { href: "#how-it-works", key: "how" },
-  { href: "#features", key: "features" },
-  { href: "#ai-insights", key: "ai" },
+  { href: "#story", key: "story" },
+  { href: "#leaders", key: "leaders" },
+  { href: "#pastors", key: "pastors" },
 ] as const;
 
 export function SiteHeader() {
   const t = useTranslations("nav");
+  const links = useTranslations("header");
   // Anchors point at the locale home so they also work from other pages (privacy,
   // confirm). On the home page itself they stay same-document jumps.
   const home = `/${useLocale()}`;
@@ -31,15 +33,17 @@ export function SiteHeader() {
           aria-label={t("primaryLabel")}
           className="flex flex-wrap items-center gap-x-3 gap-y-3 md:gap-x-6"
         >
-          {/* Section links are desktop-only; on phones the header is one row. */}
-          <div className="hidden items-center gap-x-6 md:flex">
+          {/* Section links show from 1024px: at 768px the three links, switcher and
+              CTA don't fit beside the logo in either language (stage 2 check), so the
+              header is one row at every width. */}
+          <div className="hidden items-center gap-x-6 lg:flex">
             {navLinks.map(({ href, key }) => (
               <a
                 key={key}
                 href={`${home}${href}`}
                 className="rounded-sm text-[15px] font-medium text-ink no-underline outline-none hover:text-navy-900 focus-visible:shadow-focus"
               >
-                {t(key)}
+                {links(key)}
               </a>
             ))}
           </div>

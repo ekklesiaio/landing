@@ -2,17 +2,38 @@
 @import "../../brand/theme.css";
 
 @layer base {
-  /* Keep anchor targets (#how-it-works…) clear of the sticky header: 1 row (~71px)
-     on phones (section links hidden), 2 rows (~117px) from md until 860px, 1 row above. */
+  /* Keep anchor targets (#story…) clear of the sticky header. It is one row (~69–71px)
+     at every width, since the section links only show from 1024px, where they fit. */
   html {
     scroll-padding-top: 88px;
-
-    @media (width >= 48rem) and (width < 860px) {
-      scroll-padding-top: 134px;
-    }
   }
 
   body {
     @apply bg-paper font-sans text-[17px] leading-[1.6] text-ink antialiased;
+  }
+}
+
+@layer components {
+  /* Hero placement by grid area (hero.tsx). Plain @media, like the header, so the
+     breakpoints apply in order. */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "origin" "title" "lead" "form" "phone" "steps";
+    align-items: start;
+    gap: clamp(20px, 3vw, 28px) clamp(32px, 5vw, 72px);
+
+    @media (width >= 48rem) {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      grid-template-areas: "origin origin" "title title" "lead lead" "form form" "phone steps";
+    }
+
+    @media (width >= 64rem) {
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 340px);
+      grid-template-rows: auto auto auto auto 1fr;
+      grid-template-areas: "origin phone" "title phone" "lead phone" "steps phone" "form phone";
+      /* Tighter rows so the form stays in the first viewport at 1440×900. */
+      row-gap: 20px;
+    }
   }
 }
