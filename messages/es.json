@@ -7,15 +7,38 @@
     "langLabel": "Idioma",
     "primaryLabel": "Principal"
   },
+  "header": {
+    "story": "Nuestra historia",
+    "leaders": "Para líderes",
+    "pastors": "Para pastores"
+  },
   "hero": {
     "badge": "En uso en iglesias piloto",
     "tagline": "Cuidado de personas y grupos pequeños para iglesias",
-    "titleA": "Ve lo que sucede ",
-    "titleEm": "más allá del domingo.",
+    "titleA": "Ve lo que sucede más allá ",
+    "titleEm": "del domingo.",
     "p1": "Tus grupos pequeños son donde sucede gran parte del cuidado de tu iglesia. Pero dar seguimiento a decenas de grupos y a las personas en ellos no debería depender de perseguir mensajes, hojas de cálculo y reportes.",
     "p2": "EkklesiaIO hace que reportar sea sencillo para los líderes y ayuda al liderazgo a ver a tiempo a quién necesita cuidar.",
     "howLink": "Mira cómo funciona",
-    "noSpam": "Sin spam. Un solo correo cuando lancemos."
+    "noSpam": "Sin spam. Un solo correo cuando lancemos.",
+    "origin": "Nació en la Iglesia Bíblica Petra Managua, donde se usa cada semana.",
+    "lead": "Llenas el reporte del grupo el martes en la noche, y te recuerda quién ha dejado de venir y por qué estaban orando. El miércoles, tus ancianos ven dónde se les necesita.",
+    "stepsLabel": "Cómo se llena un reporte",
+    "steps": [
+      {
+        "title": "La reunión",
+        "body": "La fecha, dónde se reunieron o si no hubo reunión. La dirección del grupo ya viene puesta."
+      },
+      {
+        "title": "Asistencia",
+        "body": "Una persona a la vez o en una lista rápida: la reunión, la iglesia el domingo y una nota si algo necesita cuidado. Ahí mismo ves quién ha faltado a las últimas reuniones."
+      },
+      {
+        "title": "Lo que compartió el grupo",
+        "body": "Peticiones de oración, motivos de alabanza y lo que los ancianos deben seguir. También las peticiones de antes, para contar cómo siguen."
+      }
+    ],
+    "formLine": "¿Quieres usarlo en tu iglesia? Déjanos tu correo."
   },
   "form": {
     "heroLabel": "Entérate primero cuando lancemos",
@@ -180,6 +203,132 @@
     "titleEm": "Haz discípulos.",
     "body": "Reúne los reportes de tus grupos pequeños, los recordatorios y el seguimiento de las personas en una sola plataforma sencilla."
   },
+  "example": {
+    "caption": "Datos de ejemplo"
+  },
+  "origin": {
+    "title": "Una iglesia que crece necesita crecer en amor, y también en logística.",
+    "p1": "Por más de diez años he servido como líder de grupo pequeño y anciano en la Iglesia Bíblica Petra Managua. Amamos a nuestra gente, pero los reportes llegaban por WhatsApp, en hojas de Excel y en documentos de Google, cada uno con su propio formato. A veces se nos pasaba darle seguimiento a alguien que nos necesitaba.",
+    "p2": "No nos pasa solo a nosotros. En muchas iglesias los reportes llegan tarde o no llegan, el seguimiento se queda a medias y alguien que necesitaba cuidado pasa desapercibido. No es que a los líderes no les importe. Casi todos son voluntarios, sin paga, con sus propias cargas, y hacen lo mejor que pueden.",
+    "p3": "En Hechos 6, cuando la iglesia creció, algunas viudas estaban siendo desatendidas. Los apóstoles no respondieron amando menos: se organizaron para que nadie quedara fuera.",
+    "p4": "De esa lección nace EkklesiaIO: un sistema que nos recuerda, nos guía y nos ayuda a ver a las personas que cuidamos. Hoy lo usamos en Petra junto al pastor Hamilton y nuestros líderes.",
+    "stewardship": "Los miembros y quienes empiezan a llegar nos son confiados por Dios. Somos mayordomos de ambos.",
+    "signature": "Luis Palacios",
+    "signatureRole": "Líder de grupo pequeño y anciano, fundador de EkklesiaIO",
+    "nameNote": "Ekklesia: la iglesia reunida."
+  },
+  "leaders": {
+    "title": "Un asistente para cada líder de grupo pequeño.",
+    "intro": "En Petra descubrimos que el reporte ayuda primero a quien lo llena. Mientras reportas, te recuerda a las personas y lo que te contaron, y eso te lleva a llamar para preguntar cómo siguen.",
+    "items": [
+      {
+        "title": "Piensa en cada persona",
+        "body": "Una persona a la vez: si vino a la reunión, si estuvo en la iglesia el domingo y una nota si algo necesita cuidado. O todos juntos en una lista rápida."
+      },
+      {
+        "title": "Quién ha dejado de venir",
+        "body": "Junto a cada nombre ves si ha faltado a las últimas reuniones. Si un invitado lleva tres o más, el reporte te pregunta si sigue viniendo."
+      },
+      {
+        "title": "Las peticiones de antes",
+        "body": "Ves las peticiones de tu grupo por las que siguen orando y anotas si Dios ya respondió. De ahí sale la llamada: «¿Cómo sigue tu mamá?»."
+      },
+      {
+        "title": "El cuidado, en el mismo momento",
+        "body": "Si notas que alguien no vino, registras ahí mismo una llamada, un mensaje o una visita, hecha o por hacer, y decides si avisar a los ancianos."
+      }
+    ],
+    "pending": {
+      "title": "Lo pendiente, primero",
+      "body": "Al empezar el reporte ves en un solo lugar lo que quedó pendiente: peticiones de oración, cuidado y personas que no han venido. Si no hay tiempo, puedes saltarlo."
+    },
+    "supportTitle": "Y alrededor del reporte",
+    "support": [
+      "Recordatorios por correo y en tu teléfono cuando toca reportar.",
+      "El borrador se guarda solo, incluso sin conexión, así que no pierdes lo que escribiste.",
+      "Si un anciano pregunta por tu reporte, te llega el aviso y le respondes en la misma conversación.",
+      "Mi actividad te muestra lo que has hecho, para animarte, nunca para compararte."
+    ]
+  },
+  "pastors": {
+    "title": "Una petición de oración, de un martes al siguiente.",
+    "intro": "Esto es lo que te llega como pastor o anciano. Lo contamos con una sola petición, y el líder la acompaña de principio a fin.",
+    "journey": [
+      {
+        "day": "Martes en la noche",
+        "title": "El líder la agrega al reporte",
+        "body": "Después de la reunión, entre lo que compartió el grupo."
+      },
+      {
+        "day": "Miércoles",
+        "title": "Aparece en Oración y seguimiento",
+        "body": "Con las demás peticiones de la semana. Puedes copiarla para el grupo de WhatsApp de la iglesia."
+      },
+      {
+        "day": "Miércoles",
+        "title": "Para ti muestra dónde se te necesita",
+        "body": "Cuántos grupos reportaron esta semana y las Personas para contactar: quién ha faltado a su grupo o a la iglesia."
+      },
+      {
+        "day": "Jueves",
+        "title": "Un anciano le pregunta al líder",
+        "body": "En una conversación sobre el reporte. Al líder le llega una notificación y un correo, y responde ahí mismo."
+      },
+      {
+        "day": "Jueves",
+        "title": "El anciano registra el cuidado",
+        "body": "La llamada o la visita queda en el registro de cuidado, y la persona aparece como contactada."
+      },
+      {
+        "day": "El martes siguiente",
+        "title": "El líder cuenta cómo sigue",
+        "body": "Al llenar el siguiente reporte, la petición aparece entre las que siguen orando, para anotar si Dios ya respondió."
+      }
+    ],
+    "notify": "Enviar un reporte, compartir un cuidado con los ancianos o escribir en una conversación le avisa al otro lado. Así el seguimiento no se queda esperando.",
+    "privacy": "Las observaciones y conversaciones solo las ven administradores, ancianos y los líderes del grupo.",
+    "quote": "Gracias, Luis. Me ha ayudado mucho el seguimiento que han estado dando los ancianos; las conversaciones son más fluidas y a tiempo.",
+    "quoteName": "Francisco Morraz",
+    "quoteRole": "Líder de grupo pequeño en Petra Managua",
+    "quoteNote": "De un mensaje a Luis, compartido con permiso.",
+    "weekTitle": "Y cada semana, cómo van los grupos",
+    "weekBody": "Estado de reportes muestra qué grupos reportaron y cuáles necesitan seguimiento. Actividad de líderes muestra cómo va cada líder, para animar, nunca para comparar."
+  },
+  "next": {
+    "title": "Lo que viene",
+    "intro": "Esto todavía no está en EkklesiaIO. Lo decimos para que sepas hacia dónde vamos.",
+    "leadersLabel": "Próximamente, para líderes",
+    "leadersBody": "Un paso al inicio del reporte con todo lo pendiente en un solo lugar: peticiones de oración, cuidado y personas que no han venido. Se podrá saltar.",
+    "guestsLabel": "Próximamente",
+    "guestsTitle": "Invitados",
+    "guestsBody": "Para el equipo que recibe a quienes llegan por primera vez: registro en la mesa de bienvenida, asistencia del domingo y seguimiento de cada invitado hasta que se integra.",
+    "aiLabel": "Planeado",
+    "aiTitle": "Ayuda con IA, siempre opcional",
+    "aiBody": "Sugerencias de peticiones de oración, resúmenes de reportes, personas a quienes contactar según los datos de tu iglesia y un conector MCP para que tu iglesia conecte sus propios agentes.",
+    "trust": [
+      {
+        "title": "Siempre opcional.",
+        "body": "Usa lo que te sirva o apágalo. EkklesiaIO funciona igual sin IA."
+      },
+      {
+        "title": "Ustedes deciden.",
+        "body": "La IA solo sugiere. Una persona revisa antes de compartir o hacer algo."
+      },
+      {
+        "title": "Tus datos son de tu iglesia.",
+        "body": "Los reportes nunca se usarán para entrenar modelos de IA."
+      }
+    ],
+    "cardLabel": "Petición de oración sugerida",
+    "cardPrayer": "«Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.»",
+    "cardCaption": "Ejemplo de una función planeada · se revisa antes de compartir",
+    "cardEdit": "Editar",
+    "cardApprove": "Aprobar"
+  },
+  "closing": {
+    "title": "Si tu iglesia tiene grupos pequeños, nos gustaría conocerla.",
+    "body": "Te escribiremos un solo correo cuando lancemos. Todavía estamos definiendo el lanzamiento, cómo se suman las iglesias y los precios, así que por ahora no prometemos nada más."
+  },
   "footer": {
     "privacy": "Política de privacidad",
     "contact": "Contacto",
@@ -191,9 +340,9 @@
     }
   },
   "meta": {
-    "title": "EkklesiaIO — Cuidado de personas y grupos pequeños para iglesias",
-    "description": "Ve lo que sucede más allá del domingo. EkklesiaIO hace que reportar sea sencillo para los líderes y ayuda al liderazgo a ver a tiempo a quién necesita cuidar. Únete a la lista de espera.",
-    "ogAlt": "EkklesiaIO — Ve lo que sucede más allá del domingo."
+    "title": "EkklesiaIO: reportes de grupos pequeños para cuidar a las personas",
+    "description": "Un reporte semanal que le recuerda al líder a quién llamar y muestra a los ancianos dónde se les necesita. Nació en la Iglesia Bíblica Petra Managua.",
+    "ogAlt": "EkklesiaIO: Ve lo que sucede más allá del domingo."
   },
   "confirm": {
     "title": "Correo confirmado.",
@@ -380,6 +529,6 @@
     "switchTo": "View in English"
   },
   "og": {
-    "subline": "Reportes de grupos pequeños, sencillos para los líderes y útiles para el liderazgo de la iglesia."
+    "subline": "El reporte de grupos pequeños que ayuda a cada líder a cuidar a su gente."
   }
 }

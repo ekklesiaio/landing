@@ -7,6 +7,11 @@
     "langLabel": "Language",
     "primaryLabel": "Primary"
   },
+  "header": {
+    "story": "Our story",
+    "leaders": "For leaders",
+    "pastors": "For pastors"
+  },
   "hero": {
     "badge": "In use at pilot churches",
     "tagline": "Care and small-group reporting for churches",
@@ -15,7 +20,25 @@
     "p1": "Your small groups are where much of your church’s care happens. But keeping track of dozens of groups and the people in them shouldn’t depend on chasing down messages, spreadsheets, and reports.",
     "p2": "EkklesiaIO makes reporting simple for leaders and helps leadership see in time who needs care.",
     "howLink": "See how it works",
-    "noSpam": "No spam. One email when we launch."
+    "noSpam": "No spam. One email when we launch.",
+    "origin": "Born at Iglesia Bíblica Petra Managua, where it’s used every week.",
+    "lead": "You fill in your group’s report on Tuesday night, and it reminds you who has stopped coming and what they were praying for. On Wednesday, your elders see where they’re needed.",
+    "stepsLabel": "How a report is filled in",
+    "steps": [
+      {
+        "title": "The meeting",
+        "body": "The date, where you met, or that there was no meeting. The group’s address is already filled in."
+      },
+      {
+        "title": "Attendance",
+        "body": "One person at a time or in a quick list: the meeting, church on Sunday, and a note if something needs care. Right there you see who has missed the last few meetings."
+      },
+      {
+        "title": "What the group shared",
+        "body": "Prayer requests, praise, and what the elders should follow up on. Plus the earlier requests, so you can say how they’re going."
+      }
+    ],
+    "formLine": "Want to use it at your church? Leave us your email."
   },
   "form": {
     "heroLabel": "Be the first to know when we launch",
@@ -180,6 +203,132 @@
     "titleEm": "Make disciples.",
     "body": "Bring your small-group reports, reminders, and follow-up with people into one simple platform."
   },
+  "example": {
+    "caption": "Example data"
+  },
+  "origin": {
+    "title": "A growing church needs to grow in love, and in logistics too.",
+    "p1": "For more than ten years I’ve served as a small-group leader and elder at Iglesia Bíblica Petra Managua. We love our people, but reports came in over WhatsApp, in Excel sheets and in Google Docs, each in its own format. Sometimes we let follow-up slip with someone who needed us.",
+    "p2": "It isn’t only us. In many churches reports arrive late or not at all, follow-up is left half done, and someone who needed care goes unnoticed. It isn’t that leaders don’t care. Almost all of them are unpaid volunteers with burdens of their own, doing the best they can.",
+    "p3": "In Acts 6, as the church grew, some widows were being overlooked. The apostles didn’t respond by loving less: they organized so no one was left out.",
+    "p4": "EkklesiaIO grew out of that lesson: a system that reminds us, guides us, and helps us see the people we care for. Today we use it at Petra with Pastor Hamilton and our leaders.",
+    "stewardship": "Our members and the people just starting to come are both entrusted to us by God. We are stewards of both.",
+    "signature": "Luis Palacios",
+    "signatureRole": "Small-group leader and elder, founder of EkklesiaIO",
+    "nameNote": "Ekklesia: the church gathered."
+  },
+  "leaders": {
+    "title": "An assistant for every small-group leader.",
+    "intro": "At Petra we found that the report helps the person filling it in first. As you report, it reminds you of people and what they told you, and that leads you to call and ask how they’re doing.",
+    "items": [
+      {
+        "title": "Think of each person",
+        "body": "One person at a time: whether they came to the meeting, whether they were at church on Sunday, and a note if something needs care. Or everyone at once in a quick list."
+      },
+      {
+        "title": "Who has stopped coming",
+        "body": "Next to each name you see whether they’ve missed the last few meetings. If a guest has missed three or more, the report asks whether they’re still coming."
+      },
+      {
+        "title": "Earlier prayer requests",
+        "body": "You see your group’s requests you’re still praying for and note whether God has answered. That’s where the call comes from: “How’s your mom doing?”"
+      },
+      {
+        "title": "Care, in the same moment",
+        "body": "If you notice someone didn’t come, you log a call, a message or a visit right there, done or planned, and choose whether to let the elders know."
+      }
+    ],
+    "pending": {
+      "title": "What’s pending, first",
+      "body": "When you start the report, you see what’s still pending in one place: prayer requests, care, and people who haven’t been coming. If you’re short on time, you can skip it."
+    },
+    "supportTitle": "And around the report",
+    "support": [
+      "Reminders by email and on your phone when it’s time to report.",
+      "Your draft saves itself, even offline, so you don’t lose what you wrote.",
+      "If an elder asks about your report, you get a notification and reply in the same conversation.",
+      "My activity shows what you’ve done, to encourage you, never to compare you."
+    ]
+  },
+  "pastors": {
+    "title": "One prayer request, from one Tuesday to the next.",
+    "intro": "This is what reaches you as a pastor or elder. We follow a single request, and the leader stays with it from start to finish.",
+    "journey": [
+      {
+        "day": "Tuesday night",
+        "title": "The leader adds it to the report",
+        "body": "After the meeting, with what the group shared."
+      },
+      {
+        "day": "Wednesday",
+        "title": "It shows up in Prayer & follow-up",
+        "body": "With the rest of the week’s requests. You can copy it for the church’s WhatsApp group."
+      },
+      {
+        "day": "Wednesday",
+        "title": "For you shows where you’re needed",
+        "body": "How many groups reported this week, and People to check on: who has missed their group or church."
+      },
+      {
+        "day": "Thursday",
+        "title": "An elder asks the leader",
+        "body": "In a conversation on the report. The leader gets a notification and an email, and replies right there."
+      },
+      {
+        "day": "Thursday",
+        "title": "The elder logs the care",
+        "body": "The call or visit goes in the care log, and the person shows as contacted."
+      },
+      {
+        "day": "The next Tuesday",
+        "title": "The leader says how it’s going",
+        "body": "Filling in the next report, the request shows up among the ones still being prayed for, to note whether God has answered."
+      }
+    ],
+    "notify": "Submitting a report, sharing care with the elders, or writing in a conversation lets the other side know. That way follow-up doesn’t sit waiting.",
+    "privacy": "Observations and conversations are seen only by admins, elders and the group’s leaders.",
+    "quote": "Thank you, Luis. The follow-up the elders have been giving has helped me a lot; conversations are smoother and on time.",
+    "quoteName": "Francisco Morraz",
+    "quoteRole": "Small-group leader at Petra Managua",
+    "quoteNote": "From a message to Luis, translated from Spanish and shared with permission.",
+    "weekTitle": "And each week, how the groups are doing",
+    "weekBody": "Report status shows which groups reported and which need follow-up. Leader activity shows how each leader is doing, to encourage, never to compare."
+  },
+  "next": {
+    "title": "What’s next",
+    "intro": "None of this is in EkklesiaIO yet. We share it so you know where we’re headed.",
+    "leadersLabel": "Coming soon, for leaders",
+    "leadersBody": "A step at the start of the report with everything pending in one place: prayer requests, care, and people who haven’t been coming. You’ll be able to skip it.",
+    "guestsLabel": "Coming soon",
+    "guestsTitle": "Guests",
+    "guestsBody": "For the team that welcomes first-time visitors: sign-in at the welcome table, Sunday attendance, and follow-up with each guest until they settle in.",
+    "aiLabel": "Planned",
+    "aiTitle": "AI help, always optional",
+    "aiBody": "Prayer request suggestions, report summaries, people to contact based on your church’s data, and an MCP connector so your church can connect its own agents.",
+    "trust": [
+      {
+        "title": "Always optional.",
+        "body": "Use what helps or turn it off. EkklesiaIO works just as well without AI."
+      },
+      {
+        "title": "You decide.",
+        "body": "AI only suggests. A person reviews before anything is shared or acted on."
+      },
+      {
+        "title": "Your data is your church’s.",
+        "body": "Reports will never be used to train AI models."
+      }
+    ],
+    "cardLabel": "Suggested prayer request",
+    "cardPrayer": "“Let’s pray for the families in our church facing job loss: for provision, peace, and a community around them.”",
+    "cardCaption": "Example of a planned feature · reviewed before sharing",
+    "cardEdit": "Edit",
+    "cardApprove": "Approve"
+  },
+  "closing": {
+    "title": "If your church has small groups, we’d love to meet it.",
+    "body": "We’ll send you one email when we launch. We’re still working out the launch, how churches join, and pricing, so for now we promise nothing more."
+  },
   "footer": {
     "privacy": "Privacy policy",
     "contact": "Contact",
@@ -191,9 +340,9 @@
     }
   },
   "meta": {
-    "title": "EkklesiaIO — Care and small-group reporting for churches",
-    "description": "See what’s happening beyond Sunday. EkklesiaIO makes reporting simple for leaders and helps leadership see in time who needs care. Join the waitlist.",
-    "ogAlt": "EkklesiaIO — See what’s happening beyond Sunday."
+    "title": "EkklesiaIO: small-group reports that help churches care for people",
+    "description": "A weekly report that reminds each leader who to call and shows elders where they’re needed. Born at Iglesia Bíblica Petra Managua.",
+    "ogAlt": "EkklesiaIO: See what’s happening beyond Sunday."
   },
   "confirm": {
     "title": "You’re confirmed.",
@@ -384,6 +533,6 @@
     "switchTo": "Ver en español"
   },
   "og": {
-    "subline": "Small-group reporting, simple for leaders and actionable for church leadership."
+    "subline": "The small-group report that helps each leader care for their people."
   }
 }

@@ -21,7 +21,7 @@ the progress log, the critique that started it, and how to pick the work up.
 | Stage | Status | Commit |
 | --- | --- | --- |
 | 0. Critique, PRODUCT.md, plan; merge the spec; "under revision" line in web's BRAND.md | ✅ plan done (Dec 17, 2026; reviewed Dec 18) | see `git log` |
-| 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | ⏳ next | |
+| 1. Copy, Spanish first, then English, beside the old keys; Luis approves before layout | 🔍 in review (Dec 18, 2026): PR into this branch | |
 | 2. Hero and header (check the header fits at 768px) | | |
 | 3. Sections 1–4 and the closing form, one PR each | | |
 | 4. Screenshots from the staff app (seed data, example captions), both languages, once the "update what's pending" step is in production | | |
