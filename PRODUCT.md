@@ -155,9 +155,9 @@ Approved for public use (Luis, 2026-12-17):
   > Gracias @Luis PALACIOS me ha ayudado mucho el seguimiento que han estado dando los ancianos,
   > las conversaciones son mas fluidas y a tiempo.
 
-  Francisco agreed to have his comments shared with his name (Luis, 2026-12-18). Still to ask
-  him: a photo, if any, and his OK on a light clean-up for the page ("Luis" without the @
-  mention, accents); the English page shows a translation marked as such.
+  Francisco agreed to have his comments shared with his name, to a light clean-up for the page
+  ("Luis" without the @ mention, accents) and to the English translation, which the English
+  page marks as such (Luis, 2026-12-18). His photo comes later.
 
 **People and places on a public page.** Naming pastors, leaders and where groups meet is more
 sensitive in Nicaragua than elsewhere, so:

@@ -44,9 +44,9 @@ the progress log, the critique that started it, and how to pick the work up.
 
 ## Waiting on Luis (none blocks the release)
 
-- Francisco Morraz agreed to have his message shared with his name (Luis, 2026-12-18). Still to
-  ask him: a photo, if any, and his OK on any clean-up and the English translation. The text is
-  in `PRODUCT.md`.
+- Francisco Morraz's photo (Luis will get it later). He agreed to have his message shared with
+  his name, lightly cleaned up and translated into English (Luis, 2026-12-18). The text is in
+  `PRODUCT.md`.
 - Pastor Hamilton's quote, in his own words. (He has agreed to naming Petra Carretera Sur.)
 - Other leaders' testimonials, with names, photos and written permission.
 - Photos: Luis, and a Petra group meeting.
