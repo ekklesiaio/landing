@@ -231,7 +231,7 @@
       },
       {
         "title": "Las peticiones de antes",
-        "body": "Ves las peticiones de tu grupo por las que siguen orando y anotas si Dios ya respondió. De ahí sale la llamada: «¿Cómo sigue tu mamá?»."
+        "body": "Ves las peticiones de tu grupo por las que siguen orando y anotas si Dios ya respondió. De ahí sale la llamada: “¿Cómo sigue tu mamá?”."
       },
       {
         "title": "El cuidado, en el mismo momento",
@@ -267,7 +267,7 @@
       {
         "day": "Miércoles",
         "title": "Para ti muestra dónde se te necesita",
-        "body": "Cuántos grupos reportaron esta semana y las Personas para contactar: quién ha faltado a su grupo o a la iglesia."
+        "body": "Cuántos grupos reportaron esta semana y Personas para contactar: quién ha faltado a su grupo o a la iglesia."
       },
       {
         "day": "Jueves",
@@ -282,7 +282,7 @@
       {
         "day": "El martes siguiente",
         "title": "El líder cuenta cómo sigue",
-        "body": "Al llenar el siguiente reporte, la petición aparece entre las que siguen orando, para anotar si Dios ya respondió."
+        "body": "Al llenar el siguiente reporte, la petición aparece entre las que siguen en oración, para anotar si Dios ya respondió."
       }
     ],
     "notify": "Enviar un reporte, compartir un cuidado con los ancianos o escribir en una conversación le avisa al otro lado. Así el seguimiento no se queda esperando.",
@@ -320,7 +320,7 @@
       }
     ],
     "cardLabel": "Petición de oración sugerida",
-    "cardPrayer": "«Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.»",
+    "cardPrayer": "“Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.”",
     "cardCaption": "Ejemplo de una función planeada · se revisa antes de compartir",
     "cardEdit": "Editar",
     "cardApprove": "Aprobar"
