@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 
 // Shared text styles from docs/design/landing-page.dc.html.
 
@@ -20,6 +20,28 @@ export function Eyebrow({
       {children}
     </span>
   );
+}
+
+const brandName = "EkklesiaIO";
+
+/**
+ * Colors "EkklesiaIO" inside a line of text the way the logo does on light backgrounds:
+ * "Ekklesia" navy, "IO" deep gold (gold-500 fails contrast as text on paper). It keeps the
+ * name readable when the line is set in capitals, like an eyebrow.
+ */
+export function WithBrandName({ text }: { text: string }) {
+  const parts = text.split(brandName);
+  return parts.map((part, i) => (
+    <Fragment key={i}>
+      {part}
+      {i < parts.length - 1 && (
+        <span>
+          <span className="text-navy-900">Ekklesia</span>
+          <span className="text-gold-800">IO</span>
+        </span>
+      )}
+    </Fragment>
+  ));
 }
 
 /** Section h2: Newsreader 34 → 54px. */

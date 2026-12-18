@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { container, Eyebrow, sectionPadding, sectionTitle } from "../typography";
+import { container, Eyebrow, sectionPadding, sectionTitle, WithBrandName } from "../typography";
 
 const paragraphs = ["p1", "p2", "p3"] as const;
 
@@ -11,7 +11,9 @@ export function Story() {
       <div className={`${container} flex flex-col gap-[clamp(40px,5vw,64px)]`}>
         <div className="flex flex-wrap items-start gap-[clamp(24px,5vw,72px)]">
           <div className="flex min-w-0 flex-[1_1_380px] flex-col gap-4">
-            <Eyebrow>{t("eyebrow")}</Eyebrow>
+            <Eyebrow>
+              <WithBrandName text={t("eyebrow")} />
+            </Eyebrow>
             <h2 id="story-title" className={`${sectionTitle} text-navy-900`}>
               {t("title")}
             </h2>
