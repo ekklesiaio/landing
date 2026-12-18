@@ -4,10 +4,9 @@ import { ClosingCta } from "@/components/sections/closing-cta";
 import { Features } from "@/components/sections/features";
 import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
+import { Origin } from "@/components/sections/origin";
 import { Philosophy } from "@/components/sections/philosophy";
-import { Problem } from "@/components/sections/problem";
 import { SiteFooter } from "@/components/sections/site-footer";
-import { Story } from "@/components/sections/story";
 import { SiteHeader } from "@/components/site-header";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
@@ -27,8 +26,7 @@ export default function Home() {
       <SiteHeader />
       <main id="top">
         <Hero />
-        <Problem />
-        <Story />
+        <Origin />
         <HowItWorks />
         <Features />
         <AiInsights />
