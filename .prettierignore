@@ -1,6 +1,7 @@
 .next/
 node_modules/
 package-lock.json
+.impeccable/
 
 # Hand-maintained sources: keep their formatting as authored.
 brand/
