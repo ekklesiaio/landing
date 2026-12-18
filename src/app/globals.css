@@ -33,7 +33,7 @@
       grid-template-rows: auto auto auto auto 1fr;
       grid-template-areas: "origin phone" "title phone" "lead phone" "steps phone" "form phone";
       /* Tighter rows so the form stays in the first viewport at 1440×900. */
-      row-gap: 20px;
+      row-gap: 16px;
     }
   }
 }

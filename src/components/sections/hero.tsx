@@ -40,21 +40,23 @@ export function Hero() {
 
         <ol
           aria-label={t("stepsLabel")}
-          className="m-0 max-w-[680px] list-none p-0 [grid-area:steps]"
+          className="m-0 max-w-[720px] list-none p-0 [grid-area:steps]"
         >
           {steps.map((step, i) => (
-            <li key={step.title} className="flex gap-4 border-t border-line py-3.5 last:border-b">
+            <li key={step.title} className="flex gap-4 border-t border-line py-3 last:border-b">
               <span
                 aria-hidden="true"
-                className={`flex size-9 flex-none items-center justify-center rounded-full border-2 border-navy-900 text-[15px] font-bold ${
+                className={`flex size-8 flex-none items-center justify-center rounded-full border-2 border-navy-900 text-[15px] font-bold ${
                   i === 0 ? "bg-navy-900 text-white" : "text-navy-900"
                 }`}
               >
                 {i + 1}
               </span>
-              <div className="flex flex-col gap-1">
-                <p className="m-0 text-lg leading-snug font-semibold text-navy-900">{step.title}</p>
-                <p className="m-0 text-[15px] leading-normal text-pretty text-muted">{step.body}</p>
+              <div className="flex flex-col gap-0.5">
+                <p className="m-0 text-[17px] leading-snug font-semibold text-navy-900">
+                  {step.title}
+                </p>
+                <p className="m-0 text-[15px] leading-[1.45] text-pretty text-muted">{step.body}</p>
               </div>
             </li>
           ))}
