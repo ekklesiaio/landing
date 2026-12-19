@@ -71,7 +71,9 @@ export function Pastors() {
                 {band.screen && (
                   <DesktopScreen
                     caption={example("caption")}
-                    className="md:col-start-2 lg:col-start-auto"
+                    // Hidden on phones: a desktop screen shrunk to ~350px can't be read,
+                    // and it saves the page budget (Luis, Dec 18, 2026).
+                    className="max-md:hidden md:col-start-2 lg:col-start-auto"
                   />
                 )}
 
