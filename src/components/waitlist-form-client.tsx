@@ -38,7 +38,9 @@ const styles = {
     label: "text-navy-900",
     input: "border-field focus:border-navy-900",
     inputError: "border-danger",
-    button: "px-[22px]",
+    // A solid ring the gold halo alone didn't give on a gold button (review, Dec 19, 2026).
+    button:
+      "px-[22px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy-900",
     message: "text-muted",
     messageError: "text-danger",
     success: "border-navy-900 bg-surface",
@@ -48,9 +50,11 @@ const styles = {
   },
   dark: {
     label: "text-white",
-    input: "border-white",
+    input:
+      "border-white focus:outline-2 focus:outline-offset-2 focus:outline-solid focus:outline-gold-500",
     inputError: "border-danger-on-dark",
-    button: "px-6",
+    button:
+      "px-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-white",
     message: "text-on-dark",
     messageError: "text-danger-on-dark",
     success: "border-gold-500 bg-navy-800",
@@ -86,8 +90,10 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
 
   const s = styles[variant];
   const isHero = source === "hero";
-  const inputId = `${source}-email`;
-  const messageId = `${source}-msg`;
+  // Ids carry the locale: after the language switch Next keeps the previous page hidden in the
+  // DOM, and two labels with one `for` gave the field both languages' names.
+  const inputId = `${locale}-${source}-email`;
+  const messageId = `${locale}-${source}-msg`;
 
   // F16: an empty field and a malformed address get different messages. The server's
   // "invalid" result carries what was typed, so the no-JS path can tell them apart too.
@@ -211,9 +217,9 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
       <input type="hidden" name="source" value={source} />
       {/* Honeypot: hidden from people and assistive tech; bots that fill it get a fake success. */}
       <div className="sr-only" aria-hidden="true">
-        <label htmlFor={`${source}-company`}>{t("honeypotLabel")}</label>
+        <label htmlFor={`${locale}-${source}-company`}>{t("honeypotLabel")}</label>
         <input
-          id={`${source}-company`}
+          id={`${locale}-${source}-company`}
           type="text"
           name="company"
           tabIndex={-1}

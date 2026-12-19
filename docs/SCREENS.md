@@ -8,7 +8,7 @@ and 9). Never draw or edit a mockup in their place.
 | File | Where | Account | Screen |
 | --- | --- | --- | --- |
 | `report-step-1.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`: step 1 of a new report for Primeros Pasos, dated Tuesday Dec 15 |
-| `attendance.webp` | Para líderes (`leaders.tsx`) | leader | Phone, the same report's review step, scrolled to Mayra Solís Obando's "Hasn't come to the last 6 meetings" note |
+| `attendance.webp` | Para líderes (`leaders.tsx`) | leader | Phone, the same report's draft (quick list), scrolled to Mayra Solís Obando's "Hasn't come to the last 5 meetings" note |
 | `prayer-follow-up.webp` | Para pastores, Wednesday | admin | Desktop, `/dashboard/prayer` (week of Dec 13–19), cropped to the Prayer requests card |
 | `conversation.webp` | Para pastores, Thursday (hidden below 768px) | admin | Desktop, `/groups/reports/15?person=52`: the conversation about Ruth Silva Báez, cropped to the report and the panel |
 
@@ -19,7 +19,8 @@ Tuesday, and the prayer items are gentle ones (a wedding, a trip, exams). Those 
 seed and database used for the capture (not committed to members-api). The two desktop screens are
 16:10 crops so their text reads at the frame's size: Prayer requests card at 1440 px wide, clip
 1144×715 at 2×; conversation at a 1200×900 viewport, clip x 256, 944×590 at 2×; both resized to
-1280×800. `attendance.webp` is still the Dec 18 capture.
+1280×800. `attendance.webp` was retaken the same way the same day; the guest's note reads 5 missed
+meetings there (the Tuesday Dec 15 report was removed locally so the hero could file it).
 
 Taken Dec 18, 2026, from the flow in production that day, before the "update what's pending"
 step shipped (spec decision 11 allowed this). Retake the hero and attendance screens once that
