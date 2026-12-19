@@ -58,8 +58,8 @@
   "origin": {
     "title": "Una iglesia que crece necesita crecer en amor, y también en logística.",
     "p1": "Por más de diez años he servido como líder de grupo pequeño y anciano en la Iglesia Bíblica Petra Managua. Amamos a nuestra gente, por eso nos reunimos en grupos pequeños. Pero cuando termina la reunión, ¿cómo reporta el líder cómo va su grupo? ¿Cómo lleva el control de lo que está pasando? Probamos WhatsApp, hojas de Excel y documentos de Google, y tratamos de estandarizarlos, pero reportar y llevar el control seguía costando. A veces todavía se nos pasaba darle seguimiento a alguien que nos necesitaba.",
-    "p2": "En Hechos 6, cuando la iglesia creció, algunas viudas estaban siendo desatendidas. Los apóstoles no respondieron amando menos: se organizaron para que nadie quedara fuera.",
-    "p3": "De esa lección nace EkklesiaIO: un sistema que nos recuerda, nos guía y nos ayuda a ver a las personas que cuidamos. Hoy lo usamos en Petra junto al pastor Hamilton y nuestros líderes.",
+    "p2": "En Hechos 6, cuando la iglesia creció, algunas viudas estaban siendo desatendidas. Los apóstoles no respondieron amando menos: se organizaron para responder a las necesidades.",
+    "p3": "De esa lección nace EkklesiaIO: un sistema que nos recuerda, y nos ayuda a ver a las personas que cuidamos. Hoy lo usamos en Petra junto a los pastores, ancianos y nuestros líderes.",
     "stewardship": "Los miembros y quienes empiezan a llegar nos son confiados por Dios. Somos mayordomos de ambos.",
     "signature": "Luis Palacios",
     "signatureRole": "Líder de grupo pequeño y anciano, fundador de EkklesiaIO",
@@ -95,7 +95,7 @@
       "Recordatorios por correo y en tu teléfono cuando toca reportar.",
       "El borrador se guarda solo, incluso sin conexión, así que no pierdes lo que escribiste.",
       "Si un anciano pregunta por tu reporte, te llega el aviso y le respondes en la misma conversación.",
-      "Mi actividad te muestra lo que has hecho, para animarte, nunca para compararte."
+      "Mi actividad te muestra lo que has hecho, para animarte."
     ]
   },
   "pastors": {
@@ -139,7 +139,7 @@
     "quoteRole": "Líder de grupo pequeño en Petra Managua",
     "quoteNote": "Sobre las notificaciones de EkklesiaIO",
     "weekTitle": "Y cada semana, cómo van los grupos",
-    "weekBody": "Estado de reportes muestra qué grupos reportaron y cuáles necesitan seguimiento. Actividad de líderes muestra cómo va cada líder, para animar, nunca para comparar."
+    "weekBody": "Estado de reportes muestra qué grupos reportaron y cuáles necesitan seguimiento. Actividad de líderes muestra cómo va cada líder, para animar."
   },
   "next": {
     "title": "Lo que viene",
