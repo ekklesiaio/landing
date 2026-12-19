@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ClosingCta } from "@/components/sections/closing-cta";
+import { Closing } from "@/components/sections/closing";
 import { Hero } from "@/components/sections/hero";
 import { Leaders } from "@/components/sections/leaders";
 import { Next } from "@/components/sections/next";
@@ -29,7 +29,7 @@ export default function Home() {
         <Leaders />
         <Pastors />
         <Next />
-        <ClosingCta />
+        <Closing />
       </main>
       <SiteFooter />
     </>
