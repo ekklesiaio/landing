@@ -31,7 +31,7 @@ Use the current stable versions at scaffold time, and check each library's curre
 | Email | **Resend** (domain already verified on Luis's DNS) + **React Email** templates | Transactional double opt-in now; the same contacts can be synced to Resend for the launch broadcast later. |
 | Bot protection | **Cloudflare Turnstile** (managed / invisible mode) + a honeypot field | Verified server-side in the action. |
 | Rate limiting | **Upstash Redis + `@upstash/ratelimit`** via the Vercel Marketplace | 5 submissions per IP per 10 min. |
-| Analytics | **@vercel/analytics** | Track a `waitlist_submit` custom event with `{ locale, source }`. No cookies, so no consent banner needed for this. |
+| Analytics | **@vercel/analytics** | Track a `waitlist_submit` custom event with `{ locale, source }`. No cookies, so no consent banner needed for this. On Vercel's Free plan (where the project stays) only page views are recorded; signup counts come from the `waitlist_signups` table. |
 | Icons | Inline SVG components (paths are in the design file) | Don't add an icon library for the dozen icons used. |
 | Hosting | **Vercel**; DNS on **Cloudflare** | Cloudflare records for Vercel should be **DNS only (grey cloud)**, not proxied. |
 

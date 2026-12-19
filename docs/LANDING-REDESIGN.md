@@ -125,7 +125,19 @@ message key and its `waitlist-form-client.tsx` change go in the same PR. The pla
 | Every product claim traces to `PRODUCT.md` | ✅ Checked against `web` where `PRODUCT.md` was vague: every person past the minimum streak shows "missed the last N meetings" and guests at 3+ get "Still coming?" (`person-step.tsx`); drafts save offline ("Saved on this device · will sync"); logging care marks the person in People to check on. Wording: the English journey says "shows as contacted" where the app says "checked on" (Spanish matches: *contactada*) |
 | Example-data caption on every screen; permissions | ✅ All four screens, both languages. Francisco Morraz's permission is recorded in `PRODUCT.md`. Confirmed by Luis, Dec 18: Pastor Hamilton gave permission to be named in the letter (`origin.p3`), and the seed addresses on the screens ("Altagracia, de la iglesia de Altagracia 2 c. al sur…", "Altamira, de la farmacia Altamira…") are invented, not real homes |
 | Playwright smoke test | ✅ `e2e/home.spec.ts` (Dec 18, 2026). Against the `feature/landing-redesign` preview: desktop 10 passed, including all four signups (both forms, both locales); phone 8 passed, 2 skipped (the header links, which show from 1024px). Local production build: 14 passed, 6 skipped (signups need `BASE_URL`). Getting there needed Cloudflare's Turnstile test keys and the Resend variables added to Vercel's Preview environment (previews couldn't take signups before), then a redeploy. The local `DATABASE_URL` is still rejected by Neon (stale after the branch clean-up), so signups on `npm run dev` fail |
-| `waitlist_submit` counts per source before the merge; Vercel Pro on | ⏳ Luis, in the Vercel dashboard |
+| Signup baseline per source before the merge | ⏳ Luis, in the Neon console, the day the branch merges. The project stays on Vercel's Free plan (Luis, Dec 18), which doesn't record custom events, so the baseline comes from the `waitlist_signups` table instead of `waitlist_submit` (the `track()` call stays). Run the query below against production for the 4 weeks before the merge, then 4 weeks after with the window moved, and compare confirmed signups per source; Vercel Web Analytics page views (recorded on Free) give the conversion rate |
+
+Baseline query (production database):
+
+```sql
+select source, status, count(*)
+from waitlist_signups
+where created_at >= now() - interval '4 weeks'
+group by source, status
+order by source, status;
+```
+
+`source` is `hero` or `cta` (the closing form). Rows from the smoke tests (`delivered+smoke-…@resend.dev`) only reach preview databases.
 
 ## Decisions taken while planning (Dec 17, 2026)
 
