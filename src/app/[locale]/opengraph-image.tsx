@@ -57,7 +57,8 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ loc
         </g>
       </svg>
 
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+      {/* Logo only: no badge, like the redesigned hero (Luis, Dec 18). */}
+      <div style={{ display: "flex", alignItems: "center" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
           <svg width="64" height="64" viewBox="0 0 100 100">
             <circle cx="50" cy="50" r="48" fill={GOLD_500} />
@@ -81,22 +82,6 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ loc
             <span>Ekklesia</span>
             <span style={{ color: GOLD_500 }}>IO</span>
           </div>
-        </div>
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 10,
-            padding: "10px 18px",
-            borderRadius: 999,
-            border: `1.5px solid ${GOLD_500}`,
-            color: GOLD_500,
-            fontSize: 20,
-            fontWeight: 600,
-          }}
-        >
-          <div style={{ width: 10, height: 10, borderRadius: 999, background: GOLD_500 }} />
-          <span>{tHero("badge")}</span>
         </div>
       </div>
 
@@ -154,6 +139,5 @@ function loadFonts(): Fonts {
     { name: "Newsreader", data: font("Newsreader72-SemiBold.ttf"), weight: 600, style: "normal" },
     { name: "Newsreader", data: font("Newsreader72-Italic.ttf"), weight: 400, style: "italic" },
     { name: "Figtree", data: font("Figtree-Regular.ttf"), weight: 400, style: "normal" },
-    { name: "Figtree", data: font("Figtree-SemiBold.ttf"), weight: 600, style: "normal" },
   ];
 }

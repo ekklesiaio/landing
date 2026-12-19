@@ -223,12 +223,12 @@ The privacy policy (`docs/privacy-policy.md`) promises that sign-ups never confi
 `app/[locale]/opengraph-image.tsx` uses `ImageResponse` (1200×630) to rebuild `docs/design/social-card.dc.html` per locale:
 
 - **Background:** navy.
-- **Top row:** the gold circle icon and the "Ekklesia" + gold "IO" wordmark (Newsreader SemiBold) on the left, a gold-outlined "Coming soon" pill on the right.
+- **Top row:** the gold circle icon and the "Ekklesia" + gold "IO" wordmark (Newsreader SemiBold) on the left. No badge (removed with the redesign, Dec 18, 2026, like the hero's).
 - **Headline:** Newsreader 88px, with the italic tail in gold.
 - **Subline:** `on-dark` 28px.
 - **Decoration:** a large faint (8% white) logo mark in the bottom-right corner.
 
-Load the fonts as ArrayBuffers for `ImageResponse`. Set `alt` from `meta.ogAlt`. The badge text comes from `hero.badge` (kept only for this image; the redesigned hero has no badge), the headline from `hero.titleA` + `hero.titleEm`, and the subline from `og.subline`.
+Load the fonts as ArrayBuffers for `ImageResponse`. Set `alt` from `meta.ogAlt`. The headline comes from `hero.titleA` + `hero.titleEm`, and the subline from `og.subline`.
 
 ## 8. Accessibility checklist
 - Exactly one `h1` per page, with sections labelled by their `h2` (`aria-labelledby`).
