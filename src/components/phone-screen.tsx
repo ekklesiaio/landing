@@ -34,3 +34,34 @@ export function PhoneScreen({
     </figure>
   );
 }
+
+/**
+ * The same, for a desktop screenshot of an elder's screen (spec: elder screens are taken at
+ * desktop width): a plain bordered frame in a 1440×900 ratio. Same placeholder rule as
+ * `PhoneScreen`.
+ */
+export function DesktopScreen({
+  caption,
+  children,
+  className = "",
+}: {
+  caption: string;
+  children?: ReactNode;
+  className?: string;
+}) {
+  const placeholder = children == null;
+
+  return (
+    <figure
+      className={`m-0 flex flex-col gap-3 ${className}`}
+      aria-hidden={placeholder ? true : undefined}
+    >
+      <div className="w-full overflow-hidden rounded-card border border-line-strong bg-surface shadow-[0_24px_48px_-28px_rgb(11_35_65/0.3)]">
+        <div className="aspect-[1440/900] w-full">
+          {placeholder ? <div className="size-full bg-navy-50" /> : children}
+        </div>
+      </div>
+      <figcaption className="text-sm text-muted">{caption}</figcaption>
+    </figure>
+  );
+}
