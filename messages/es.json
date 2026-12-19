@@ -1,8 +1,5 @@
 {
   "nav": {
-    "how": "Cómo funciona",
-    "features": "Funciones",
-    "ai": "IA",
     "cta": "Unirme a la lista",
     "langLabel": "Idioma",
     "primaryLabel": "Principal"
@@ -14,13 +11,8 @@
   },
   "hero": {
     "badge": "En uso en iglesias piloto",
-    "tagline": "Cuidado de personas y grupos pequeños para iglesias",
     "titleA": "Ve lo que sucede más allá ",
     "titleEm": "del domingo.",
-    "p1": "Tus grupos pequeños son donde sucede gran parte del cuidado de tu iglesia. Pero dar seguimiento a decenas de grupos y a las personas en ellos no debería depender de perseguir mensajes, hojas de cálculo y reportes.",
-    "p2": "EkklesiaIO hace que reportar sea sencillo para los líderes y ayuda al liderazgo a ver a tiempo a quién necesita cuidar.",
-    "howLink": "Mira cómo funciona",
-    "noSpam": "Sin spam. Un solo correo cuando lancemos.",
     "origin": "Nació en la Iglesia Bíblica Petra Managua, donde se usa cada semana.",
     "lead": "Llenas el reporte del grupo el martes en la noche, y te recuerda quién ha dejado de venir y por qué estaban orando. El miércoles, tus ancianos ven dónde se les necesita.",
     "stepsLabel": "Cómo se llena un reporte",
@@ -55,154 +47,6 @@
     "serverError": "Algo salió mal de nuestro lado. Inténtalo de nuevo en un momento.",
     "retry": "Intentar de nuevo",
     "honeypotLabel": "Deja este campo vacío"
-  },
-  "groups": {
-    "g1": "Jóvenes del martes",
-    "g2": "Familias del Río",
-    "g3": "Estudio de hombres del jueves"
-  },
-  "mock": {
-    "aria": "Ilustración de la vista de reportes de EkklesiaIO",
-    "title": "Reportes de grupos",
-    "week": "Esta semana",
-    "progress": "18 de 24 grupos han reportado",
-    "leader": "Líder:",
-    "prayerCount": "1 petición de oración",
-    "submitted": "Enviado",
-    "reminder": "Recordatorio enviado",
-    "needs": "Requiere atención",
-    "needsItem": "Petición de oración · Familias del Río",
-    "assign": "Asignar seguimiento"
-  },
-  "problem": {
-    "eyebrow": "El problema",
-    "title": "Tienes los grupos. ¿Pero sabes lo que está pasando en ellos?",
-    "intro": "Puede que tengas 20, 50 o 100 grupos pequeños reuniéndose en tu iglesia.",
-    "aLabel": "En tus grupos",
-    "aItems": [
-      "Los líderes están teniendo conversaciones.",
-      "Las personas están pidiendo oración.",
-      "Están surgiendo necesidades.",
-      "Los discípulos están creciendo."
-    ],
-    "bLabel": "Lo que llega al liderazgo",
-    "bLead": "Pero hacer llegar esa información al liderazgo de la iglesia puede ser difícil.",
-    "bItems": [
-      "Los reportes no se envían.",
-      "Los líderes se olvidan.",
-      "Los pastores tienen que andar persiguiendo a la gente.",
-      "La información se pierde entre mensajes y hojas de cálculo.",
-      "E incluso cuando llegan los reportes, revisarlos todos toma tiempo.",
-      "Y a veces alguien que necesitaba cuidado pasa desapercibido."
-    ],
-    "closing": "EkklesiaIO reúne todo el proceso."
-  },
-  "story": {
-    "eyebrow": "Por qué existe EkklesiaIO",
-    "title": "Nació en la iglesia, para la iglesia.",
-    "p1": "Por más de diez años he servido como líder de grupo pequeño y anciano en Iglesia Petra, en Managua. Amamos a nuestra gente, pero la información se dispersaba entre WhatsApp, hojas de Excel y reportes en Google Docs, cada uno con un formato distinto. Como líderes, a veces se nos pasaba darle seguimiento a personas que nos necesitaban.",
-    "p2": "En Hechos 6, cuando la iglesia creció, algunas viudas estaban siendo desatendidas. Los apóstoles no respondieron amando menos: se organizaron para que nadie quedara fuera. Una iglesia que crece necesita crecer en amor, y también en logística.",
-    "p3": "De esa lección nace EkklesiaIO: un sistema que nos recuerde, nos guíe y nos ayude a ver a las personas que cuidamos. Hoy lo usamos en Iglesia Petra junto al pastor Hamilton y nuestros líderes.",
-    "signature": "Luis Palacios, fundador de EkklesiaIO",
-    "stewardship": "Los miembros y quienes empiezan a llegar nos son confiados por Dios. Somos mayordomos de ambos.",
-    "nameNote": "Ekklesia: la iglesia reunida."
-  },
-  "how": {
-    "eyebrow": "Cómo funciona",
-    "title": "Sencillo para los líderes. Poderoso para el liderazgo de la iglesia.",
-    "steps": [
-      {
-        "n": "01",
-        "title": "Los líderes reportan",
-        "body": "Los líderes de grupos pequeños reciben recordatorios y envían sus reportes mediante un proceso sencillo."
-      },
-      {
-        "n": "02",
-        "title": "El liderazgo revisa",
-        "body": "Pastores, ancianos y administradores obtienen una vista centralizada de lo que sucede en sus grupos."
-      },
-      {
-        "n": "03",
-        "title": "Las necesidades se hacen visibles",
-        "body": "Las peticiones de oración, preocupaciones, seguimientos y otra información importante son más fáciles de identificar."
-      },
-      {
-        "n": "04",
-        "title": "Da seguimiento",
-        "body": "Lleva el control de lo que requiere atención para que ninguna conversación importante se pierda."
-      }
-    ]
-  },
-  "features": {
-    "eyebrow": "Funciones",
-    "title": "Funciones principales",
-    "f1t": "Gestión de grupos pequeños",
-    "f1b": "Administra tus grupos y miembros desde un solo lugar. Agrega, elimina y organiza grupos a medida que tu iglesia cambia.",
-    "f2t": "Reportes sencillos",
-    "f2b": "Facilita que los líderes de grupos pequeños envíen sus reportes sin añadir otra carga administrativa.",
-    "f3t": "Recordatorios automáticos",
-    "f3b": "Ayuda a los líderes a recordar enviar sus reportes sin que los pastores tengan que perseguirlos.",
-    "f4t": "Notificaciones",
-    "f4b": "Mantén informadas a las personas indicadas cuando reportes, peticiones u otras novedades importantes requieran atención.",
-    "f5t": "Seguimiento",
-    "f5b": "Convierte la información de tus grupos en acciones de seguimiento para que ninguna necesidad se pierda.",
-    "f6t": "Visibilidad de la iglesia",
-    "f6b": "Ve lo que sucede en tus grupos pequeños y obtén una imagen más clara de la vida de tu iglesia."
-  },
-  "ai": {
-    "eyebrow": "Próximamente: información asistida por IA",
-    "titleA": "Cada reporte escuchado, ",
-    "titleEm": "aunque sean decenas.",
-    "intro": "EkklesiaIO usará IA para ayudar a pastores y administradores a entender cada reporte de grupo pequeño, para que las personas detrás de ellos reciban la atención que necesitan.",
-    "i1t": "Resúmenes de reportes",
-    "i1b": "Obtén los puntos clave de cada reporte, y de toda la semana en tus grupos, en pocas frases.",
-    "i2t": "El tono de un vistazo",
-    "i2b": "Ve si los reportes de un grupo suenan animados, estables o con necesidad de cuidado, y nota cuándo eso cambia.",
-    "i3t": "“Presta atención a…”",
-    "i3b": "Destaca los reportes, peticiones y cambios que podrían requerir la atención de un pastor, para que nada importante quede enterrado.",
-    "i4t": "Sugerencias de peticiones de oración",
-    "i4b": "Convierte lo que comparten los líderes en peticiones de oración sugeridas, listas para que tu equipo las revise, edite y comparta.",
-    "trustAria": "Cómo usa EkklesiaIO la IA",
-    "t1s": "Siempre opcional.",
-    "t1b": "Usa las sugerencias de IA que te sean útiles e ignora el resto, o desactívalas por completo. EkklesiaIO funcionará igual de bien sin ellas.",
-    "t2s": "Tus líderes deciden.",
-    "t2b": "La IA solo sugerirá. Nada se compartirá ni se pondrá en acción sin que una persona lo haya revisado.",
-    "t3s": "Tus datos son privados.",
-    "t3b": "Los reportes de tu iglesia nunca se usarán para entrenar modelos de IA."
-  },
-  "card": {
-    "aria": "Ilustración de la información semanal con IA de EkklesiaIO",
-    "title": "Información de la semana",
-    "from": "De 18 reportes",
-    "summaryLabel": "Resumen",
-    "summary": "La mayoría de los grupos se reunieron según lo planeado. Dos grupos mencionaron miembros que perdieron su empleo, y la asistencia en Familias del Río ha bajado durante tres semanas.",
-    "toneLabel": "Tono por grupo",
-    "toneGood": "Animado",
-    "toneSteady": "Estable",
-    "toneCare": "Necesita cuidado",
-    "attentionLabel": "Presta atención a",
-    "attention": "Familias del Río: la asistencia ha bajado tres semanas seguidas.",
-    "prayerLabel": "Petición de oración sugerida",
-    "prayer": "“Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.”",
-    "caption": "Sugerencia opcional de IA · revisar antes de compartir",
-    "edit": "Editar",
-    "approve": "Aprobar"
-  },
-  "philosophy": {
-    "eyebrow": "Nuestra filosofía",
-    "titleA": "La tecnología debe apoyar el ministerio, ",
-    "titleEm": "no reemplazarlo.",
-    "p1": "EkklesiaIO está diseñado para reducir el trabajo administrativo del ministerio de grupos pequeños, no para añadir más.",
-    "p2": "Cuando los líderes dedican menos tiempo a perseguir reportes, pueden dedicar más tiempo a cuidar de las personas, edificar comunidad y hacer discípulos.",
-    "missionLabel": "Misión",
-    "mission": "Ayudar a las iglesias a cuidar a los miembros e invitados que Dios les confía y a hacer discípulos, dando a sus líderes una mejor visibilidad de la vida de su iglesia.",
-    "visionLabel": "Visión",
-    "vision": "Un futuro donde cada iglesia pueda conocer, apoyar y cuidar fácilmente a las personas de su comunidad."
-  },
-  "cta": {
-    "titleA": "Conoce tus grupos. Cuida a tu gente. ",
-    "titleEm": "Haz discípulos.",
-    "body": "Reúne los reportes de tus grupos pequeños, los recordatorios y el seguimiento de las personas en una sola plataforma sencilla."
   },
   "example": {
     "caption": "Datos de ejemplo"

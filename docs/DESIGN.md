@@ -7,7 +7,8 @@ This spec was written alongside the approved design. When this file and the desi
 
 | Source | What it's for |
 |---|---|
-| `docs/design/landing-page.dc.html` | The approved page: exact markup structure, inline styles (px values, colors, clamp() sizes), section order, and the full EN/ES copy. Open it in a browser to see it (it needs its runtime, so it may not render fully standalone; read it as source). |
+| `../docs/specs/landing-redesign.md`, `PRODUCT.md`, `docs/LANDING-REDESIGN.md` | **The home page since the Dec 2026 redesign:** section order, what each section says, the decisions behind it (numbered "decision N" in code comments), and the progress log. `docs/design/landing-redesign-hero-sketch.html` sets the first screen's composition. |
+| `docs/design/landing-page.dc.html` | The **original** page (before the redesign). Still the reference for shared details the redesign kept: the form, footer, header bar, buttons and logo. Its sections, section order and copy are replaced. |
 | `docs/design/waitlist-states.dc.html` | The six form states. |
 | `docs/design/social-card.dc.html` | The 1200×630 share card. Rebuild it with `next/og`. |
 | `brand/theme.css` | Tailwind v4 `@theme` tokens, **generated from `web/tokens/brand.json`** (change tokens there and run `pnpm tokens` in web). **Use these tokens; don't hard-code hex values in components.** |
@@ -55,12 +56,10 @@ src/
     site-header.tsx         # logo, nav, LanguageSwitcher, header CTA
     language-switcher.tsx
     waitlist-form.tsx       # "use client"; variant: "light" | "dark"; source: "hero" | "cta"
+    phone-screen.tsx        # PhoneScreen / DesktopScreen frames for product screenshots
     sections/
-      hero.tsx  problem.tsx  how-it-works.tsx  features.tsx
-      ai-insights.tsx  philosophy.tsx  closing-cta.tsx  site-footer.tsx
-    illustrations/
-      reports-card.tsx      # hero product illustration (static, aria role="img")
-      insights-card.tsx     # AI section illustration (static, aria role="img")
+      hero.tsx  origin.tsx  leaders.tsx  pastors.tsx
+      next.tsx  closing.tsx  site-footer.tsx
     icons.tsx
     logo.tsx                # <Logo variant="light|dark" />, <LogoMark />
   i18n/
@@ -83,24 +82,23 @@ public/brand/*
 ### 3.1 Tokens
 Everything is in `brand/theme.css`, generated from the shared tokens in `web/tokens/` (don't edit it here). Key rules:
 
-- **Gold never carries text on light backgrounds.** Use `gold-500` for fills, dots and underlines, and for buttons with **navy text** (8.6:1). For gold-looking text on light backgrounds, use `gold-800` (eyebrows) or `gold-900` (on gold tints).
+- **Gold never carries text on light backgrounds.** Use `gold-500` for fills, dots and underlines, and for buttons with **navy text** (8.6:1). For gold-looking text on light backgrounds, use `gold-800` (status labels, weekdays) or `gold-900` (on gold tints).
 - Body text is `ink`, secondary text is `muted`. `subtle` is decorative only.
-- On navy sections, use white headings, `on-dark` body text, and `gold-500` for eyebrows and accents.
+- On navy sections, use white headings, `on-dark` body text, and `gold-500` for accents.
 - Page background is `paper`. White sections and cards are `surface`. Tinted sections are `navy-50`.
 
 ### 3.2 Fonts (`next/font/google`)
-- **Newsreader** (variable, with optical size): normal and italic, weights 400 and 500, plus 600 for the wordmark only → `--font-newsreader`. Used for all headings, the step numerals, the problem-list items and the mission/vision quotes. *Italic 400* is the emphasis style (`<em>` in headings).
+- **Newsreader** (variable, with optical size): normal and italic, weights 400 and 500, plus 600 for the wordmark only → `--font-newsreader`. Used for all headings, the founder letter's signature and stewardship line, and the weekday labels in Para pastores. *Italic 400* is the emphasis style, used once on the page: `hero.titleEm` in the H1 (spec decision 14).
 - **Figtree**: 400, 500, 600, 700 → `--font-figtree`. Body and UI.
 - **Wordmark:** "EkklesiaIO" in Newsreader SemiBold (600), 58px with letter-spacing -1 inside the logo SVG (see §3.4). Inter is no longer used.
 
 ### 3.3 Layout rules
 - Content container: `max-w-[1200px] mx-auto px-6`.
-- Section vertical padding: `py-[clamp(64px,9vw,120px)]` (closing CTA: `clamp(72px,10vw,128px)`).
-- Two-column blocks (hero, AI section, philosophy) are **flex-wrap** rows whose children have a flex-basis (520px/400px, 500px/420px, 460px/420px), so they stack naturally on narrow screens. Use the same values, or the equivalent `lg:grid-cols-2`; either works, as long as the phone layout matches the phone frames in the design.
-- Card grids use `grid-cols-[repeat(auto-fit,minmax(min(Npx,100%),1fr))]` with N = 420 (problem, mission/vision), 240 (steps), 320 (features), 230 (AI items).
-- Eyebrows: 13px, bold, `tracking-[0.08em]`, uppercase.
+- Section vertical padding: `py-[clamp(64px,9vw,120px)]` (`sectionPadding` in `typography.tsx`; closing form: `clamp(64px,9vw,112px)`).
+- Columns are CSS grids that stack below `md` (768px) or `lg` (1024px); the hero's grid areas are in `globals.css` (`.hero-grid`). With Tailwind v4, `col-span-*` resets the start column: use `col-[a/b]` when a start is set.
+- No eyebrows and no icon tiles (critique). Status labels in Lo que viene (*Próximamente*, *Planeado*) are plain `gold-800` text, not pills.
 - Touch targets ≥ 44px. Inputs and buttons are 52px high.
-- Header: sticky, `bg-paper/90 backdrop-blur border-b border-line`. Its items wrap on phones.
+- Header: sticky, `bg-paper/90 backdrop-blur border-b border-line`, one row at every width. The three section links show from 1024px (they don't fit at 768px), so `scroll-padding-top` is one value (88px).
 
 ### 3.4 Logo
 `public/brand/`:
@@ -113,19 +111,18 @@ The wordmark is **live `<text>` in Newsreader SemiBold**, not outlined paths: "E
 
 ## 4. Page anatomy (top → bottom)
 
-Every string below comes from `messages/*.json` (key in brackets). Visual details are in `docs/design/landing-page.dc.html`.
+Every string below comes from `messages/*.json` (namespace in brackets). The why behind each section is in `../docs/specs/landing-redesign.md`; leaders come first.
 
-1. **Header**: logo (links to `#top`), nav links [`nav.how` → `#how-it-works`, `nav.features` → `#features`, `nav.ai` → `#ai-insights`], **LanguageSwitcher** (§6.3), header CTA [`nav.cta`] → `#waitlist` (navy button).
-2. **Hero** (`#top`): "Coming soon" badge [`hero.badge`] + tagline; H1 = `hero.titleA` + `<em>` `hero.titleEm` (italic, with a gold underline at 0.08em thickness and 0.12em offset); two paragraphs; **WaitlistForm** (`id="waitlist"`, variant light, source `hero`); "See how it works" link + "No spam" note. Right column: `ReportsCard` illustration.
-3. **Problem**: eyebrow, H2, intro; two panels: "In your groups" (white-ish, Newsreader 24px list with gold dots) and "What reaches leadership" (navy-50, lead line + dash list); closing line with a gold cross icon.
-4. **How it works** (`#how-it-works`, navy section): eyebrow (gold), H2 (white), an `<ol>` of 4 steps with gold Newsreader numerals and a top border at `white/18`.
-5. **Features** (`#features`): eyebrow, H2, six cards (white, border, 48px navy-100 icon tile).
-6. **AI-assisted insights** (`#ai-insights`, navy-50 section): eyebrow, H2 with an italic tail, intro, 4 items (2×2), then a **trust list** of 3 items (optional / leaders decide / privacy) with gold-800 icons. Right column: `InsightsCard` illustration.
-7. **Philosophy**: H2 with an italic tail + two paragraphs; then the Mission and Vision panels (Newsreader quote text).
-8. **Closing CTA** (navy): white logo mark, H2 with a gold italic tail, body, **WaitlistForm** (variant dark, source `cta`, button `form.ctaButton`).
-9. **Footer** (navy-950): wordmark (HTML text in Newsreader SemiBold, "Ekklesia" white + "IO" gold), © year, links [`footer.privacy` → `/[locale]/privacy`, `footer.contact` → `mailto:` the `CONTACT_EMAIL` env var], then icon-only links to the Facebook, X and LinkedIn profiles (URLs in `src/lib/social.ts`; `aria-label` from `footer.social.*`; 20px glyph in a 44×44 hit area; new tab, `rel="me noopener noreferrer"`).
+1. **Header**: logo (links to `#top`), section links [`header.*` → `#story`, `#leaders`, `#pastors`; from 1024px], **LanguageSwitcher** (§6.3), header CTA [`nav.cta`] → `#waitlist` (navy button).
+2. **Hero** (`#top`) [`hero`]: the origin line (Petra) above the H1; H1 = `hero.titleA` + `<em>` `hero.titleEm`; lead; an `<ol>` of the three report steps; then the **WaitlistForm** as its own block (`id="waitlist"`, variant light, source `hero`, label `hero.formLine`). Beside it from 1024px (below the steps on phones): a `PhoneScreen` with the *Datos de ejemplo* caption [`example.caption`].
+3. **Nuestra historia** (`#story`, surface band) [`origin`]: the founder's letter, signed; the stewardship line with a gold rule; a slot for a photo (`founderPhoto`, empty until there's one with permission).
+4. **Para líderes** (`#leaders`) [`leaders`]: a phone screen (sticky from 768px) beside the four things a leader does, then the support block on `navy-50`. The "update what's pending" item shows only when `pendingStepShipped` (`src/lib/product-status.ts`) is true.
+5. **Para pastores** (`#pastors`, surface band) [`pastors`]: the week in four bands (Tuesday to Sunday), weekday in `gold-800` Newsreader; two `DesktopScreen`s (hidden below 768px); Francisco's quote under the Thursday band; the privacy line and the week block.
+6. **Lo que viene** (`#next`) [`next`]: labelled, not built yet. *Próximamente* cards (the leaders' pending step while `pendingStepShipped` is false; Invitados), then the *Planeado* AI block on `navy-50` with three promises and the one example card (its Edit/Approve are `aria-hidden` pictures, not controls).
+7. **Closing form** (`#join`, navy) [`closing`]: heading and the honest line about what happens next on the left; the **WaitlistForm** (variant dark, source `cta`) on the right. A pilot signup can go under the form later.
+8. **Footer** (navy-950): wordmark (HTML text in Newsreader SemiBold, "Ekklesia" white + "IO" gold), © year, links [`footer.privacy` → `/[locale]/privacy`, `footer.contact` → `mailto:` the `CONTACT_EMAIL` env var], then icon-only links to the Facebook, X and LinkedIn profiles (URLs in `src/lib/social.ts`; `aria-label` from `footer.social.*`; 20px glyph in a 44×44 hit area; new tab, `rel="me noopener noreferrer"`).
 
-The two illustrations are **static decorative mockups** with sample data (`role="img"` + `aria-label`). Their text is translated (keys `mock.*`, `card.*`, `groups.*`). Don't make them interactive.
+Product images are **real screenshots** from the staff app with seed data, captioned as example data (spec decisions 5 and 9). Until stage 4 of the redesign adds them, the frames are empty placeholders, `aria-hidden`. Don't draw mockups in their place.
 
 ## 5. Waitlist
 
@@ -141,7 +138,7 @@ The two illustrations are **static decorative mockups** with sample data (`role=
 | idle | Default |
 | focused | Navy border + gold focus halo (`shadow-focus`). Use `focus-visible` on buttons and links too. |
 | submitting | Input and button disabled, button shows a spinner + `form.loading` (hero) or `form.ctaLoading` (CTA). |
-| invalid email | Red border (`danger`, or `danger-on-dark` in the CTA) + `form.invalid` |
+| invalid email | Red border (`danger`, or `danger-on-dark` in the CTA) + `form.invalidEmpty` for an empty field or `form.invalid` for a malformed address (client check and server answer alike) |
 | success | The form is replaced by the success box [`form.successTitle`, `form.successBody`] |
 | server error | `form.serverError`; the button reads `form.retry` |
 
@@ -231,21 +228,21 @@ The privacy policy (`docs/privacy-policy.md`) promises that sign-ups never confi
 - **Subline:** `on-dark` 28px.
 - **Decoration:** a large faint (8% white) logo mark in the bottom-right corner.
 
-Load the fonts as ArrayBuffers for `ImageResponse`. Set `alt` from `meta.ogAlt`. The badge text comes from `hero.badge`, the headline from `hero.titleA` + `hero.titleEm`, and the subline from `og.subline`.
+Load the fonts as ArrayBuffers for `ImageResponse`. Set `alt` from `meta.ogAlt`. The badge text comes from `hero.badge` (kept only for this image; the redesigned hero has no badge), the headline from `hero.titleA` + `hero.titleEm`, and the subline from `og.subline`.
 
 ## 8. Accessibility checklist
 - Exactly one `h1` per page, with sections labelled by their `h2` (`aria-labelledby`).
 - Real `<button>`, `<a>`, `<label>`. Focus is visible everywhere (gold halo or a 2px navy outline).
 - Contrast: follow the token rules in §3.1; they're pre-checked.
 - `prefers-reduced-motion`: no animations are required. If you add any, disable them under that setting.
-- Decorative SVGs get `aria-hidden="true"`. Each illustration card gets `role="img"` plus a translated `aria-label`.
+- Decorative SVGs get `aria-hidden="true"`. Each screenshot gets translated alt text; an empty screen frame is `aria-hidden`.
 
 ## 9. Open items for Luis (don't invent these)
 - [x] **Privacy policy text.** Done: approved text in `docs/privacy-policy.md` (2026-10-08).
   Original brief: Build `/[locale]/privacy` with a clearly marked DRAFT notice (`privacy.draftNotice`) and a short list of facts only: what is collected (email, language, signup source), why (launch updates), the provider list (Vercel, Neon, Resend, Cloudflare), how to unsubscribe, the contact email, and that reports and data are never used to train AI models. It must also **reference Cloudflare's [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)**, a condition of running Turnstile in Invisible mode (the addendum is English-only, so the Spanish page notes that). Luis reviews and finalizes it.
 - [ ] `CONTACT_EMAIL` and `EMAIL_FROM` addresses.
 - [ ] An outlined wordmark SVG (§3.4).
-- [ ] Replace the illustration cards with real screenshots once the staff app is restyled (optional).
+- [ ] Real staff-app screenshots in the screen frames (redesign stage 4, once the "update what's pending" step is in production).
 
 ## 10. Environment variables
 ```

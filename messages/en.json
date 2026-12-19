@@ -1,8 +1,5 @@
 {
   "nav": {
-    "how": "How it works",
-    "features": "Features",
-    "ai": "AI insights",
     "cta": "Join the waitlist",
     "langLabel": "Language",
     "primaryLabel": "Primary"
@@ -14,13 +11,8 @@
   },
   "hero": {
     "badge": "In use at pilot churches",
-    "tagline": "Care and small-group reporting for churches",
     "titleA": "See what’s happening ",
     "titleEm": "beyond Sunday.",
-    "p1": "Your small groups are where much of your church’s care happens. But keeping track of dozens of groups and the people in them shouldn’t depend on chasing down messages, spreadsheets, and reports.",
-    "p2": "EkklesiaIO makes reporting simple for leaders and helps leadership see in time who needs care.",
-    "howLink": "See how it works",
-    "noSpam": "No spam. One email when we launch.",
     "origin": "Born at Iglesia Bíblica Petra Managua, where it’s used every week.",
     "lead": "You fill in your group’s report on Tuesday night, and it reminds you who has stopped coming and what they were praying for. On Wednesday, your elders see where they’re needed.",
     "stepsLabel": "How a report is filled in",
@@ -55,154 +47,6 @@
     "serverError": "Something went wrong on our end. Please try again in a moment.",
     "retry": "Try again",
     "honeypotLabel": "Leave this field empty"
-  },
-  "groups": {
-    "g1": "Tuesday Young Adults",
-    "g2": "Riverside Families",
-    "g3": "Men’s Thursday Study"
-  },
-  "mock": {
-    "aria": "Illustration of the EkklesiaIO reports view",
-    "title": "Group reports",
-    "week": "This week",
-    "progress": "18 of 24 groups have reported",
-    "leader": "Leader:",
-    "prayerCount": "1 prayer request",
-    "submitted": "Submitted",
-    "reminder": "Reminder sent",
-    "needs": "Needs attention",
-    "needsItem": "Prayer request · Riverside Families",
-    "assign": "Assign follow-up"
-  },
-  "problem": {
-    "eyebrow": "The problem",
-    "title": "You have the groups. But do you know what’s happening in them?",
-    "intro": "You may have 20, 50, or 100 small groups meeting throughout your church.",
-    "aLabel": "In your groups",
-    "aItems": [
-      "Leaders are having conversations.",
-      "People are asking for prayer.",
-      "Needs are coming up.",
-      "Disciples are growing."
-    ],
-    "bLabel": "What reaches leadership",
-    "bLead": "But getting that information back to church leadership can be difficult.",
-    "bItems": [
-      "Reports don’t get submitted.",
-      "Leaders forget.",
-      "Pastors have to chase people down.",
-      "Information gets buried in messages and spreadsheets.",
-      "And even when reports arrive, reviewing them all takes time.",
-      "And sometimes someone who needed care goes unnoticed."
-    ],
-    "closing": "EkklesiaIO brings the process together."
-  },
-  "story": {
-    "eyebrow": "Why EkklesiaIO exists",
-    "title": "Born in the church, for the church.",
-    "p1": "For more than ten years I’ve served as a small-group leader and elder at Iglesia Petra in Managua. We love our people, but information was scattered across WhatsApp, Excel sheets, and Google Docs reports, each in a different format. As leaders, we sometimes let follow-up slip with people who needed us.",
-    "p2": "In Acts 6, as the church grew, some widows were being overlooked. The apostles didn’t respond by loving less: they organized so no one was left out. A growing church needs to grow in love, and in logistics too.",
-    "p3": "EkklesiaIO grew out of that lesson: a system that reminds us, guides us, and helps us see the people we care for. Today we use it at Iglesia Petra with Pastor Hamilton and our leaders.",
-    "signature": "Luis Palacios, founder of EkklesiaIO",
-    "stewardship": "Our members and the people just starting to come are both entrusted to us by God. We are stewards of both.",
-    "nameNote": "Ekklesia: the church gathered."
-  },
-  "how": {
-    "eyebrow": "How it works",
-    "title": "Simple for leaders. Powerful for church leadership.",
-    "steps": [
-      {
-        "n": "01",
-        "title": "Leaders report",
-        "body": "Small-group leaders receive reminders and submit their reports through a simple workflow."
-      },
-      {
-        "n": "02",
-        "title": "Leadership reviews",
-        "body": "Pastors, elders, and administrators get a centralized view of what’s happening across their groups."
-      },
-      {
-        "n": "03",
-        "title": "Needs become visible",
-        "body": "Prayer requests, concerns, follow-ups, and other important information are easier to identify."
-      },
-      {
-        "n": "04",
-        "title": "Follow up",
-        "body": "Keep track of what needs attention so important conversations don’t get lost."
-      }
-    ]
-  },
-  "features": {
-    "eyebrow": "Features",
-    "title": "Core features",
-    "f1t": "Small Group Management",
-    "f1b": "Manage your groups and members from one place. Add, remove, and organize groups as your church changes.",
-    "f2t": "Simple Reporting",
-    "f2b": "Make it easy for small-group leaders to submit their reports without adding another administrative burden.",
-    "f3t": "Automated Reminders",
-    "f3b": "Help leaders remember to submit their reports without pastors having to chase them down.",
-    "f4t": "Notifications",
-    "f4b": "Keep the right people informed when reports, requests, or other important updates need attention.",
-    "f5t": "Follow-Up",
-    "f5b": "Turn information from your groups into actionable follow-ups so needs don’t get lost.",
-    "f6t": "Church Visibility",
-    "f6b": "See what’s happening across your small groups and get a clearer picture of the life of your church."
-  },
-  "ai": {
-    "eyebrow": "Coming soon: AI-assisted insights",
-    "titleA": "Every report heard, ",
-    "titleEm": "even when there are dozens.",
-    "intro": "EkklesiaIO will use AI to help pastors and administrators make sense of every small-group report—so the people behind them get the attention they need.",
-    "i1t": "Report summaries",
-    "i1b": "Get the key points of each report—and of the whole week across your groups—in a few sentences.",
-    "i2t": "Tone at a glance",
-    "i2b": "See whether a group’s reports sound encouraged, steady, or in need of care—and notice when that changes.",
-    "i3t": "“Pay attention to…”",
-    "i3b": "Surface the reports, requests, and changes that may need a pastor’s attention, so nothing important gets buried.",
-    "i4t": "Prayer request suggestions",
-    "i4b": "Turn what leaders share into suggested prayer requests, ready for your team to review, edit, and share.",
-    "trustAria": "How EkklesiaIO uses AI",
-    "t1s": "Always optional.",
-    "t1b": "Use the AI suggestions you find helpful and ignore the rest—or turn them off entirely. EkklesiaIO will work just as well without them.",
-    "t2s": "Your leaders decide.",
-    "t2b": "AI will only suggest. Nothing will be shared or acted on until a person has reviewed it.",
-    "t3s": "Your data stays private.",
-    "t3b": "Your church’s reports will never be used to train AI models."
-  },
-  "card": {
-    "aria": "Illustration of EkklesiaIO’s weekly AI insights",
-    "title": "Weekly insights",
-    "from": "From 18 reports",
-    "summaryLabel": "Summary",
-    "summary": "Most groups met as planned. Two groups mentioned members facing job loss, and attendance at Riverside Families has dipped for three weeks.",
-    "toneLabel": "Tone by group",
-    "toneGood": "Encouraged",
-    "toneSteady": "Steady",
-    "toneCare": "Needs care",
-    "attentionLabel": "Pay attention to",
-    "attention": "Riverside Families: attendance down three weeks in a row.",
-    "prayerLabel": "Suggested prayer request",
-    "prayer": "“Pray for the families in our church facing job loss—for provision, peace, and community around them.”",
-    "caption": "Optional AI suggestion · review before sharing",
-    "edit": "Edit",
-    "approve": "Approve"
-  },
-  "philosophy": {
-    "eyebrow": "Our philosophy",
-    "titleA": "Technology should support ministry, ",
-    "titleEm": "not replace it.",
-    "p1": "EkklesiaIO is built to reduce the administrative work around small-group ministry—not add more of it.",
-    "p2": "When leaders spend less time chasing reports, they can spend more time caring for people, building community, and making disciples.",
-    "missionLabel": "Mission",
-    "mission": "To help churches care for the members and guests God entrusts to them and make disciples, by giving leaders better visibility into the life of their church.",
-    "visionLabel": "Vision",
-    "vision": "A future where every church can easily understand, support, and care for the people in its community."
-  },
-  "cta": {
-    "titleA": "Know your groups. Care for your people. ",
-    "titleEm": "Make disciples.",
-    "body": "Bring your small-group reports, reminders, and follow-up with people into one simple platform."
   },
   "example": {
     "caption": "Example data"
