@@ -158,14 +158,19 @@ Approved for public use (Luis, 2026-12-17):
 
 - **Testimonials from small-group leaders** with real names and photos, with each person's
   permission. Never draft one.
-- **First leader testimonial on hand** (a message Francisco Morraz, a small-group leader at Petra
-  Managua, sent Luis; his original message, in Spanish):
+- **First leader testimonial on hand** (Francisco Morraz, a small-group leader at Petra Managua,
+  in the Petra leaders' WhatsApp group, replying to Luis's post announcing EkklesiaIO's email and
+  push notifications on elders' comments on a report, and on the leader's replies. Not a private
+  message to Luis. The page's note says only "Sobre las notificaciones de EkklesiaIO" / "On
+  EkklesiaIO's notifications. Translated from Spanish." (Luis, 2026-12-18). His original message,
+  in Spanish:
   > Gracias @Luis PALACIOS me ha ayudado mucho el seguimiento que han estado dando los ancianos,
   > las conversaciones son mas fluidas y a tiempo.
 
   Francisco agreed to have his comments shared with his name, to a light clean-up for the page
   ("Luis" without the @ mention, accents) and to the English translation, which the English
-  page marks as such (Luis, 2026-12-18). Luis sent his photo the same day; it's beside his name.
+  page marks as such (Luis, 2026-12-18). He also approved his photo, which Luis sent the same day;
+  it's beside his name.
 
 **People and places on a public page.** Naming pastors, leaders and where groups meet is more
 sensitive in Nicaragua than elsewhere, so:
