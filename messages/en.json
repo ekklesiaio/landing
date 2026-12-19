@@ -133,7 +133,7 @@
       }
     ],
     "privacy": "Observations and conversations are seen only by admins, elders and the group’s leaders.",
-    "quote": "Thank you, Luis. The follow-up the elders have been giving has helped me a lot; conversations are smoother and on time.",
+    "quote": "The follow-up the elders have been giving has helped me a lot; conversations are smoother and on time.",
     "quoteName": "Francisco Morraz",
     "quoteRole": "Small-group leader at Petra Managua",
     "quoteNote": "On EkklesiaIO’s notifications. Translated from Spanish.",
@@ -144,7 +144,8 @@
     "title": "What’s next",
     "intro": "None of this is in EkklesiaIO yet. We share it so you know where we’re headed.",
     "leadersLabel": "Coming soon, for leaders",
-    "leadersBody": "A step at the start of the report with everything pending in one place: prayer requests, care, and people who haven’t been coming. You’ll be able to skip it.",
+    "leadersTitle": "Everything pending, in one place",
+    "leadersBody": "A step at the start of the report with prayer requests, care, and people who haven’t been coming. You’ll be able to skip it.",
     "guestsLabel": "Coming soon",
     "guestsTitle": "Guests",
     "guestsBody": "For the team that welcomes first-time visitors: sign-in at the welcome table, Sunday attendance, and follow-up with each guest until they settle in.",
@@ -173,7 +174,7 @@
   },
   "closing": {
     "title": "If your church has small groups, we’d love to hear from you.",
-    "body": "We’ll send you one email when we launch. We’re still working out the launch, how churches join, and pricing, so for now we promise nothing more."
+    "body": "We’ll send you one email when we launch. We’re still working out how churches will join and what it will cost, and that email will tell you both."
   },
   "footer": {
     "privacy": "Privacy policy",
