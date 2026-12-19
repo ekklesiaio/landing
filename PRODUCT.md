@@ -144,8 +144,9 @@ Approved for public use (Luis, 2026-12-17):
 - **How to name the church:** its full name, *Iglesia Bíblica Petra Managua* (as its own site,
   iglesiapetra.org, gives it), the first time it appears on a page: the hero line and the founder
   story. After that, *Petra* is enough. In English the name stays in Spanish (Luis, 2026-12-18).
-- **A quote from Pastor Hamilton** in his own words, with his permission. Not written yet; never
-  draft one for him.
+- **Pastor Hamilton** can be named (in the founder letter), with his permission (Luis,
+  2026-12-18). His testimonial, in his own words, and his photos come later, after the redesign
+  merges; never draft one for him.
 - **Screenshots of the staff app** with made-up names and data. The local dev database is seed
   data, not Petra's real data (Luis, 2026-12-17), so screenshots can be taken from it. Names,
   groups and places on every product screen are invented, so none matches a real Petra group,
@@ -178,7 +179,8 @@ sensitive in Nicaragua than elsewhere, so:
   search engines. Keep the permissions privately, not in this repo.
 - No children in photos; no house exteriors, street signs or anything that shows where a group
   meets.
-- Example addresses and group names are invented, never a real meeting place.
+- Example addresses and group names are invented, never a real meeting place. Luis confirmed
+  the seed addresses on the current screenshots are fake (2026-12-18).
 
 Not on hand, never invent: any quote or testimonial not actually given, usage numbers, other
 churches, press, prices, launch dates.

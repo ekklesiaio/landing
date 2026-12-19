@@ -49,7 +49,9 @@ the progress log, the critique that started it, and how to pick the work up.
   small round portraits beside each name (`src/components/portrait.tsx`, files in
   `public/people/`, 192px WebP, 3.5 and 4.8 KB, lazy). Francisco agreed to have his message
   shared with his name, lightly cleaned up and translated into English (Luis, 2026-12-18).
-- Pastor Hamilton's quote, in his own words. (He has agreed to naming Petra Carretera Sur.)
+- Pastor Hamilton's testimonial, in his own words, and photos of him. Luis will get them after
+  the redesign merges to `main`; they don't block it (Luis, Dec 18). He has agreed to being named
+  in the letter and to naming Petra Carretera Sur.
 - Other leaders' testimonials, with names, photos and written permission.
 - Photos: a Petra group meeting (the slot in `origin.tsx`).
 - Written permission from each person named or pictured (see `PRODUCT.md`, People and places).
@@ -121,7 +123,7 @@ message key and its `waitlist-form-client.tsx` change go in the same PR. The pla
 | 360, 390, 768, 1024, 1440; keyboard; contrast | ✅ No horizontal scroll at any width (the only element past the edge at 360 is the honeypot inside `sr-only`). Keyboard: 16 stops in reading order (header, hero form, closing form, footer), each with a visible focus ring. Contrast: Lighthouse accessibility 100 |
 | `check:messages`, no `[ES TODO]` | ✅ 241 keys, en and es match |
 | Every product claim traces to `PRODUCT.md` | ✅ Checked against `web` where `PRODUCT.md` was vague: every person past the minimum streak shows "missed the last N meetings" and guests at 3+ get "Still coming?" (`person-step.tsx`); drafts save offline ("Saved on this device · will sync"); logging care marks the person in People to check on. Wording: the English journey says "shows as contacted" where the app says "checked on" (Spanish matches: *contactada*) |
-| Example-data caption on every screen; permissions | ✅ All four screens, both languages. Francisco Morraz's permission is recorded in `PRODUCT.md`. **To confirm (Luis):** written permission from Pastor Hamilton, named in the letter (`origin.p3`), and that the seed addresses on the screens ("Altagracia, de la iglesia de Altagracia 2 c. al sur…", "Altamira, de la farmacia Altamira…") aren't real homes |
+| Example-data caption on every screen; permissions | ✅ All four screens, both languages. Francisco Morraz's permission is recorded in `PRODUCT.md`. Confirmed by Luis, Dec 18: Pastor Hamilton gave permission to be named in the letter (`origin.p3`), and the seed addresses on the screens ("Altagracia, de la iglesia de Altagracia 2 c. al sur…", "Altamira, de la farmacia Altamira…") are invented, not real homes |
 | Playwright smoke test | ❌ Not written yet (`CLAUDE.md` follow-up) |
 | `waitlist_submit` counts per source before the merge; Vercel Pro on | ⏳ Luis, in the Vercel dashboard |
 
