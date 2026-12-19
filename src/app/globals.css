@@ -14,8 +14,8 @@
 }
 
 @layer components {
-  /* Hero placement by grid area (hero.tsx). Plain @media, like the header, so the
-     breakpoints apply in order. */
+  /* Hero placement by grid area (hero.tsx). Plain @media, so the breakpoints apply in
+     order (Prettier reorders @apply variants). */
   .hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
