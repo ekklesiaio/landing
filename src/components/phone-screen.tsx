@@ -1,9 +1,45 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 /**
+ * One staff-app screenshot from `public/screens/{locale}/` (how to retake them:
+ * docs/SCREENS.md), to pass as a frame's children. Phone files are 480×1039 and desktop
+ * files 1280×800, the frames' own ratios, so `object-cover` crops nothing visible.
+ */
+export function ScreenImage({
+  locale,
+  name,
+  kind,
+  alt,
+  sizes,
+  eager = false,
+}: {
+  locale: string;
+  name: string;
+  kind: "phone" | "desktop";
+  alt: string;
+  sizes: string;
+  /** For the hero's screen, the mobile LCP. Next 16 deprecates `priority`. */
+  eager?: boolean;
+}) {
+  const [width, height] = kind === "phone" ? [480, 1039] : [1280, 800];
+  return (
+    <Image
+      src={`/screens/${locale}/${name}.webp`}
+      alt={alt}
+      width={width}
+      height={height}
+      sizes={sizes}
+      loading={eager ? "eager" : "lazy"}
+      fetchPriority={eager ? "high" : undefined}
+      className="size-full object-cover object-top"
+    />
+  );
+}
+
+/**
  * A phone frame around one staff-app screenshot, with the example-data caption under it
- * (spec decision 9). The screen keeps the screenshots' 390×844 ratio, so a placeholder
- * takes the same space as the image that replaces it in stage 4.
+ * (spec decision 9). The screen keeps the screenshots' 390×844 ratio.
  *
  * While the screen is a placeholder (no `children`), the figure is hidden from assistive
  * tech: an empty frame captioned "Example data" says nothing. With a screenshot, pass the

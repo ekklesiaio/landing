@@ -122,7 +122,7 @@ Every string below comes from `messages/*.json` (namespace in brackets). The why
 7. **Closing form** (`#join`, navy) [`closing`]: heading and the honest line about what happens next on the left; the **WaitlistForm** (variant dark, source `cta`) on the right. A pilot signup can go under the form later.
 8. **Footer** (navy-950): wordmark (HTML text in Newsreader SemiBold, "Ekklesia" white + "IO" gold), © year, links [`footer.privacy` → `/[locale]/privacy`, `footer.contact` → `mailto:` the `CONTACT_EMAIL` env var], then icon-only links to the Facebook, X and LinkedIn profiles (URLs in `src/lib/social.ts`; `aria-label` from `footer.social.*`; 20px glyph in a 44×44 hit area; new tab, `rel="me noopener noreferrer"`).
 
-Product images are **real screenshots** from the staff app with seed data, captioned as example data (spec decisions 5 and 9). Until stage 4 of the redesign adds them, the frames are empty placeholders, `aria-hidden`. Don't draw mockups in their place.
+Product images are **real screenshots** from the staff app with seed data, captioned as example data (spec decisions 5 and 9). They live in `public/screens/{es,en}/` as WebP, shown with `ScreenImage` (`next/image`, lazy except the hero's, which is the mobile LCP), with translated alt text in `example.*Alt`. `docs/SCREENS.md` lists them and how to retake them. Don't draw mockups in their place.
 
 ## 5. Waitlist
 
@@ -242,7 +242,7 @@ Load the fonts as ArrayBuffers for `ImageResponse`. Set `alt` from `meta.ogAlt`.
   Original brief: Build `/[locale]/privacy` with a clearly marked DRAFT notice (`privacy.draftNotice`) and a short list of facts only: what is collected (email, language, signup source), why (launch updates), the provider list (Vercel, Neon, Resend, Cloudflare), how to unsubscribe, the contact email, and that reports and data are never used to train AI models. It must also **reference Cloudflare's [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)**, a condition of running Turnstile in Invisible mode (the addendum is English-only, so the Spanish page notes that). Luis reviews and finalizes it.
 - [ ] `CONTACT_EMAIL` and `EMAIL_FROM` addresses.
 - [ ] An outlined wordmark SVG (§3.4).
-- [ ] Real staff-app screenshots in the screen frames (redesign stage 4, once the "update what's pending" step is in production).
+- [x] Real staff-app screenshots in the screen frames (redesign stage 4, Dec 18, 2026). Retake the hero and attendance screens once the "update what's pending" step is in production (`docs/SCREENS.md`).
 
 ## 10. Environment variables
 ```

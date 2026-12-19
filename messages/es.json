@@ -48,7 +48,11 @@
     "honeypotLabel": "Deja este campo vacío"
   },
   "example": {
-    "caption": "Datos de ejemplo"
+    "caption": "Datos de ejemplo",
+    "reportAlt": "La app en un teléfono: el paso 1 de un nuevo reporte del grupo Primeros Pasos, con la fecha de la reunión, si el grupo se reunió y dónde.",
+    "attendanceAlt": "La asistencia en un reporte: debajo de una invitada, un aviso dice que no ha venido a las últimas 6 reuniones y pregunta si sigue viniendo, con un botón para quitarla después de este reporte.",
+    "prayerAlt": "Oración y seguimiento en una computadora: las peticiones de oración de la semana de cada grupo, cada una con un botón para copiarla para WhatsApp.",
+    "conversationAlt": "Una conversación sobre alguien que no fue a la iglesia: un anciano pregunta si lo pudieron contactar, y el líder del grupo responde que lo llamó y que orarán por él."
   },
   "origin": {
     "title": "Una iglesia que crece necesita crecer en amor, y también en logística.",

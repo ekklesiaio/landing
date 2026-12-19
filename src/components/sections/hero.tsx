@@ -1,5 +1,5 @@
-import { useTranslations } from "next-intl";
-import { PhoneScreen } from "../phone-screen";
+import { useLocale, useTranslations } from "next-intl";
+import { PhoneScreen, ScreenImage } from "../phone-screen";
 import { container } from "../typography";
 import { WaitlistForm } from "../waitlist-form";
 
@@ -13,6 +13,7 @@ type Step = { title: string; body: string };
 export function Hero() {
   const t = useTranslations("hero");
   const example = useTranslations("example");
+  const locale = useLocale();
   const steps = t.raw("steps") as Step[];
 
   return (
@@ -67,8 +68,17 @@ export function Hero() {
           <WaitlistForm variant="light" source="hero" label={t("formLine")} />
         </div>
 
-        {/* Placeholder sized like the stage 4 screenshot (Nuevo reporte). */}
-        <PhoneScreen caption={example("caption")} className="[grid-area:phone]" />
+        {/* Step 1 of a new report. Below 768px it's the LCP, so it loads eagerly. */}
+        <PhoneScreen caption={example("caption")} className="[grid-area:phone]">
+          <ScreenImage
+            locale={locale}
+            name="report-step-1"
+            kind="phone"
+            alt={example("reportAlt")}
+            sizes="320px"
+            eager
+          />
+        </PhoneScreen>
       </div>
     </section>
   );

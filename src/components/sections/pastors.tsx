@@ -1,5 +1,5 @@
-import { useTranslations } from "next-intl";
-import { DesktopScreen } from "../phone-screen";
+import { useLocale, useTranslations } from "next-intl";
+import { DesktopScreen, ScreenImage } from "../phone-screen";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 3 · Para pastores (spec "The page, top to bottom"): what reaches pastors and
@@ -12,15 +12,18 @@ import { container, sectionPadding, sectionTitle } from "../typography";
 type JourneyItem = { day: string; title: string; body: string };
 
 const bands = [
-  { items: [0], screen: false },
-  { items: [1, 2], screen: true }, // Oración y seguimiento, Para ti
-  { items: [3, 4], screen: true, followUp: true }, // conversation, care log
-  { items: [5], screen: false },
+  { items: [0], screen: null },
+  { items: [1, 2], screen: "prayer-follow-up" }, // Oración y seguimiento
+  { items: [3, 4], screen: "conversation", followUp: true }, // an elder asks, the leader replies
+  { items: [5], screen: null },
 ] as const;
+
+const screenAlt = { "prayer-follow-up": "prayerAlt", conversation: "conversationAlt" } as const;
 
 export function Pastors() {
   const t = useTranslations("pastors");
   const example = useTranslations("example");
+  const locale = useLocale();
   const journey = t.raw("journey") as JourneyItem[];
 
   return (
@@ -74,7 +77,15 @@ export function Pastors() {
                     // Hidden on phones: a desktop screen shrunk to ~350px can't be read,
                     // and it saves the page budget (Luis, Dec 18, 2026).
                     className="max-md:hidden md:col-start-2 lg:col-start-auto"
-                  />
+                  >
+                    <ScreenImage
+                      locale={locale}
+                      name={band.screen}
+                      kind="desktop"
+                      alt={example(screenAlt[band.screen])}
+                      sizes="(min-width: 1024px) 560px, 600px"
+                    />
+                  </DesktopScreen>
                 )}
 
                 {"followUp" in band && (

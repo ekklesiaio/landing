@@ -1,6 +1,6 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { pendingStepShipped } from "@/lib/product-status";
-import { PhoneScreen } from "../phone-screen";
+import { PhoneScreen, ScreenImage } from "../phone-screen";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 2 · Para líderes (spec "The page, top to bottom"): the report as an assistant to
@@ -13,6 +13,7 @@ type Item = { title: string; body: string };
 export function Leaders() {
   const t = useTranslations("leaders");
   const example = useTranslations("example");
+  const locale = useLocale();
   const items = t.raw("items") as Item[];
   const support = t.raw("support") as string[];
 
@@ -27,12 +28,20 @@ export function Leaders() {
         </header>
 
         <div className="grid items-start gap-[clamp(32px,5vw,72px)] md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[340px_minmax(0,1fr)]">
-          {/* Placeholder until stage 4: the attendance step, where the leader sees who has
-              missed the last meetings. Sticky beside the list from 768px. */}
+          {/* The attendance list, where the leader sees who has missed the last meetings.
+              Sticky beside the list from 768px. */}
           <PhoneScreen
             caption={example("caption")}
             className="max-md:mx-auto max-md:w-full max-md:max-w-[240px] md:sticky md:top-24"
-          />
+          >
+            <ScreenImage
+              locale={locale}
+              name="attendance"
+              kind="phone"
+              alt={example("attendanceAlt")}
+              sizes="(min-width: 768px) 320px, 220px"
+            />
+          </PhoneScreen>
 
           <div className="flex flex-col gap-[clamp(40px,5vw,56px)]">
             <ul className="m-0 list-none p-0">

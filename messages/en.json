@@ -48,7 +48,11 @@
     "honeypotLabel": "Leave this field empty"
   },
   "example": {
-    "caption": "Example data"
+    "caption": "Example data",
+    "reportAlt": "The app on a phone: step 1 of a new report for the Primeros Pasos group, with the meeting date, whether the group met, and where.",
+    "attendanceAlt": "Taking attendance in a report: under one guest, a note says she hasn’t come to the last 6 meetings and asks whether she’s still coming, with a button to remove her after this report.",
+    "prayerAlt": "Prayer & follow-up on a computer: the week’s prayer requests from each group, each with a button to copy it for WhatsApp.",
+    "conversationAlt": "A conversation about someone who missed church: an elder asks whether anyone reached him, and the group leader replies that he called and they’ll pray for him."
   },
   "origin": {
     "title": "A growing church needs to grow in love, and in logistics too.",
