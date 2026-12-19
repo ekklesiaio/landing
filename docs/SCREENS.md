@@ -32,5 +32,7 @@ step is in production, so the report shows it.
    Discard it ("Discard draft") when done, or before retaking step 1.
 6. Convert to WebP with `sharp` (a dependency here already): phone captures resized to 480×1039
    with `fit: "cover", position: "top"`, desktop to 1280×800, `webp({ quality: 80, effort: 6 })`.
-   Keep the file names above; each file was 28–55 KB, and the hero should stay under ~60 KB.
+   Keep the file names above; each file was 28–55 KB. The page serves them through the image
+   optimizer at quality 60 (`images.qualities` in `next.config.ts`): the hero is ~24 KB on a
+   phone and the attendance screen ~19 KB, and both load before the mobile LCP, so keep them small.
 7. If a screen's content changes, update its alt text in `example.*Alt` in both message files.

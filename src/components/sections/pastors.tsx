@@ -92,7 +92,7 @@ export function Pastors() {
                   // Francisco Morraz, with his permission (decision 6). Full width under the
                   // band's text and screen, so it isn't squeezed into the text column.
                   <figure className="m-0 flex max-w-[820px] flex-col gap-3 border-l-[3px] border-gold-500 pl-[clamp(20px,3vw,28px)] md:col-[2/3] lg:col-[2/4]">
-                    <blockquote className="m-0 font-display text-display-sm text-pretty text-navy-900">
+                    <blockquote className="m-0 font-display text-display-sm font-medium text-pretty text-navy-900">
                       <p className="m-0">{t("quote")}</p>
                     </blockquote>
                     <figcaption className="flex flex-col text-[15px]">

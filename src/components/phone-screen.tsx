@@ -30,6 +30,7 @@ export function ScreenImage({
       width={width}
       height={height}
       sizes={sizes}
+      quality={60}
       loading={eager ? "eager" : "lazy"}
       fetchPriority={eager ? "high" : undefined}
       className="size-full object-cover object-top"

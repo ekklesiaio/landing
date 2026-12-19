@@ -48,7 +48,7 @@ export function Origin() {
             ))}
           </div>
 
-          <p className="m-0 border-l-[3px] border-gold-500 pl-[clamp(20px,3vw,28px)] font-display text-display-sm text-pretty text-navy-900">
+          <p className="m-0 border-l-[3px] border-gold-500 pl-[clamp(20px,3vw,28px)] font-display text-display-sm font-medium text-pretty text-navy-900">
             {t("stewardship")}
           </p>
 

@@ -39,7 +39,9 @@ export function Leaders() {
               name="attendance"
               kind="phone"
               alt={example("attendanceAlt")}
-              sizes="(min-width: 768px) 320px, 220px"
+              // 200px, not the frame's 220: at a 1.75× phone that still picks the 384w
+              // file instead of jumping to 640w (it loads before the hero's paint).
+              sizes="(min-width: 768px) 320px, 200px"
             />
           </PhoneScreen>
 

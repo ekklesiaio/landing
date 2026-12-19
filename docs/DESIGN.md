@@ -88,7 +88,7 @@ Everything is in `brand/theme.css`, generated from the shared tokens in `web/tok
 - Page background is `paper`. White sections and cards are `surface`. Tinted sections are `navy-50`.
 
 ### 3.2 Fonts (`next/font/google`)
-- **Newsreader** (variable, with optical size): normal and italic, weights 400 and 500, plus 600 for the wordmark only → `--font-newsreader`. Used for all headings, the founder letter's signature and stewardship line, and the weekday labels in Para pastores. *Italic 400* is the emphasis style, used once on the page: `hero.titleEm` in the H1 (spec decision 14).
+- **Newsreader** (variable, with optical size): Medium 500 for all Newsreader text, Italic 400, plus SemiBold 600 for the wordmark only → `--font-newsreader`. No Regular 400: its 56 KB loaded before the mobile LCP for three quote lines, now Medium (Luis, Dec 18, 2026), so Newsreader text needs `font-medium`. Used for all headings, the founder letter's signature and stewardship line, the quotes, and the weekday labels in Para pastores. *Italic 400* is the emphasis style, used once on the page: `hero.titleEm` in the H1 (spec decision 14).
 - **Figtree**: 400, 500, 600, 700 → `--font-figtree`. Body and UI.
 - **Wordmark:** "EkklesiaIO" in Newsreader SemiBold (600), 58px with letter-spacing -1 inside the logo SVG (see §3.4). Inter is no longer used.
 

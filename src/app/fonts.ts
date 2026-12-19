@@ -5,13 +5,13 @@ import localFont from "next/font/local";
 // (font-display, font-sans). The wordmark uses font-display at weight 600.
 // See docs/DESIGN.md §3.2.
 
-// Newsreader is self-hosted: the four faces the site uses, each with a fixed weight and
-// the optical-size axis (opsz 6–72) kept. Google's full variable files (every weight) are
-// ~280 KB for normal + italic; these are ~240 KB. Latin subset, from Google Fonts (OFL).
+// Newsreader is self-hosted: the three faces the site uses, each with a fixed weight and
+// the optical-size axis (opsz 6–72) kept, ~180 KB. Latin subset, from Google Fonts (OFL).
+// No Regular (400 normal): it was 56 KB for three quote lines, now Medium, and it loaded
+// before the mobile LCP (Luis, Dec 18, 2026). Use font-medium for Newsreader text.
 // Re-download: fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@<ital>,6..72,<wght>
 export const newsreader = localFont({
   src: [
-    { path: "../../assets/fonts/Newsreader-Regular.latin.woff2", weight: "400", style: "normal" },
     { path: "../../assets/fonts/Newsreader-Medium.latin.woff2", weight: "500", style: "normal" },
     // SemiBold: the wordmark only (logo, footer), solid at nav-bar size.
     { path: "../../assets/fonts/Newsreader-SemiBold.latin.woff2", weight: "600", style: "normal" },

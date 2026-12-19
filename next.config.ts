@@ -6,6 +6,9 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  // The product screenshots are flat UI: quality 60 looks the same as 75 and saves bytes
+  // that load before the mobile LCP (docs/SCREENS.md).
+  images: { qualities: [60] },
   async headers() {
     return [
       {

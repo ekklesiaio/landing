@@ -77,7 +77,7 @@ export function Next() {
           <figure className="m-0 flex flex-col gap-3 max-md:hidden">
             <div className="flex flex-col gap-4 rounded-card border border-line bg-surface p-6 shadow-[0_18px_40px_-28px_rgb(11_35_65/0.35)]">
               <p className="m-0 text-sm font-semibold text-navy-900">{t("cardLabel")}</p>
-              <p className="m-0 font-display text-[21px] leading-snug text-pretty text-navy-900">
+              <p className="m-0 font-display text-[21px] leading-snug font-medium text-pretty text-navy-900">
                 {t("cardPrayer")}
               </p>
               <div aria-hidden="true" className="flex gap-2.5 pt-1">
