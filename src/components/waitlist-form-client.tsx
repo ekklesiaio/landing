@@ -26,6 +26,13 @@ type Props = {
   label?: string;
 };
 
+type InvalidReason = "empty" | "malformed";
+
+/** Why an email that failed the schema failed: nothing typed, or a malformed address. */
+function reasonFor(email: string): InvalidReason {
+  return email.trim() === "" ? "empty" : "malformed";
+}
+
 const styles = {
   light: {
     label: "text-navy-900",
@@ -66,9 +73,9 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
   // True while a submit waits for the Turnstile token; shown like the action's pending state.
   const [waiting, setWaiting] = useState(false);
   const pending = actionPending || waiting;
-  // Client-side check result, and whether the email was edited since the last server result
-  // (typing clears the error, as in the design).
-  const [clientInvalid, setClientInvalid] = useState(false);
+  // Client-side check result (why the email failed, or null), and whether the email was
+  // edited since the last server result (typing clears the error, as in the design).
+  const [clientInvalid, setClientInvalid] = useState<InvalidReason | null>(null);
   const [edited, setEdited] = useState(false);
   // Turnstile loads on the form's first focus or press, not with the page.
   const [turnstileLoad, setTurnstileLoad] = useState(false);
@@ -82,7 +89,12 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
   const inputId = `${source}-email`;
   const messageId = `${source}-msg`;
 
-  const invalid = !pending && (clientInvalid || (state.status === "invalid" && !edited));
+  // F16: an empty field and a malformed address get different messages. The server's
+  // "invalid" result carries what was typed, so the no-JS path can tell them apart too.
+  const invalidReason: InvalidReason | null = pending
+    ? null
+    : (clientInvalid ?? (state.status === "invalid" && !edited ? reasonFor(state.email) : null));
+  const invalid = invalidReason !== null;
   const serverError = !pending && !invalid && state.status === "error" && !edited;
 
   useEffect(() => {
@@ -100,11 +112,11 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
     startTurnstile();
     const email = inputRef.current?.value ?? "";
     if (!emailSchema.safeParse(email).success) {
-      setClientInvalid(true);
+      setClientInvalid(reasonFor(email));
       inputRef.current?.focus();
       return;
     }
-    setClientInvalid(false);
+    setClientInvalid(null);
     setEdited(false);
 
     // Read the fields now: disabled inputs (while waiting) are left out of FormData.
@@ -178,10 +190,10 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
           aria-invalid={invalid || undefined}
           aria-describedby={messageId}
           onChange={() => {
-            setClientInvalid(false);
+            setClientInvalid(null);
             setEdited(true);
           }}
-          className={`h-[52px] min-w-0 flex-[1_1_240px] rounded-control border-[1.5px] bg-surface px-4 text-base text-navy-900 outline-none focus:shadow-focus disabled:bg-field-disabled disabled:text-muted ${invalid ? s.inputError : s.input}`}
+          className={`h-[52px] min-w-0 flex-[1_1_240px] rounded-control border-[1.5px] bg-surface px-4 text-base text-navy-900 outline-none placeholder:text-muted focus:shadow-focus disabled:bg-field-disabled disabled:text-muted ${invalid ? s.inputError : s.input}`}
         />
         <button
           type="submit"
@@ -215,7 +227,13 @@ export function WaitlistFormClient({ variant, source, label }: Props) {
         role="status"
         className={`min-h-[22px] text-sm ${invalid || serverError ? s.messageError : s.message}`}
       >
-        {invalid ? t("invalid") : serverError ? t("serverError") : null}
+        {invalidReason === "empty"
+          ? t("invalidEmpty")
+          : invalid
+            ? t("invalid")
+            : serverError
+              ? t("serverError")
+              : null}
       </div>
     </form>
   );
