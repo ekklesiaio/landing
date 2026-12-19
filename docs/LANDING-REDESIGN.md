@@ -109,6 +109,21 @@ touches those files. On the branch they reach the live page only when it merges;
 message key and its `waitlist-form-client.tsx` change go in the same PR. The placeholder uses
 `placeholder:text-muted`, the alias in `brand/theme.css` the rest of that file uses.
 
+## Acceptance checks, Dec 18, 2026 (after stage 5's page-height cut, `5082147`)
+
+| Check | Result |
+| --- | --- |
+| Critique ≥ 27/32, H2 and H8 ≥ 3 | ✅ **27/32**, one review (Claude), not two independent ones as on Dec 17; Impeccable isn't installed on this machine, so its detector's patterns were checked in the rendered DOM instead. H1 4 (the success message says what happens next), H2 3, H3 3, H4 4 (one join phrase per locale), H5 3, H6 3, H8 3, H9 4 (empty and malformed emails split). H2 stays at 3 because the English screenshots show the seed data's Spanish prayer requests and Lo que viene says "MCP connector" to pastors; H8 stays at 3 because Lo que viene is still dense |
+| Detector: no eyebrows, no icon tiles, no italic but the H1's | ✅ At 1440 and 390, both languages: 0 eyebrows (was 6 of 6), 0 icon tiles (was 10), one italic (the H1's tail; was 4), 0 one-word last lines, placeholder contrast 5.87:1 (was 3.2:1) |
+| At 390px, ≤ ~9.5 phone screens | ✅ 9.59 (ES), 9.25 (EN). (360px: 10.8 of its own 780px screens) |
+| Lighthouse mobile ≥ 86, a11y and SEO 100 | ⚠️ Local production build, simulated mobile: ES 85, 85, 86 over three runs; EN 86. Desktop 99 both. Accessibility and SEO 100 everywhere; best practices 96 (the local analytics 404 only). The hero screenshot is now the mobile LCP (load ~1 s, render delay ~2.8 s simulated); before stage 4 the LCP was text. Recheck on the Vercel preview with PageSpeed Insights |
+| 360, 390, 768, 1024, 1440; keyboard; contrast | ✅ No horizontal scroll at any width (the only element past the edge at 360 is the honeypot inside `sr-only`). Keyboard: 16 stops in reading order (header, hero form, closing form, footer), each with a visible focus ring. Contrast: Lighthouse accessibility 100 |
+| `check:messages`, no `[ES TODO]` | ✅ 241 keys, en and es match |
+| Every product claim traces to `PRODUCT.md` | ✅ Checked against `web` where `PRODUCT.md` was vague: every person past the minimum streak shows "missed the last N meetings" and guests at 3+ get "Still coming?" (`person-step.tsx`); drafts save offline ("Saved on this device · will sync"); logging care marks the person in People to check on. Wording: the English journey says "shows as contacted" where the app says "checked on" (Spanish matches: *contactada*) |
+| Example-data caption on every screen; permissions | ✅ All four screens, both languages. Francisco Morraz's permission is recorded in `PRODUCT.md`. **To confirm (Luis):** written permission from Pastor Hamilton, named in the letter (`origin.p3`), and that the seed addresses on the screens ("Altagracia, de la iglesia de Altagracia 2 c. al sur…", "Altamira, de la farmacia Altamira…") aren't real homes |
+| Playwright smoke test | ❌ Not written yet (`CLAUDE.md` follow-up) |
+| `waitlist_submit` counts per source before the merge; Vercel Pro on | ⏳ Luis, in the Vercel dashboard |
+
 ## Decisions taken while planning (Dec 17, 2026)
 
 - A new visual identity was considered and **declined**: the brand stays; small token
