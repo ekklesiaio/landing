@@ -12,18 +12,15 @@ import { container, sectionPadding, sectionTitle } from "../typography";
 
 type JourneyItem = { day: string; title: string; body: string };
 
-// Below 768px the two Tuesday bands are hidden (page budget; Luis, Dec 18, 2026): the title
-// already says "from one Tuesday to the next", and the hero and section 2 show the report.
-// The Thursday band is then the last one shown, so it draws the closing border itself.
+// Every band shows on phones too (Luis, Dec 19, 2026): the title says "from one Tuesday to the
+// next", so the two one-line Tuesday bands stay. Phones still skip the screenshots marked below.
 const bands = [
-  { items: [0], screen: null, phone: "hidden" },
-  { items: [1, 2], screen: "prayer-follow-up", phone: "shown" }, // Oración y seguimiento
+  { items: [0], screen: null },
+  { items: [1, 2], screen: "prayer-follow-up" }, // Oración y seguimiento
   // An elder asks, the leader replies.
-  { items: [3, 4], screen: "conversation", phone: "last", followUp: true },
-  { items: [5], screen: null, phone: "hidden" },
+  { items: [3, 4], screen: "conversation", followUp: true },
+  { items: [5], screen: null },
 ] as const;
-
-const phoneClass = { hidden: "max-md:hidden", shown: "", last: "max-md:border-b" } as const;
 
 const screenAlt = { "prayer-follow-up": "prayerAlt", conversation: "conversationAlt" } as const;
 
@@ -55,7 +52,7 @@ export function Pastors() {
             return (
               <li
                 key={band.items[0]}
-                className={`grid gap-x-[clamp(24px,4vw,56px)] gap-y-5 border-t border-line py-[clamp(28px,4vw,48px)] last:border-b md:grid-cols-[160px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)_minmax(0,1.15fr)] ${phoneClass[band.phone]}`}
+                className={`grid gap-x-[clamp(24px,4vw,56px)] gap-y-5 border-t border-line py-[clamp(28px,4vw,48px)] last:border-b md:grid-cols-[160px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)_minmax(0,1.15fr)]`}
               >
                 <p className="m-0 font-display text-[22px] leading-tight font-medium text-gold-800">
                   {first.day}

@@ -14,8 +14,8 @@ function testEmail(label: string) {
   return `delivered+smoke-${label}-${Date.now()}@resend.dev`;
 }
 
-async function form(page: Page, source: "hero" | "cta") {
-  const input = page.locator(`#${source}-email`);
+async function form(page: Page, locale: string, source: "hero" | "cta") {
+  const input = page.locator(`#${locale}-${source}-email`);
   await input.scrollIntoViewIfNeeded();
   return { input, form: page.locator("form").filter({ has: input }) };
 }
@@ -66,7 +66,7 @@ for (const [locale, m] of Object.entries(locales) as [Locale, (typeof locales)[L
     for (const source of ["hero", "cta"] as const) {
       test(`${source} form: invalid, then valid`, async ({ page }, info) => {
         await page.goto(`/${locale}`);
-        const { input, form: f } = await form(page, source);
+        const { input, form: f } = await form(page, locale, source);
         const button = f.getByRole("button", {
           name: source === "hero" ? m.form.heroButton : m.form.ctaButton,
         });

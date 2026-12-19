@@ -1,6 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { LanguageSwitcher } from "./language-switcher";
-import { Logo, LogoMark } from "./logo";
+import { Logo } from "./logo";
 
 // In page order (spec decision 15). The targets are the redesigned sections 1–3.
 const navLinks = [
@@ -18,20 +18,20 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-10 border-b border-line bg-paper/92 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-6 py-3">
+      <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-2 px-4 py-3 min-[380px]:px-6 sm:gap-3">
         <a
           href={`${home}#top`}
           aria-label="EkklesiaIO"
           className="flex items-center rounded-control outline-none focus-visible:shadow-focus"
         >
-          {/* The wordmark doesn't fit beside the switcher and CTA on phones. */}
-          {/* viewBox cropped to the mark's ink so it reads at the lockup's height. */}
-          <LogoMark viewBox="28 13 44 46" width={33} height={34} className="sm:hidden" />
-          <Logo className="hidden sm:block" />
+          {/* The full lockup at every width, so phones see the name too (review, Dec 19, 2026).
+              Below sm it's 20px tall (132px wide) beside the short CTA; under 380px the padding
+              drops to 16px, so logo, switcher and CTA stay on one row down to 360px. */}
+          <Logo className="h-5 w-auto sm:h-[26px]" />
         </a>
         <nav
           aria-label={t("primaryLabel")}
-          className="flex flex-wrap items-center gap-x-3 gap-y-3 md:gap-x-6"
+          className="flex flex-wrap items-center gap-x-2 gap-y-3 sm:gap-x-3 md:gap-x-6"
         >
           {/* Section links show from 1024px: at 768px the three links, switcher and
               CTA don't fit beside the logo in either language (stage 2 check), so the
@@ -50,9 +50,10 @@ export function SiteHeader() {
           <LanguageSwitcher />
           <a
             href={`${home}#waitlist`}
-            className="inline-flex min-h-11 items-center rounded-control bg-navy-900 px-[18px] text-[15px] font-semibold text-white no-underline outline-none hover:bg-navy-800 focus-visible:shadow-focus"
+            className="inline-flex min-h-11 items-center rounded-control bg-navy-900 px-3.5 text-[15px] font-semibold text-white no-underline outline-none hover:bg-navy-800 focus-visible:shadow-focus sm:px-[18px]"
           >
-            {t("cta")}
+            <span className="sm:hidden">{t("ctaShort")}</span>
+            <span className="hidden sm:inline">{t("cta")}</span>
           </a>
         </nav>
       </div>
