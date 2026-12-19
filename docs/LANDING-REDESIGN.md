@@ -124,7 +124,7 @@ message key and its `waitlist-form-client.tsx` change go in the same PR. The pla
 | `check:messages`, no `[ES TODO]` | ✅ 241 keys, en and es match |
 | Every product claim traces to `PRODUCT.md` | ✅ Checked against `web` where `PRODUCT.md` was vague: every person past the minimum streak shows "missed the last N meetings" and guests at 3+ get "Still coming?" (`person-step.tsx`); drafts save offline ("Saved on this device · will sync"); logging care marks the person in People to check on. Wording: the English journey says "shows as contacted" where the app says "checked on" (Spanish matches: *contactada*) |
 | Example-data caption on every screen; permissions | ✅ All four screens, both languages. Francisco Morraz's permission is recorded in `PRODUCT.md`. Confirmed by Luis, Dec 18: Pastor Hamilton gave permission to be named in the letter (`origin.p3`), and the seed addresses on the screens ("Altagracia, de la iglesia de Altagracia 2 c. al sur…", "Altamira, de la farmacia Altamira…") are invented, not real homes |
-| Playwright smoke test | ❌ Not written yet (`CLAUDE.md` follow-up) |
+| Playwright smoke test | ✅ Written (`e2e/home.spec.ts`; Dec 18, 2026). Against a local production build: 14 passed, 6 skipped (header links on the phone pass; the valid signups, which need `BASE_URL`). ⏳ The valid signups haven't run yet: the local `DATABASE_URL` password is rejected by Neon (stale after the branch clean-up), and the previews are behind Deployment Protection. Run them with `BASE_URL=<preview>` and `VERCEL_AUTOMATION_BYPASS_SECRET` |
 | `waitlist_submit` counts per source before the merge; Vercel Pro on | ⏳ Luis, in the Vercel dashboard |
 
 ## Decisions taken while planning (Dec 17, 2026)

@@ -21,7 +21,7 @@ Pre-launch, bilingual (EN/ES) landing page with an email waitlist for ekklesiaio
 `icons/` holds the original logo files; `public/brand/` holds the cleaned copies the app uses.
 
 ## Workflow
-- The DESIGN.md §11 build steps are all done (PRs #1–#10). Vercel builds apply migrations. Playwright smoke tests are a follow-up.
+- The DESIGN.md §11 build steps are all done (PRs #1–#10). Vercel builds apply migrations. Playwright smoke tests are in `e2e/` (see Commands); they don't run in CI yet.
 - **In progress: the home page redesign**, built on `feature/landing-redesign` in small PRs into that branch (each with its Vercel preview); the branch merges to `main` once, when the redesign is done. Start from `../docs/specs/landing-redesign.md`, `PRODUCT.md` and `docs/LANDING-REDESIGN.md` (progress log, critique findings, how to resume). On that branch, DESIGN.md §4 and the notes below describe the redesigned page; `main` still serves the old one until the branch merges.
 - Branch names: `feature/`, `fix/` or `chore/` + lowercase kebab-case; only `main` is exempt.
 - Don't deploy or push without asking. Luis manages the Vercel project.
@@ -71,4 +71,4 @@ npm, Node 24.
 - `npm test`: Vitest unit tests (`src/**/*.test.ts`). `server-only` is aliased to an empty module in `vitest.config.mts`.
 - `npm run db:generate` / `npm run db:migrate`: drizzle-kit, for local dev against the Neon dev branch. Migrations live in `drizzle/`, and the config loads `.env.local` for `DATABASE_URL`. Never `drizzle-kit push` against a shared database.
 - `vercel-build` (Vercel runs it instead of `build`): `node scripts/migrate.mts && next build`. The script applies migrations only when `VERCEL_ENV` is production or preview, over `DATABASE_URL_UNPOOLED` (falling back to `DATABASE_URL`). Migrations must be backward-compatible with the deployed code (expand → deploy → contract; DESIGN.md §5.5).
-- (to add: Playwright smoke tests, one per locale; DESIGN.md "Testing")
+- `npm run test:e2e`: Playwright smoke tests (`e2e/home.spec.ts`, config in `playwright.config.ts`), each locale at 1440px and on a Pixel 7: the page renders (title, H1, sections, the hero screenshot loads), the language switch, the header links land on their sections (desktop), and both forms' empty and malformed states. Locally, run `npm run build` first; it serves on 3100. The valid signup runs only with `BASE_URL` set (a Vercel preview, plus `VERCEL_AUTOMATION_BYPASS_SECRET` while Deployment Protection is on, or `npm run dev`): a local `next start` has no Upstash, so the rate limit fails closed. Signups use Resend's test addresses (`delivered+smoke-…@resend.dev`) and leave pending rows, which the retention cron purges after 30 days. First run: `npx playwright install chromium`.
