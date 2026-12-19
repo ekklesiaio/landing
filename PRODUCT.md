@@ -151,8 +151,9 @@ Approved for public use (Luis, 2026-12-17):
   groups and places on every product screen are invented, so none matches a real Petra group,
   person or home, and each screen carries a small *Datos de ejemplo* / *Example data* caption
   (Luis, 2026-12-18). Never frame a screen as a real church's report.
-- **Real photos** of Luis, Petra leaders or a group meeting, with permission. None are in the repo
-  yet.
+- **Real photos** of Luis, Petra leaders or a group meeting, with permission. On the page since
+  Dec 18, 2026: Luis's and Francisco Morraz's portraits (`public/people/`), small and round beside
+  their names. Still wanted: a Petra group meeting.
 - **The founder story:** `messages/*.json` `story.*`.
 
 - **Testimonials from small-group leaders** with real names and photos, with each person's
@@ -164,7 +165,7 @@ Approved for public use (Luis, 2026-12-17):
 
   Francisco agreed to have his comments shared with his name, to a light clean-up for the page
   ("Luis" without the @ mention, accents) and to the English translation, which the English
-  page marks as such (Luis, 2026-12-18). His photo comes later.
+  page marks as such (Luis, 2026-12-18). Luis sent his photo the same day; it's beside his name.
 
 **People and places on a public page.** Naming pastors, leaders and where groups meet is more
 sensitive in Nicaragua than elsewhere, so:

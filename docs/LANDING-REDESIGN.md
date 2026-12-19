@@ -45,12 +45,13 @@ the progress log, the critique that started it, and how to pick the work up.
 
 ## Waiting on Luis (none blocks the release)
 
-- Francisco Morraz's photo (Luis will get it later). He agreed to have his message shared with
-  his name, lightly cleaned up and translated into English (Luis, 2026-12-18). The text is in
-  `PRODUCT.md`.
+- ~~Francisco Morraz's photo~~ and ~~Luis's photo~~: both sent Dec 18, 2026, and on the page as
+  small round portraits beside each name (`src/components/portrait.tsx`, files in
+  `public/people/`, 192px WebP, 3.5 and 4.8 KB, lazy). Francisco agreed to have his message
+  shared with his name, lightly cleaned up and translated into English (Luis, 2026-12-18).
 - Pastor Hamilton's quote, in his own words. (He has agreed to naming Petra Carretera Sur.)
 - Other leaders' testimonials, with names, photos and written permission.
-- Photos: Luis, and a Petra group meeting.
+- Photos: a Petra group meeting (the slot in `origin.tsx`).
 - Written permission from each person named or pictured (see `PRODUCT.md`, People and places).
 
 ## Critique, Dec 17, 2026 (before the redesign)

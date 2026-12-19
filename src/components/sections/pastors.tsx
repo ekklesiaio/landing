@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { DesktopScreen, ScreenImage } from "../phone-screen";
+import { Portrait } from "../portrait";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 3 · Para pastores (spec "The page, top to bottom"): what reaches pastors and
@@ -95,10 +96,15 @@ export function Pastors() {
                     <blockquote className="m-0 font-display text-display-sm font-medium text-pretty text-navy-900">
                       <p className="m-0">{t("quote")}</p>
                     </blockquote>
-                    <figcaption className="flex flex-col text-[15px]">
-                      <span className="font-semibold text-navy-900">{t("quoteName")}</span>
-                      <span className="text-muted">{t("quoteRole")}</span>
-                      <span className="pt-1 text-sm text-muted">{t("quoteNote")}</span>
+                    <figcaption className="flex flex-col gap-1 text-[15px]">
+                      <span className="flex items-center gap-3">
+                        <Portrait src="/people/francisco-morraz.webp" size={48} />
+                        <span className="flex flex-col">
+                          <span className="font-semibold text-navy-900">{t("quoteName")}</span>
+                          <span className="text-muted">{t("quoteRole")}</span>
+                        </span>
+                      </span>
+                      <span className="text-sm text-muted">{t("quoteNote")}</span>
                     </figcaption>
                   </figure>
                 )}

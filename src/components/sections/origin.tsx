@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { Portrait } from "../portrait";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 1 · Nuestra historia (spec "The page, top to bottom"): the founder story as a
@@ -8,11 +9,11 @@ import { container, sectionPadding, sectionTitle } from "../typography";
 const paragraphs = ["p1", "p2", "p3"] as const;
 
 /**
- * Photo slot: Luis, or a Petra group meeting (spec decision 6). Empty until Luis sends one
- * with written permission; while it's null the letter takes the section alone. When it
- * arrives: put the file in `public/`, set it here with its size, add `origin.photoAlt` to
- * both message files, and render it with next/image (lazy, below the fold). No children,
- * house exteriors or street signs (decision 12).
+ * Group photo slot: a Petra group meeting (spec decision 6). Empty until Luis sends one with
+ * written permission; while it's null the letter takes the section alone. When it arrives:
+ * put the file in `public/`, set it here with its size, add `origin.photoAlt` to both message
+ * files, and render it with next/image (lazy, below the fold). No children, house exteriors
+ * or street signs (decision 12). Luis's own portrait is the small one by the signature.
  */
 const founderPhoto: { src: string; width: number; height: number } | null = null;
 
@@ -52,12 +53,17 @@ export function Origin() {
             {t("stewardship")}
           </p>
 
-          <footer className="flex flex-col gap-1 border-t border-line pt-6">
-            <p className="m-0 font-display text-[26px] leading-tight font-medium text-navy-900">
-              {t("signature")}
-            </p>
-            <p className="m-0 text-[15px] text-pretty text-muted">{t("signatureRole")}</p>
-            <p className="m-0 pt-3 text-[15px] text-muted">{t("nameNote")}</p>
+          <footer className="flex flex-col gap-3 border-t border-line pt-6">
+            <div className="flex items-center gap-4">
+              <Portrait src="/people/luis-palacios.webp" size={64} />
+              <div className="flex flex-col gap-1">
+                <p className="m-0 font-display text-[26px] leading-tight font-medium text-navy-900">
+                  {t("signature")}
+                </p>
+                <p className="m-0 text-[15px] text-pretty text-muted">{t("signatureRole")}</p>
+              </div>
+            </div>
+            <p className="m-0 text-[15px] text-muted">{t("nameNote")}</p>
           </footer>
         </article>
       </div>
