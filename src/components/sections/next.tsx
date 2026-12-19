@@ -72,8 +72,9 @@ export function Next() {
 
           {/* The one example card the spec allows: a planned feature, labelled as one. Its
               buttons are a picture of the feature, not controls, so they're hidden from
-              assistive tech and can't be focused. */}
-          <figure className="m-0 flex flex-col gap-3">
+              assistive tech and can't be focused. Hidden on phones, where the promises carry
+              the point (page budget; Luis, Dec 18, 2026). */}
+          <figure className="m-0 flex flex-col gap-3 max-md:hidden">
             <div className="flex flex-col gap-4 rounded-card border border-line bg-surface p-6 shadow-[0_18px_40px_-28px_rgb(11_35_65/0.35)]">
               <p className="m-0 text-sm font-semibold text-navy-900">{t("cardLabel")}</p>
               <p className="m-0 font-display text-[21px] leading-snug text-pretty text-navy-900">

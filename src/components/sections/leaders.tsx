@@ -68,7 +68,8 @@ export function Leaders() {
               )}
             </ul>
 
-            <div className="flex flex-col gap-4 rounded-panel bg-navy-50 p-[clamp(24px,3vw,36px)]">
+            {/* Hidden on phones to keep the page within budget (Luis, Dec 18, 2026). */}
+            <div className="flex flex-col gap-4 rounded-panel bg-navy-50 p-[clamp(24px,3vw,36px)] max-md:hidden">
               <h3 className="m-0 font-display text-display-sm font-medium text-navy-900">
                 {t("supportTitle")}
               </h3>

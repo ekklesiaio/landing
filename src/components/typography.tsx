@@ -7,4 +7,4 @@ export const sectionTitle = "m-0 font-display text-display-md font-medium text-b
 export const container = "mx-auto max-w-[1200px]";
 
 /** Standard section padding (DESIGN.md §3.3). */
-export const sectionPadding = "px-6 py-[clamp(64px,9vw,120px)]";
+export const sectionPadding = "px-6 py-[clamp(48px,9vw,120px)]";

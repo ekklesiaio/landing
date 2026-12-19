@@ -19,7 +19,8 @@
   .hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "origin" "title" "lead" "form" "phone" "steps";
+    /* No steps below 768px: Para líderes repeats them and the screenshot shows step 1. */
+    grid-template-areas: "origin" "title" "lead" "form" "phone";
     align-items: start;
     gap: clamp(20px, 3vw, 28px) clamp(32px, 5vw, 72px);
 

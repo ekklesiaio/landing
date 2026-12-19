@@ -11,12 +11,18 @@ import { container, sectionPadding, sectionTitle } from "../typography";
 
 type JourneyItem = { day: string; title: string; body: string };
 
+// Below 768px the two Tuesday bands are hidden (page budget; Luis, Dec 18, 2026): the title
+// already says "from one Tuesday to the next", and the hero and section 2 show the report.
+// The Thursday band is then the last one shown, so it draws the closing border itself.
 const bands = [
-  { items: [0], screen: null },
-  { items: [1, 2], screen: "prayer-follow-up" }, // Oración y seguimiento
-  { items: [3, 4], screen: "conversation", followUp: true }, // an elder asks, the leader replies
-  { items: [5], screen: null },
+  { items: [0], screen: null, phone: "hidden" },
+  { items: [1, 2], screen: "prayer-follow-up", phone: "shown" }, // Oración y seguimiento
+  // An elder asks, the leader replies.
+  { items: [3, 4], screen: "conversation", phone: "last", followUp: true },
+  { items: [5], screen: null, phone: "hidden" },
 ] as const;
+
+const phoneClass = { hidden: "max-md:hidden", shown: "", last: "max-md:border-b" } as const;
 
 const screenAlt = { "prayer-follow-up": "prayerAlt", conversation: "conversationAlt" } as const;
 
@@ -48,7 +54,7 @@ export function Pastors() {
             return (
               <li
                 key={band.items[0]}
-                className="grid gap-x-[clamp(24px,4vw,56px)] gap-y-5 border-t border-line py-[clamp(28px,4vw,48px)] last:border-b md:grid-cols-[160px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)_minmax(0,1.15fr)]"
+                className={`grid gap-x-[clamp(24px,4vw,56px)] gap-y-5 border-t border-line py-[clamp(28px,4vw,48px)] last:border-b md:grid-cols-[160px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)_minmax(0,1.15fr)] ${phoneClass[band.phone]}`}
               >
                 <p className="m-0 font-display text-[22px] leading-tight font-medium text-gold-800">
                   {first.day}
@@ -63,12 +69,6 @@ export function Pastors() {
                       <p className="m-0 text-[17px] text-pretty text-ink">{item.body}</p>
                     </div>
                   ))}
-
-                  {"followUp" in band && (
-                    <p className="m-0 max-w-[560px] text-[16px] text-pretty text-muted">
-                      {t("notify")}
-                    </p>
-                  )}
                 </div>
 
                 {band.screen && (
@@ -112,7 +112,8 @@ export function Pastors() {
           {t("privacy")}
         </p>
 
-        <div className="grid gap-x-[clamp(24px,4vw,56px)] gap-y-3 rounded-panel bg-navy-50 p-[clamp(24px,3vw,36px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
+        {/* Hidden on phones (page budget; Luis, Dec 18, 2026). */}
+        <div className="grid gap-x-[clamp(24px,4vw,56px)] gap-y-3 rounded-panel bg-navy-50 p-[clamp(24px,3vw,36px)] max-md:hidden lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
           <h3 className="m-0 font-display text-display-sm font-medium text-balance text-navy-900">
             {t("weekTitle")}
           </h3>

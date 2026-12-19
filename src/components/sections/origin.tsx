@@ -2,10 +2,10 @@ import { useTranslations } from "next-intl";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 1 · Nuestra historia (spec "The page, top to bottom"): the founder story as a
-// signed first-person letter. It replaces the old Problem and Story sections; Problem's
-// truth is folded into `origin.p2`. No eyebrow, and the heading stays plain (decision 14).
+// signed first-person letter. It replaces the old Problem and Story sections. No eyebrow,
+// and the heading stays plain (decision 14).
 
-const paragraphs = ["p1", "p2", "p3", "p4"] as const;
+const paragraphs = ["p1", "p2", "p3"] as const;
 
 /**
  * Photo slot: Luis, or a Petra group meeting (spec decision 6). Empty until Luis sends one

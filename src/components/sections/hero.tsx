@@ -8,7 +8,7 @@ type Step = { title: string; body: string };
 // Layout: `.hero-grid` in globals.css places the parts by grid area. From 1024px the phone
 // sits beside the text and steps 1–3, with the form as its own block below them (spec
 // decision 13); 768–1023px puts the phone beside the steps under the form; below 768px it's
-// one column: H1, lead, form, phone, steps. Only the form is focusable, so the visual order
+// one column: H1, lead, form, phone, and no steps (page budget; Luis, Dec 18, 2026). Only the form is focusable, so the visual order
 // never changes the tab order.
 export function Hero() {
   const t = useTranslations("hero");
@@ -41,7 +41,7 @@ export function Hero() {
 
         <ol
           aria-label={t("stepsLabel")}
-          className="m-0 max-w-[720px] list-none p-0 [grid-area:steps]"
+          className="m-0 max-w-[720px] list-none p-0 [grid-area:steps] max-md:hidden"
         >
           {steps.map((step, i) => (
             <li key={step.title} className="flex gap-4 border-t border-line py-3 last:border-b">
