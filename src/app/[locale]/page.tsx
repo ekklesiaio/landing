@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { AiInsights } from "@/components/sections/ai-insights";
 import { ClosingCta } from "@/components/sections/closing-cta";
 import { Hero } from "@/components/sections/hero";
 import { Leaders } from "@/components/sections/leaders";
+import { Next } from "@/components/sections/next";
 import { Origin } from "@/components/sections/origin";
 import { Pastors } from "@/components/sections/pastors";
-import { Philosophy } from "@/components/sections/philosophy";
 import { SiteFooter } from "@/components/sections/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
@@ -29,8 +28,7 @@ export default function Home() {
         <Origin />
         <Leaders />
         <Pastors />
-        <AiInsights />
-        <Philosophy />
+        <Next />
         <ClosingCta />
       </main>
       <SiteFooter />

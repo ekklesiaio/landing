@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { pendingStepShipped } from "@/lib/product-status";
 import { PhoneScreen } from "../phone-screen";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
@@ -8,13 +9,6 @@ import { container, sectionPadding, sectionTitle } from "../typography";
 // screenshots per language). No eyebrow, no icons; headings plain (decision 14).
 
 type Item = { title: string; body: string };
-
-/**
- * The "update what's pending" step (decision 11). It isn't in production yet, so it shows in
- * section 4 as Próximamente (`next.leaders*`). Once it ships: set this to true, drop the
- * Próximamente block there, and take the stage 4 screenshots with it.
- */
-const pendingStepShipped = false;
 
 export function Leaders() {
   const t = useTranslations("leaders");
