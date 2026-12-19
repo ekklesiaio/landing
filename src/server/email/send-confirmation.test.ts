@@ -36,7 +36,7 @@ describe("sendConfirmationEmail", () => {
     expect(payload).toMatchObject({
       from: "EkklesiaIO <hello@ekklesiaio.com>",
       to: "a@b.org",
-      subject: "Confirme su lugar en la lista de espera de EkklesiaIO",
+      subject: "Confirma tu lugar en la lista de EkklesiaIO",
       headers: {
         "List-Unsubscribe": "<https://ekklesiaio.com/api/unsubscribe?locale=es&token=unsub-token>",
         "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
@@ -50,8 +50,8 @@ describe("sendConfirmationEmail", () => {
       'href="https://ekklesiaio.com/es/unsubscribe?token=unsub-token"',
     );
     expect(payload.html).toContain("Confirmar mi correo");
-    expect(payload.html).toContain("Un clic para confirmar su correo.");
-    expect(payload.text).toContain("Gracias por su interés en EkklesiaIO.");
+    expect(payload.html).toContain("Un clic para confirmar tu correo.");
+    expect(payload.text).toContain("Gracias por tu interés en EkklesiaIO.");
     expect(payload.text).toContain("https://ekklesiaio.com/es/confirm?token=confirm-token");
   });
 
