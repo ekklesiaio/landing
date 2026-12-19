@@ -1,16 +1,25 @@
 # Product screenshots
 
 The page shows four staff-app screens, each in both languages, from `public/screens/{es,en}/`.
-They are real screens with the `web` repo's local seed data (invented people, groups and places;
-the church is Petra Managua), captioned "Example data" / "Datos de ejemplo" (spec decisions 5
+They are real screens with the `web` repo's local seed data (invented people, groups and places),
+captioned "Example data" / "Datos de ejemplo" (spec decisions 5
 and 9). Never draw or edit a mockup in their place.
 
 | File | Where | Account | Screen |
 | --- | --- | --- | --- |
-| `report-step-1.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`: step 1 of a new report for Primeros Pasos |
+| `report-step-1.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`: step 1 of a new report for Primeros Pasos, dated Tuesday Dec 15 |
 | `attendance.webp` | Para líderes (`leaders.tsx`) | leader | Phone, the same report's review step, scrolled to Mayra Solís Obando's "Hasn't come to the last 6 meetings" note |
-| `prayer-follow-up.webp` | Para pastores, Wednesday | admin | Desktop, `/dashboard/prayer?week=2026-11-29` (the current week has no reports in the seed) |
-| `conversation.webp` | Para pastores, Thursday (hidden below 768px) | admin | Desktop, `/groups/reports/15?person=52`: the conversation about Ruth Silva Báez |
+| `prayer-follow-up.webp` | Para pastores, Wednesday | admin | Desktop, `/dashboard/prayer` (week of Dec 13–19), cropped to the Prayer requests card |
+| `conversation.webp` | Para pastores, Thursday (hidden below 768px) | admin | Desktop, `/groups/reports/15?person=52`: the conversation about Ruth Silva Báez, cropped to the report and the panel |
+
+Hero and the two Para pastores screens retaken Dec 19, 2026, so nothing on them looks like a real
+church, account or home: the church shows as "Ministerio de Ejemplo / Iglesia de Ejemplo", the admin as
+"Admin Ejemplo", addresses use invented neighborhoods with no house numbers, Primeros Pasos meets on
+Tuesday, and the prayer items are gentle ones (a wedding, a trip, exams). Those changes were local to the
+seed and database used for the capture (not committed to members-api). The two desktop screens are
+16:10 crops so their text reads at the frame's size: Prayer requests card at 1440 px wide, clip
+1144×715 at 2×; conversation at a 1200×900 viewport, clip x 256, 944×590 at 2×; both resized to
+1280×800. `attendance.webp` is still the Dec 18 capture.
 
 Taken Dec 18, 2026, from the flow in production that day, before the "update what's pending"
 step shipped (spec decision 11 allowed this). Retake the hero and attendance screens once that
