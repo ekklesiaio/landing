@@ -35,6 +35,9 @@ export function Next() {
           {!pendingStepShipped && (
             <div className={block}>
               <Status>{t("leadersLabel")}</Status>
+              <h3 className="m-0 text-[20px] leading-snug font-semibold text-navy-900">
+                {t("leadersTitle")}
+              </h3>
               <p className="m-0 text-[17px] text-pretty text-ink">{t("leadersBody")}</p>
             </div>
           )}

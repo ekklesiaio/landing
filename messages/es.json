@@ -133,7 +133,7 @@
       }
     ],
     "privacy": "Las observaciones y conversaciones solo las ven administradores, ancianos y los líderes del grupo.",
-    "quote": "Gracias, Luis. Me ha ayudado mucho el seguimiento que han estado dando los ancianos; las conversaciones son más fluidas y a tiempo.",
+    "quote": "Me ha ayudado mucho el seguimiento que han estado dando los ancianos; las conversaciones son más fluidas y a tiempo.",
     "quoteName": "Francisco Morraz",
     "quoteRole": "Líder de grupo pequeño en Petra Managua",
     "quoteNote": "Sobre las notificaciones de EkklesiaIO",
@@ -144,7 +144,8 @@
     "title": "Lo que viene",
     "intro": "Esto todavía no está en EkklesiaIO. Lo decimos para que sepas hacia dónde vamos.",
     "leadersLabel": "Próximamente, para líderes",
-    "leadersBody": "Un paso al inicio del reporte con todo lo pendiente en un solo lugar: peticiones de oración, cuidado y personas que no han venido. Se podrá saltar.",
+    "leadersTitle": "Todo lo pendiente, en un solo lugar",
+    "leadersBody": "Un paso al inicio del reporte con las peticiones de oración, el cuidado y las personas que no han venido. Se podrá saltar.",
     "guestsLabel": "Próximamente",
     "guestsTitle": "Invitados",
     "guestsBody": "Para el equipo que recibe a quienes llegan por primera vez: registro en la mesa de bienvenida, asistencia del domingo y seguimiento de cada invitado hasta que se integra.",
@@ -157,7 +158,7 @@
         "body": "Usa lo que te sirva o apágalo. EkklesiaIO funciona igual sin IA."
       },
       {
-        "title": "Ustedes deciden.",
+        "title": "Tú decides.",
         "body": "La IA solo sugiere. Una persona revisa antes de compartir o hacer algo."
       },
       {
@@ -173,7 +174,7 @@
   },
   "closing": {
     "title": "Si tu iglesia tiene grupos pequeños, nos gustaría conocerla.",
-    "body": "Te escribiremos un solo correo cuando lancemos. Todavía estamos definiendo el lanzamiento, cómo se suman las iglesias y los precios, así que por ahora no prometemos nada más."
+    "body": "Te escribiremos un solo correo cuando lancemos. Todavía estamos definiendo cómo se sumarán las iglesias y cuánto costará, y en ese correo te contaremos las dos cosas."
   },
   "footer": {
     "privacy": "Política de privacidad",
