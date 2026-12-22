@@ -34,7 +34,7 @@ for (const [locale, m] of Object.entries(locales) as [Locale, (typeof locales)[L
         await expect(page.locator(`#${id}`)).toHaveCount(1);
       }
       // The hero's screenshot actually loads (eager, the mobile LCP).
-      const hero = page.getByAltText(m.example.catchUpAlt);
+      const hero = page.getByAltText(m.example.reportAlt);
       await expect(hero).toBeVisible();
       expect(await hero.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
     });

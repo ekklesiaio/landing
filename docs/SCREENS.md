@@ -7,29 +7,29 @@ and 9). Never draw or edit a mockup in their place.
 
 | File | Where | Account | Screen |
 | --- | --- | --- | --- |
-| `catch-up-prompt.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`, Tuesday Dec 22, *One person at a time* chosen: the *Ponte al día* / *Catch up* prompt (1 care update, 3 people, 2 prayer requests) |
-| `catch-up-prayer.webp` | Para líderes (`leaders.tsx`) | leader | Phone, the same catch-up, item 5 of 6: the prayer request for Fátima's mom, who is recovering from surgery |
+| `report-step-1.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`: step 1 of a new report for Primeros Pasos, dated Tuesday Dec 15 |
+| `catch-up-prayer.webp` | Para líderes (`leaders.tsx`) | leader | Phone, `/groups/reports/new?groupId=6`, Tuesday Dec 22, *One person at a time* chosen, then *Ponte al día* / *Catch up*: item 5 of 6, the prayer request for Fátima’s mom, who is recovering from surgery |
 | `prayer-follow-up.webp` | Para pastores, Wednesday | admin | Desktop, `/dashboard/prayer` (week of Dec 13–19), cropped to the Prayer requests card |
 | `conversation.webp` | Para pastores, Thursday (hidden below 768px) | admin | Desktop, `/groups/reports/15?person=52`: the conversation about Ruth Silva Báez, cropped to the report and the panel |
 
-The two Para pastores screens were retaken Dec 19, 2026, so nothing on them looks like a real
+The hero and the two Para pastores screens were retaken Dec 19, 2026, so nothing on them looks like a real
 church, account or home: the church shows as "Ministerio de Ejemplo / Iglesia de Ejemplo", the admin as
 "Admin Ejemplo", addresses use invented neighborhoods with no house numbers, Primeros Pasos meets on
 Tuesday, and the prayer items are gentle ones (a wedding, a trip, exams). Those changes were local to the
 seed and database used for the capture (not committed to members-api). The two desktop screens are
 16:10 crops so their text reads at the frame's size: Prayer requests card at 1440 px wide, clip
 1144×715 at 2×; conversation at a 1200×900 viewport, clip x 256, 944×590 at 2×; both resized to
-1280×800.
+1280×800. The hero stays on step 1 of a new report (*La reunión*), the step the hero's list
+highlights (Luis, Dec 22, 2026).
 
-The two phone screens were retaken Dec 22, 2026, when the "update what's pending" step shipped as
-*Ponte al día* (spec decision 11; workspace `docs/specs/report-catch-up.md`). They replace step 1 of
-a new report (hero) and the attendance list (Para líderes). The seed has no prayer requests or care
-plans for Primeros Pasos, so for the capture the local members DB got two `praying` requests by its
-leader (Fátima's mom recovering from surgery, requested Nov 24; Sandra looking for a new job, Dec 1)
-and one past-due planned call to Hazel (Dec 19); their text was put in English for the English
-screens. In the seed of that day Primeros Pasos is led by member 18, Carlos Alberto López Blandón.
-None of it was committed to members-api. Unused captures (a person item, Mayra Solís Obando) are with
-the project's files.
+The Para líderes screen was retaken Dec 22, 2026, when the "update what's pending" step shipped as
+*Ponte al día* (spec decision 11; workspace `docs/specs/report-catch-up.md`). It replaces the
+attendance list. The seed has no prayer requests or care plans for Primeros Pasos, so for the capture
+the local members DB got two `praying` requests by its leader (Fátima's mom recovering from surgery,
+requested Nov 24; Sandra looking for a new job, Dec 1) and one past-due planned call to Hazel (Dec
+19); their text was put in English for the English screen. In the seed of that day Primeros Pasos is led by member 18, Carlos Alberto López Blandón.
+None of it was committed to members-api. Unused captures (the Ponte al día prompt, and a person item for
+Mayra Solís Obando) are with the project's files.
 
 ## How to retake them
 

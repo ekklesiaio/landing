@@ -50,7 +50,7 @@
   },
   "example": {
     "caption": "Example data",
-    "catchUpAlt": "The app on a phone: starting a new report for Primeros Pasos, “Catch up with your group” shows what’s pending: 1 care update of yours, 3 people who may need a call, and 2 prayer requests waiting for news, with Catch up and Skip to the report buttons.",
+    "reportAlt": "The app on a phone: step 1 of a new report for the Primeros Pasos group, with the meeting date, whether the group met, and where.",
     "catchUpPrayerAlt": "Catching up, one thing at a time: a prayer request for a group member’s mom, who is recovering from surgery, with the options Still praying, There’s news, God answered, and No longer needed.",
     "prayerAlt": "Prayer & follow-up on a computer: the week’s prayer requests from each group, each with a button to copy it for WhatsApp.",
     "conversationAlt": "A conversation about someone who missed church: an elder asks whether anyone reached this person, and the group leader replies that he called and the group will pray for them."

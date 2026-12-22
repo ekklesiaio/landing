@@ -68,14 +68,13 @@ export function Hero() {
           <WaitlistForm variant="light" source="hero" label={t("formLine")} />
         </div>
 
-        {/* The Ponte al día prompt that opens a new report. Below 768px it's the LCP, so it
-            loads eagerly. */}
+        {/* Step 1 of a new report. Below 768px it's the LCP, so it loads eagerly. */}
         <PhoneScreen caption={example("caption")} className="[grid-area:phone]">
           <ScreenImage
             locale={locale}
-            name="catch-up-prompt"
+            name="report-step-1"
             kind="phone"
-            alt={example("catchUpAlt")}
+            alt={example("reportAlt")}
             sizes="320px"
             eager
           />
