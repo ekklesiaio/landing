@@ -19,7 +19,7 @@
     "steps": [
       {
         "title": "La reunión",
-        "body": "La fecha, dónde se reunieron o si no hubo reunión. La dirección del grupo ya viene puesta."
+        "body": "La fecha, dónde se reunieron o si no hubo reunión. Después, si algo quedó pendiente, te pones al día con tu grupo."
       },
       {
         "title": "Asistencia",
@@ -27,7 +27,7 @@
       },
       {
         "title": "Lo que compartió el grupo",
-        "body": "Peticiones de oración, motivos de alabanza y lo que los ancianos deben seguir. También las peticiones de antes, para contar cómo siguen."
+        "body": "Peticiones de oración, motivos de alabanza y lo que los ancianos deben seguir. Lo que Dios respondió mientras te ponías al día llega aquí como alabanza."
       }
     ],
     "formLine": "¿Quieres usarlo en tu iglesia? Déjanos tu correo."
@@ -70,6 +70,10 @@
     "intro": "En Petra descubrimos que el reporte ayuda primero a quien lo llena. Mientras reportas, te recuerda a las personas y lo que te contaron, y eso te lleva a llamar para preguntar cómo siguen.",
     "items": [
       {
+        "title": "Ponte al día con tu grupo",
+        "body": "Al empezar el reporte, un paso corto te muestra lo pendiente, una cosa a la vez: el cuidado que te toca, quién quizás necesita una llamada y las peticiones sin novedades. De ahí sale la llamada: “¿Cómo sigue tu mamá?”. Si no hay tiempo, vas directo al reporte."
+      },
+      {
         "title": "Piensa en cada persona",
         "body": "Una persona a la vez: si vino a la reunión, si estuvo en la iglesia el domingo y una nota si algo necesita cuidado. O todos juntos en una lista rápida."
       },
@@ -78,18 +82,10 @@
         "body": "Junto a cada nombre ves si ha faltado a las últimas reuniones. Si un invitado lleva tres o más, el reporte te pregunta si sigue viniendo."
       },
       {
-        "title": "Las peticiones de antes",
-        "body": "Ves las peticiones de tu grupo por las que siguen orando y anotas si Dios ya respondió. De ahí sale la llamada: “¿Cómo sigue tu mamá?”."
-      },
-      {
         "title": "El cuidado, en el mismo momento",
         "body": "Si notas que alguien no vino, registras ahí mismo una llamada, un mensaje o una visita, hecha o por hacer, y decides si avisar a los ancianos."
       }
     ],
-    "pending": {
-      "title": "Lo pendiente, primero",
-      "body": "Al empezar el reporte ves en un solo lugar lo que quedó pendiente: peticiones de oración, cuidado y personas que no han venido. Si no hay tiempo, puedes saltarlo."
-    },
     "supportTitle": "Y alrededor del reporte",
     "support": [
       "Recordatorios por correo y en tu teléfono cuando toca reportar.",
@@ -144,9 +140,6 @@
   "next": {
     "title": "Lo que viene",
     "intro": "Esto todavía no está en EkklesiaIO. Lo decimos para que sepas hacia dónde vamos.",
-    "leadersLabel": "Próximamente, para líderes",
-    "leadersTitle": "Todo lo pendiente, en un solo lugar",
-    "leadersBody": "Un paso al inicio del reporte con las peticiones de oración, el cuidado y las personas que no han venido. Se podrá saltar.",
     "guestsLabel": "Próximamente",
     "guestsTitle": "Invitados",
     "guestsBody": "Para el equipo que recibe a quienes llegan por primera vez: registro en la mesa de bienvenida, asistencia del domingo y seguimiento de cada invitado hasta que se integra.",

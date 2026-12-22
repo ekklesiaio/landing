@@ -19,7 +19,7 @@
     "steps": [
       {
         "title": "The meeting",
-        "body": "The date, where you met, or that there was no meeting. The group’s address is already filled in."
+        "body": "The date, where you met, or that there was no meeting. Then, if anything is pending, you catch up with your group."
       },
       {
         "title": "Attendance",
@@ -27,7 +27,7 @@
       },
       {
         "title": "What the group shared",
-        "body": "Prayer requests, praise, and what the elders should follow up on. Plus the earlier requests, so you can say how they’re going."
+        "body": "Prayer requests, praise, and what the elders should follow up on. What God answered while you caught up shows up here as praise."
       }
     ],
     "formLine": "Want to use it at your church? Leave us your email."
@@ -70,6 +70,10 @@
     "intro": "At Petra we found that the report helps the person filling it in first. As you report, it reminds you of people and what they told you, and that leads you to call and ask how they’re doing.",
     "items": [
       {
+        "title": "Catch up with your group",
+        "body": "When you start the report, a short step shows what’s pending, one thing at a time: care that’s due, who may need a call, and prayer requests with no news. That’s where the call comes from: “How’s your mom doing?” If you’re short on time, you go straight to the report."
+      },
+      {
         "title": "Think of each person",
         "body": "One person at a time: whether they came to the meeting, whether they were at church on Sunday, and a note if something needs care. Or everyone at once in a quick list."
       },
@@ -78,18 +82,10 @@
         "body": "Next to each name you see whether they’ve missed the last few meetings. If a guest has missed three or more, the report asks whether they’re still coming."
       },
       {
-        "title": "Earlier prayer requests",
-        "body": "You see your group’s requests you’re still praying for and note whether God has answered. That’s where the call comes from: “How’s your mom doing?”"
-      },
-      {
         "title": "Care, in the same moment",
         "body": "If you notice someone didn’t come, you log a call, a message or a visit right there, done or planned, and choose whether to let the elders know."
       }
     ],
-    "pending": {
-      "title": "What’s pending, first",
-      "body": "When you start the report, you see what’s still pending in one place: prayer requests, care, and people who haven’t been coming. If you’re short on time, you can skip it."
-    },
     "supportTitle": "And around the report",
     "support": [
       "Reminders by email and on your phone when it’s time to report.",
@@ -144,9 +140,6 @@
   "next": {
     "title": "What’s next",
     "intro": "None of this is in EkklesiaIO yet. We share it so you know where we’re headed.",
-    "leadersLabel": "Coming soon, for leaders",
-    "leadersTitle": "Everything pending, in one place",
-    "leadersBody": "A step at the start of the report with prayer requests, care, and people who haven’t been coming. You’ll be able to skip it.",
     "guestsLabel": "Coming soon",
     "guestsTitle": "Guests",
     "guestsBody": "For the team that welcomes first-time visitors: sign-in at the welcome table, Sunday attendance, and follow-up with each guest until they settle in.",
