@@ -1,11 +1,10 @@
 import { useTranslations } from "next-intl";
-import { pendingStepShipped } from "@/lib/product-status";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 4 · Lo que viene (spec "The page, top to bottom"): short, clearly labelled blocks
-// for what isn't built (decision 4). Próximamente for leaders (only while the "update what's
-// pending" step hasn't shipped), Próximamente for Guests, and Planeado for AI with its three
-// promises and one example card. No nav link and no feature grid for AI.
+// for what isn't built (decision 4). Próximamente for Guests, and Planeado for AI with its three
+// promises and one example card. No nav link and no feature grid for AI. The leaders' "update
+// what's pending" step (Ponte al día) shipped, so it's in section 2 as built (decision 11).
 
 type Trust = { title: string; body: string };
 
@@ -31,16 +30,7 @@ export function Next() {
           <p className="m-0 text-lead text-pretty text-ink">{t("intro")}</p>
         </header>
 
-        <div className={`grid gap-5 ${pendingStepShipped ? "" : "md:grid-cols-2"}`}>
-          {!pendingStepShipped && (
-            <div className={block}>
-              <Status>{t("leadersLabel")}</Status>
-              <h3 className="m-0 text-[20px] leading-snug font-semibold text-navy-900">
-                {t("leadersTitle")}
-              </h3>
-              <p className="m-0 text-[17px] text-pretty text-ink">{t("leadersBody")}</p>
-            </div>
-          )}
+        <div className="grid gap-5">
           <div className={block}>
             <Status>{t("guestsLabel")}</Status>
             <h3 className="m-0 text-[20px] leading-snug font-semibold text-navy-900">

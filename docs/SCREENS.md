@@ -8,23 +8,28 @@ and 9). Never draw or edit a mockup in their place.
 | File | Where | Account | Screen |
 | --- | --- | --- | --- |
 | `report-step-1.webp` | Hero (`hero.tsx`), the mobile LCP | leader | Phone, `/groups/reports/new?groupId=6`: step 1 of a new report for Primeros Pasos, dated Tuesday Dec 15 |
-| `attendance.webp` | Para líderes (`leaders.tsx`) | leader | Phone, the same report's draft (quick list), scrolled to Mayra Solís Obando's "Hasn't come to the last 5 meetings" note |
+| `catch-up-prayer.webp` | Para líderes (`leaders.tsx`) | leader | Phone, `/groups/reports/new?groupId=6`, Tuesday Dec 22, *One person at a time* chosen, then *Ponte al día* / *Catch up*: item 5 of 6, the prayer request for Fátima’s mom, who is recovering from surgery |
 | `prayer-follow-up.webp` | Para pastores, Wednesday | admin | Desktop, `/dashboard/prayer` (week of Dec 13–19), cropped to the Prayer requests card |
 | `conversation.webp` | Para pastores, Thursday (hidden below 768px) | admin | Desktop, `/groups/reports/15?person=52`: the conversation about Ruth Silva Báez, cropped to the report and the panel |
 
-Hero and the two Para pastores screens retaken Dec 19, 2026, so nothing on them looks like a real
+The hero and the two Para pastores screens were retaken Dec 19, 2026, so nothing on them looks like a real
 church, account or home: the church shows as "Ministerio de Ejemplo / Iglesia de Ejemplo", the admin as
 "Admin Ejemplo", addresses use invented neighborhoods with no house numbers, Primeros Pasos meets on
 Tuesday, and the prayer items are gentle ones (a wedding, a trip, exams). Those changes were local to the
 seed and database used for the capture (not committed to members-api). The two desktop screens are
 16:10 crops so their text reads at the frame's size: Prayer requests card at 1440 px wide, clip
 1144×715 at 2×; conversation at a 1200×900 viewport, clip x 256, 944×590 at 2×; both resized to
-1280×800. `attendance.webp` was retaken the same way the same day; the guest's note reads 5 missed
-meetings there (the Tuesday Dec 15 report was removed locally so the hero could file it).
+1280×800. The hero stays on step 1 of a new report (*La reunión*), the step the hero's list
+highlights (Luis, Dec 22, 2026).
 
-Taken Dec 18, 2026, from the flow in production that day, before the "update what's pending"
-step shipped (spec decision 11 allowed this). Retake the hero and attendance screens once that
-step is in production, so the report shows it.
+The Para líderes screen was retaken Dec 22, 2026, when the "update what's pending" step shipped as
+*Ponte al día* (spec decision 11; workspace `docs/specs/report-catch-up.md`). It replaces the
+attendance list. The seed has no prayer requests or care plans for Primeros Pasos, so for the capture
+the local members DB got two `praying` requests by its leader (Fátima's mom recovering from surgery,
+requested Nov 24; Sandra looking for a new job, Dec 1) and one past-due planned call to Hazel (Dec
+19); their text was put in English for the English screen. In the seed of that day Primeros Pasos is led by member 18, Carlos Alberto López Blandón.
+None of it was committed to members-api. Unused captures (the Ponte al día prompt, and a person item for
+Mayra Solís Obando) are with the project's files.
 
 ## How to retake them
 
@@ -39,10 +44,12 @@ step is in production, so the report shows it.
 4. Switch languages from the account menu (it saves the account's setting): take every screen in
    English and in Spanish, then set the account back to English.
 5. Opening a new report creates a draft that a later visit resumes instead of showing step 1.
-   Discard it ("Discard draft") when done, or before retaking step 1.
+   Discard it ("Discard draft") when done, or before retaking step 1. The *Ponte al día* prompt
+   shows after a mode is chosen, only when something is open, and creates no draft by itself;
+   *Skip for now* walks its items without saving anything.
 6. Convert to WebP with `sharp` (a dependency here already): phone captures resized to 480×1039
    with `fit: "cover", position: "top"`, desktop to 1280×800, `webp({ quality: 80, effort: 6 })`.
    Keep the file names above; each file was 28–55 KB. The page serves them through the image
    optimizer at quality 60 (`images.qualities` in `next.config.ts`): the hero is ~24 KB on a
-   phone and the attendance screen ~19 KB, and both load before the mobile LCP, so keep them small.
+   phone and the Para líderes screen ~19 KB, and both load before the mobile LCP, so keep them small.
 7. If a screen's content changes, update its alt text in `example.*Alt` in both message files.

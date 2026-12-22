@@ -88,11 +88,11 @@ leaders understand that and join.
   copy-to-WhatsApp); care and the care log; notifications (bell, Web Push, email); reminder and
   report-submitted emails; members, guests in guest small groups, small groups and rosters; roles
   per church; several churches per ministry with switching. Installable PWA, phone and desktop.
-- **Next for leaders (planned, not built):** a skippable "update what's pending before going
-  ahead" step at the start of the report: pending prayer requests, pending care, people who
-  haven't been coming. It gathers what the form shows along the way today into one place at the
-  start, and adds pending care. Planned to ship before the new home page (Luis, 2026-12-18); until it is in
-  production, present it as coming, never as available.
+- **Ponte al día / Catch up (built, Dec 22, 2026):** a skippable step at the start of a new
+  report, after the group, date and mode: the leader's own care that is due, up to 4 people who
+  may need a call, and up to 5 prayer requests waiting for news, one item per screen. It replaces
+  the *Still praying for* list at the end of the report; an answered request becomes a praise in
+  the report. Never call it "check-in". Spec: `docs/specs/report-catch-up.md` (workspace).
 - **Next: the Guests product** (sold separately, same sign-in): registering first-time guests at a
   welcome table, Sunday attendance, attendance reports for the assimilation team, a follow-up log,
   membership-process events, and an online membership application. Present it as coming, never as

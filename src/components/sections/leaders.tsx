@@ -1,12 +1,11 @@
 import { useLocale, useTranslations } from "next-intl";
-import { pendingStepShipped } from "@/lib/product-status";
 import { PhoneScreen, ScreenImage } from "../phone-screen";
 import { container, sectionPadding, sectionTitle } from "../typography";
 
 // Section 2 · Para líderes (spec "The page, top to bottom"): the report as an assistant to
-// each group leader, in the order a leader meets each part while reporting, then the
-// support around it. One phone screen for the whole section (page budget: about 6
-// screenshots per language). No eyebrow, no icons; headings plain (decision 14).
+// each group leader, in the order a leader meets each part while reporting (Ponte al día
+// first, since it opens a new report), then the support around it. One phone screen for the
+// whole section (page budget: about 6 screenshots per language). No eyebrow, no icons; headings plain (decision 14).
 
 type Item = { title: string; body: string };
 
@@ -28,17 +27,17 @@ export function Leaders() {
         </header>
 
         <div className="grid items-start gap-[clamp(32px,5vw,72px)] md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[340px_minmax(0,1fr)]">
-          {/* The attendance list, where the leader sees who has missed the last meetings.
-              Sticky beside the list from 768px. */}
+          {/* One Ponte al día item: a prayer request waiting for news, the one that leads to
+              "¿Cómo sigue tu mamá?". Sticky beside the list from 768px. */}
           <PhoneScreen
             caption={example("caption")}
             className="max-md:mx-auto max-md:w-full max-md:max-w-[240px] md:sticky md:top-24"
           >
             <ScreenImage
               locale={locale}
-              name="attendance"
+              name="catch-up-prayer"
               kind="phone"
-              alt={example("attendanceAlt")}
+              alt={example("catchUpPrayerAlt")}
               // 200px, not the frame's 220: at a 1.75× phone that still picks the 384w
               // file instead of jumping to 640w (it loads before the hero's paint).
               sizes="(min-width: 768px) 320px, 200px"
@@ -58,16 +57,6 @@ export function Leaders() {
                   <p className="m-0 max-w-[620px] text-[17px] text-pretty text-ink">{item.body}</p>
                 </li>
               ))}
-              {pendingStepShipped && (
-                <li className="flex flex-col gap-2 border-t border-line py-[clamp(20px,2.5vw,28px)] last:border-b">
-                  <h3 className="m-0 text-[20px] leading-snug font-semibold text-navy-900">
-                    {t("pending.title")}
-                  </h3>
-                  <p className="m-0 max-w-[620px] text-[17px] text-pretty text-ink">
-                    {t("pending.body")}
-                  </p>
-                </li>
-              )}
             </ul>
 
             {/* Hidden on phones to keep the page within budget (Luis, Dec 18, 2026). */}
