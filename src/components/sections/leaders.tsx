@@ -27,17 +27,17 @@ export function Leaders() {
         </header>
 
         <div className="grid items-start gap-[clamp(32px,5vw,72px)] md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[340px_minmax(0,1fr)]">
-          {/* The attendance list, where the leader sees who has missed the last meetings.
-              Sticky beside the list from 768px. */}
+          {/* One Ponte al día item: a prayer request waiting for news, the one that leads to
+              "¿Cómo sigue tu mamá?". Sticky beside the list from 768px. */}
           <PhoneScreen
             caption={example("caption")}
             className="max-md:mx-auto max-md:w-full max-md:max-w-[240px] md:sticky md:top-24"
           >
             <ScreenImage
               locale={locale}
-              name="attendance"
+              name="catch-up-prayer"
               kind="phone"
-              alt={example("attendanceAlt")}
+              alt={example("catchUpPrayerAlt")}
               // 200px, not the frame's 220: at a 1.75× phone that still picks the 384w
               // file instead of jumping to 640w (it loads before the hero's paint).
               sizes="(min-width: 768px) 320px, 200px"

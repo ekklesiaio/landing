@@ -50,8 +50,8 @@
   },
   "example": {
     "caption": "Datos de ejemplo",
-    "reportAlt": "La app en un teléfono: el paso 1 de un nuevo reporte del grupo Primeros Pasos, con la fecha de la reunión, si el grupo se reunió y dónde.",
-    "attendanceAlt": "La asistencia en un reporte: debajo de una invitada, un aviso dice que no ha venido a las últimas 5 reuniones y pregunta si sigue viniendo, con un botón para quitarla después de este reporte.",
+    "catchUpAlt": "La app en un teléfono: al empezar un nuevo reporte de Primeros Pasos, “Ponte al día con tu grupo” muestra lo pendiente: 1 cuidado tuyo, 3 personas que quizás necesitan una llamada y 2 peticiones de oración sin novedades, con los botones Ponerme al día e Ir al reporte.",
+    "catchUpPrayerAlt": "Ponerse al día, una cosa a la vez: una petición de oración por la mamá de una persona del grupo, que se recupera de una operación, con las opciones Seguimos orando, Hay novedades, Dios contestó y Ya no se necesita.",
     "prayerAlt": "Oración y seguimiento en una computadora: las peticiones de oración de la semana de cada grupo, cada una con un botón para copiarla para WhatsApp.",
     "conversationAlt": "Una conversación sobre alguien que no fue a la iglesia: un anciano pregunta si pudieron contactar a esta persona, y el líder del grupo responde que la llamó y que orarán por ella."
   },
