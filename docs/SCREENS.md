@@ -3,7 +3,9 @@
 The page shows four staff-app screens, each in both languages, from `public/screens/{es,en}/`.
 They are real screens with the `web` repo's local seed data (invented people, groups and places),
 captioned "Example data" / "Datos de ejemplo" (spec decisions 5
-and 9). Never draw or edit a mockup in their place.
+and 9). Never draw or edit a mockup in their place. The Spanish screens show a Spanish-speaking example
+church and the English screens an English-speaking one (see *English screens* below); each English
+screen shows the same thing as its Spanish counterpart.
 
 | File | Where | Account | Screen |
 | --- | --- | --- | --- |
@@ -31,6 +33,26 @@ requested Nov 24; Sandra looking for a new job, Dec 1) and one past-due planned 
 None of it was committed to members-api. Unused captures (the Ponte al día prompt, and a person item for
 Mayra Solís Obando) are with the project's files.
 
+## English screens
+
+Retaken Dec 22, 2026 (Luis asked for English names, groups, addresses and comments on the `en` page).
+They come from the same seed as the Spanish ones, with every id, date and relation kept, and the text
+put in English afterwards in the local database only: people get English names (*Fátima Somarriba
+Morales* → *Grace Sommers*, *Ruth Silva Báez* → *Rachel Stone*, the elder *Bayardo Gaitán Duarte* →
+*Bernard Gaines*), the groups are *Group #1*–*#5*, *Next Steps* (Primeros Pasos) and *New Beginnings*
+(Nuevos Comienzos), named so they sort in the same order as the Spanish ones; addresses read like
+*Sample Street, near the Sample Bakery* (invented, no house numbers); prayer items, observations and
+conversation comments are translated, with the conversation about Rachel using "she". The church shows as
+"Example Church". None of it was committed to members-api; the translation script is with the project's
+files (`ekklesiaio-landing-redesign/en-screenshots/tools/`).
+
+| Screen | English example data |
+| --- | --- |
+| `report-step-1` | *Next Steps*, Tuesday Dec 15, meeting at *Sample Street, near the Sample Bakery* |
+| `catch-up-prayer` | Item 5 of 6: "For *Grace Sommers*, whose mom is recovering from surgery", asked Nov 24 |
+| `prayer-follow-up` | Group #1, Next Steps, Group #2, Group #4, New Beginnings, in that order, as in Spanish |
+| `conversation` | *Rachel Stone*, Group #2, Dec 16: the elder *Bernard Gaines* and the leader *Kyle Gordon* |
+
 ## How to retake them
 
 1. Start the local stack (`/servers start` in the workspace) and sign in to the staff app at
@@ -42,7 +64,8 @@ Mayra Solís Obando) are with the project's files.
 3. Phone screens: a 390×844 viewport, captured at 1.25× (488×1055). Desktop screens: 1440×900,
    captured at 1280×800. The frames on the page have exactly these ratios.
 4. Switch languages from the account menu (it saves the account's setting): take every screen in
-   English and in Spanish, then set the account back to English.
+   Spanish with the Spanish seed, then put the seed's text in English (*English screens* above) and
+   take every screen in English. Set the account back to English.
 5. Opening a new report creates a draft that a later visit resumes instead of showing step 1.
    Discard it ("Discard draft") when done, or before retaking step 1. The *Ponte al día* prompt
    shows after a mode is chosen, only when something is open, and creates no draft by itself;
