@@ -24,6 +24,12 @@ seed and database used for the capture (not committed to members-api). The two d
 1280×800. The hero stays on step 1 of a new report (*La reunión*), the step the hero's list
 highlights (Luis, Dec 22, 2026).
 
+The Spanish conversation screen was retaken again Dec 24, 2026, with the same framing: it is about Ruth
+Silva Báez, and the seed's observation and comments used the masculine (*visitarlo*, *¿Lo pudieron
+contactar?*, *Lo llamé*, *por él*). They were put in the feminine in the local seed only; members-api's
+`data/seed/fixtures.py` still has the masculine, so change them again before the next retake. Open the
+conversation twice: the first visit shows a *Nuevo* divider above the comments.
+
 The Para líderes screen was retaken Dec 22, 2026, when the "update what's pending" step shipped as
 *Ponte al día* (spec decision 11; workspace `docs/specs/report-catch-up.md`). It replaces the
 attendance list. The seed has no prayer requests or care plans for Primeros Pasos, so for the capture
