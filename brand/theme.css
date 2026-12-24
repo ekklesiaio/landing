@@ -63,16 +63,60 @@
   --text-display-xl: clamp(2.75rem, 6.2vw, 5rem); /* hero h1: 44 → 80px */
   --text-display-xl--line-height: 1.02;
   --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl--font-weight: 500;
   --text-display-lg: clamp(2.25rem, 4.6vw, 3.75rem); /* closing CTA h2: 36 → 60px */
   --text-display-lg--line-height: 1.06;
   --text-display-lg--letter-spacing: -0.015em;
+  --text-display-lg--font-weight: 500;
   --text-display-md: clamp(2.125rem, 4.2vw, 3.375rem); /* section h2: 34 → 54px */
   --text-display-md--line-height: 1.08;
   --text-display-md--letter-spacing: -0.015em;
+  --text-display-md--font-weight: 500;
   --text-display-sm: clamp(1.5rem, 2.4vw, 1.875rem); /* mission/vision quotes: 24 → 30px */
   --text-display-sm--line-height: 1.3;
   --text-lead: clamp(1.0625rem, 1.5vw, 1.25rem); /* hero paragraphs: 17 → 20px */
   --text-lead--line-height: 1.6;
+  --text-feature-title: 19px; /* landing feature and step titles (h3), Figtree, in heading color */
+  --text-feature-title--line-height: 1.3;
+  --text-feature-title--font-weight: 700;
+  --text-body-lg: 17px; /* landing body copy, Figtree */
+  --text-body-lg--line-height: 1.6;
+  --text-nav: 15px; /* landing header links, Figtree */
+  --text-nav--line-height: 1.4;
+  --text-nav--font-weight: 500;
+  --text-card-title: 22px; /* app card and dialog titles, Newsreader (font-display) */
+  --text-card-title--line-height: 1.25;
+  --text-card-title--font-weight: 500;
+  --text-testimony: 17px; /* testimonies and prayer requests, Newsreader italic (the testimony() primitive) */
+  --text-testimony--line-height: 1.5;
+  --text-body: 15px; /* app body text, Figtree */
+  --text-body--line-height: 1.55;
+  --text-body-sm: 14px; /* app tables (tabular-nums), menu items, field values, Figtree */
+  --text-body-sm--line-height: 1.5;
+  --text-label: 13px; /* app field labels and small headings, Figtree */
+  --text-label--line-height: 1.4;
+  --text-label--font-weight: 600;
+  --text-badge: 12.5px; /* status badges, Figtree */
+  --text-badge--line-height: 1.4;
+  --text-badge--font-weight: 600;
+  --text-overline: 12px; /* eyebrows: Figtree, uppercase, in the eyebrow color (text-overline text-eyebrow uppercase); callout labels use 0.06em at 700 */
+  --text-overline--line-height: 1.4;
+  --text-overline--letter-spacing: 0.08em;
+  --text-overline--font-weight: 600;
+  --text-email-title: 30px; /* transactional email title, Newsreader (falls back to Georgia); auth-server copies it as a literal */
+  --text-email-title--line-height: 36px;
+  --text-email-title--font-weight: 500;
+  --text-email-body: 16px; /* transactional email body, Figtree; auth-server copies it as a literal */
+  --text-email-body--line-height: 26px;
+  --text-email-note: 14px; /* transactional email ignore note (fallback link 13px), Figtree; auth-server copies it as a literal */
+  --text-email-note--line-height: 22px;
+
+  --container-marketing: 1200px; /* landing page content width */
+  --container-measure: 560px; /* hero lead, CTA form and email column width */
+
+  --spacing-control: 40px; /* app buttons and inputs */
+  --spacing-touch: 44px; /* smallest touch target */
+  --spacing-cta: 52px; /* landing CTA inputs and buttons */
 
   --radius-control: 10px; /* inputs, buttons */
   --radius-tile: 12px; /* icon tiles, callouts */
