@@ -43,13 +43,17 @@ export function Origin() {
 
           <div className="flex flex-col gap-5">
             {paragraphs.map((key) => (
-              <p key={key} className="m-0 text-[19px] leading-[1.65] text-pretty text-ink">
+              <p
+                key={key}
+                className="letter-settle m-0 text-[19px] leading-[1.65] text-pretty text-ink"
+              >
                 {t(key)}
               </p>
             ))}
           </div>
 
-          <p className="m-0 border-l-[3px] border-gold-500 pl-[clamp(20px,3vw,28px)] font-display text-display-sm font-medium text-pretty text-navy-900">
+          {/* The gold rule is a ::before, not a border, so it can draw itself (globals.css). */}
+          <p className="letter-rule relative m-0 pl-[calc(3px+clamp(20px,3vw,28px))] font-display text-display-sm font-medium text-pretty text-navy-900 before:absolute before:inset-y-0 before:left-0 before:w-[3px] before:bg-gold-500">
             {t("stewardship")}
           </p>
 

@@ -37,4 +37,37 @@
       row-gap: 16px;
     }
   }
+
+  /* Nuestra historia, scroll-driven: each paragraph settles in over its first 160px on
+     screen, and the gold rule draws downward. CSS only. Without support, or with reduced
+     motion, nothing here applies and the letter is still. */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .letter-settle {
+        animation: letter-settle linear both;
+        animation-timeline: view();
+        animation-range: entry 0px entry 160px;
+      }
+
+      .letter-rule::before {
+        transform-origin: top;
+        animation: letter-rule linear both;
+        animation-timeline: view();
+        animation-range: entry 40px cover 45%;
+      }
+    }
+  }
+}
+
+@keyframes letter-settle {
+  from {
+    opacity: 0.15;
+    transform: translateY(20px);
+  }
+}
+
+@keyframes letter-rule {
+  from {
+    transform: scaleY(0);
+  }
 }
