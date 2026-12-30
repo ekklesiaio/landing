@@ -97,10 +97,12 @@ leaders understand that and join.
   welcome table, Sunday attendance, attendance reports for the assimilation team, a follow-up log,
   membership-process events, and an online membership application. Present it as coming, never as
   available.
-- **Planned AI features (not built):** prayer-request suggestions, report summaries, suggested
-  actions and people to contact based on the church's data (for example flagging someone as
-  "could use care / a contact"), and an MCP connector so churches can connect their own agents to
-  EkklesiaIO. Present AI as planned, optional and reviewed by people; not the core of the pitch.
+- **Planned AI features (not built):** a gentle notice when something may be getting missed (the
+  latest notes about someone speak of discouragement or a hard time and no care was logged after
+  them), asking whether there is an update or suggesting a contact; report summaries; suggested
+  actions and people to contact based on the church's data; and an MCP connector so churches can
+  connect their own agents to EkklesiaIO. AI does not suggest prayer requests: that is too
+  sensitive for many people (Luis, Dec 30, 2026). Present AI as planned, optional and reviewed by people; not the core of the pitch.
 - **Terminology:** small group / grupo pequeño (never *célula*); For you / Para ti; People to check
   on / Personas para contactar; Report status / Estado de reportes; Prayer & follow-up / Oración y
   seguimiento; care / cuidado (care log / registro de cuidado); Leader activity / Actividad de
