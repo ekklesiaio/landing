@@ -71,14 +71,14 @@ export function Next() {
             <div className="flex flex-col gap-4 rounded-card border border-line bg-surface p-6 shadow-[0_18px_40px_-28px_rgb(11_35_65/0.35)]">
               <p className="m-0 text-sm font-semibold text-navy-900">{t("cardLabel")}</p>
               <p className="m-0 font-display text-[21px] leading-snug font-medium text-pretty text-navy-900">
-                {t("cardPrayer")}
+                {t("cardBody")}
               </p>
-              <div aria-hidden="true" className="flex gap-2.5 pt-1">
+              <div aria-hidden="true" className="flex flex-wrap gap-2.5 pt-1">
                 <span className="inline-flex min-h-10 items-center rounded-control border border-line-strong px-4 text-[15px] font-semibold text-navy-900">
-                  {t("cardEdit")}
+                  {t("cardUpdate")}
                 </span>
                 <span className="inline-flex min-h-10 items-center rounded-control bg-navy-900 px-4 text-[15px] font-semibold text-white">
-                  {t("cardApprove")}
+                  {t("cardContact")}
                 </span>
               </div>
             </div>

@@ -27,4 +27,4 @@ Plan agreed earlier:
 5. Afterwards, formalize a **Design System** artifact from landing + app components.
 
 ## AI features to keep in mind (product promises already on the site)
-Summaries, tone per group (encouraged / steady / needs care), "Pay attention to…", suggested prayer requests — **always optional, human review before anything is shared, church data never used to train AI models** (needs a church-level AI on/off switch).
+Summaries, tone per group (encouraged / steady / needs care), "Pay attention to…", a notice when someone's latest notes speak of a hard time and no care was logged after them — **always optional, human review before anything is shared, church data never used to train AI models** (needs a church-level AI on/off switch).

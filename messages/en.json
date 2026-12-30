@@ -145,7 +145,7 @@
     "guestsBody": "For the team that welcomes first-time visitors: sign-in at the welcome table, Sunday attendance, and follow-up with each guest until they settle in.",
     "aiLabel": "Planned",
     "aiTitle": "AI help, always optional",
-    "aiBody": "Prayer request suggestions, report summaries, people to contact based on your church’s data, and an MCP connector so your church can connect its own agents.",
+    "aiBody": "It will let you know when we may be missing something: when the latest notes about someone speak of discouragement or a hard time and no care has been logged since, it will ask whether you know how they’re doing or suggest reaching out. There will also be report summaries, people to contact based on your church’s data, and an MCP connector so your church can connect its own agents.",
     "trust": [
       {
         "title": "Always optional.",
@@ -160,11 +160,11 @@
         "body": "Reports will never be used to train AI models."
       }
     ],
-    "cardLabel": "Suggested prayer request",
-    "cardPrayer": "“Let’s pray for the families in our church facing job loss: for provision, peace, and a community around them.”",
-    "cardCaption": "Example of a planned feature · reviewed before sharing",
-    "cardEdit": "Edit",
-    "cardApprove": "Approve"
+    "cardLabel": "We may be missing something",
+    "cardBody": "The last we heard about Andrew, he had lost his job and was discouraged. Do you know how he’s doing? If not, have you thought about reaching out?",
+    "cardCaption": "Example of a planned feature · you decide what to do",
+    "cardUpdate": "Share an update",
+    "cardContact": "Reach out"
   },
   "closing": {
     "title": "If your church has small groups, we’d love to hear from you.",

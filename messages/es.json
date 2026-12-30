@@ -145,7 +145,7 @@
     "guestsBody": "Para el equipo que recibe a quienes llegan por primera vez: registro en la mesa de bienvenida, asistencia del domingo y seguimiento de cada invitado hasta que se integra.",
     "aiLabel": "Planeado",
     "aiTitle": "Ayuda con IA, siempre opcional",
-    "aiBody": "Sugerencias de peticiones de oración, resúmenes de reportes, personas a quienes contactar según los datos de tu iglesia y un conector MCP para que tu iglesia conecte sus propios agentes.",
+    "aiBody": "Te avisará si algo se nos está pasando por alto: cuando las últimas notas sobre alguien hablen de desánimo o de un momento difícil y no haya cuidado registrado después, te preguntará si sabes cómo sigue o te sugerirá contactarlo. También habrá resúmenes de reportes, personas a quienes contactar según los datos de tu iglesia y un conector MCP para que tu iglesia conecte sus propios agentes.",
     "trust": [
       {
         "title": "Siempre opcional.",
@@ -160,11 +160,11 @@
         "body": "Los reportes nunca se usarán para entrenar modelos de IA."
       }
     ],
-    "cardLabel": "Petición de oración sugerida",
-    "cardPrayer": "“Oremos por las familias de nuestra iglesia que enfrentan la pérdida de empleo: por provisión, paz y una comunidad que las rodee.”",
-    "cardCaption": "Ejemplo de una función planeada · se revisa antes de compartir",
-    "cardEdit": "Editar",
-    "cardApprove": "Aprobar"
+    "cardLabel": "Quizás algo se nos está pasando por alto",
+    "cardBody": "Lo último que tenemos de Andrés es que perdió su trabajo y estaba desanimado. ¿Sabes cómo sigue? Si no, ¿has pensado en contactarlo?",
+    "cardCaption": "Ejemplo de una función planeada · tú decides qué hacer",
+    "cardUpdate": "Contar cómo sigue",
+    "cardContact": "Contactarlo"
   },
   "closing": {
     "title": "Si tu iglesia tiene grupos pequeños, nos gustaría conocerla.",
